@@ -1,0 +1,536 @@
+[
+{
+"id": "UGRWcWpMT0E",
+"slug": "1.1-constituents-of-the-atom",
+"title": "1.1 - Constituents Of The Atom",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "aGRqY1dJUXk",
+"slug": "1.2-specific-charge",
+"title": "1.2 - Specific Charge",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "S3RIbkJDQXM",
+"slug": "1.3-fundamental-forces",
+"title": "1.3 - Fundamental Forces",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "VmlLZ0hyTG8",
+"slug": "1.4-stable-unstable-nuclei",
+"title": "1.4 - Stable & Unstable Nuclei",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "VUZZR3NRSlc",
+"slug": "1.5-photons",
+"title": "1.5 - Photons",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "amFieG9Qc1c",
+"slug": "1.6-particles-antiparticles",
+"title": "1.6 - Particles & Antiparticles",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "U3F2bGlxR1Y",
+"slug": "1.7-classification-of-particles",
+"title": "1.7 - Classification Of Particles",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "bkNucUxZZ3k",
+"slug": "1.8-quarks-antiquarks",
+"title": "1.8 - Quarks & Antiquarks",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "QnprbmdmaUs",
+"slug": "1.9-application-of-conservation-laws",
+"title": "1.9 - Application Of Conservation Laws",
+"module": "Module 1 - Particle Physics"
+},
+{
+"id": "dnh0UVdGUkU",
+"slug": "2.1-the-photoelectric-effect",
+"title": "2.1 - The Photoelectric Effect",
+"module": "Module 2 - Quantum Phenomena"
+},
+{
+"id": "YkNjVXh3WmQ",
+"slug": "2.2-energy-levels-photon-emission",
+"title": "2.2 - Energy Levels & Photon Emission",
+"module": "Module 2 - Quantum Phenomena"
+},
+{
+"id": "eEZScW1qd0c",
+"slug": "2.3-wave-particle-duality",
+"title": "2.3 - Wave-Particle Duality",
+"module": "Module 2 - Quantum Phenomena"
+},
+{
+"id": "d3BaTUF2UW4",
+"slug": "2.4-line-emission-spectra",
+"title": "2.4 - Line Emission Spectra",
+"module": "Module 2 - Quantum Phenomena"
+},
+{
+"id": "T0NGVGZ4RXo",
+"slug": "3.1-progressive-waves",
+"title": "3.1 - Progressive Waves",
+"module": "Module 3 - Waves"
+},
+{
+"id": "dk5FaGhBQ2I",
+"slug": "3.2-polarisation",
+"title": "3.2 - Polarisation",
+"module": "Module 3 - Waves"
+},
+{
+"id": "SXZleWlSSnA",
+"slug": "3.3-principle-of-superposition",
+"title": "3.3 - Principle Of Superposition",
+"module": "Module 3 - Waves"
+},
+{
+"id": "aUJKWlp2Tmc",
+"slug": "3.4-formation-of-stationary-waves",
+"title": "3.4 - Formation Of Stationary Waves",
+"module": "Module 3 - Waves"
+},
+{
+"id": "Z1VpWHBQdXA",
+"slug": "3.5-young-s-double-slit-experiment",
+"title": "3.5 - Young's Double Slit Experiment",
+"module": "Module 3 - Waves"
+},
+{
+"id": "ZU5DT0JFZWk",
+"slug": "3.6-single-slit-diffraction",
+"title": "3.6 - Single Slit Diffraction",
+"module": "Module 3 - Waves"
+},
+{
+"id": "UENYUmR5VkQ",
+"slug": "3.7-diffraction-gratings",
+"title": "3.7 - Diffraction Gratings",
+"module": "Module 3 - Waves"
+},
+{
+"id": "aVprUnpaT2g",
+"slug": "3.8-refraction-at-a-plane-surface",
+"title": "3.8 - Refraction At A Plane Surface",
+"module": "Module 3 - Waves"
+},
+{
+"id": "WXFkT3JoVGY",
+"slug": "4.1-scalars-vectors",
+"title": "4.1 - Scalars & Vectors",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "V1hxQVNtVU8",
+"slug": "4.2-moments",
+"title": "4.2 - Moments",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "S21ERVluV3c",
+"slug": "4.3-motion-along-a-straight-line",
+"title": "4.3 - Motion Along A Straight Line",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "WGZIaFBtUWY",
+"slug": "4.4-motion-graphs",
+"title": "4.4 - Motion Graphs",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "YndUaURJU28",
+"slug": "4.5-projectile-motion",
+"title": "4.5 - Projectile Motion",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "SlNHVkNoWU0",
+"slug": "4.6-newton-s-laws-of-motion",
+"title": "4.6 - Newton's Laws Of Motion",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "d1BvZmhJZUQ",
+"slug": "4.7-terminal-velocity",
+"title": "4.7 - Terminal Velocity",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "bW5aUGZKaHA",
+"slug": "4.8-stopping-distance",
+"title": "4.8 - Stopping Distance",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "RUpVQlB5QWM",
+"slug": "4.9-momentum",
+"title": "4.9 - Momentum",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "YWZzdEtFY20",
+"slug": "4.10-work-energy-power",
+"title": "4.10 - Work, Energy & Power",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "TkZNUWFlUWM",
+"slug": "4.11-conservation-of-energy",
+"title": "4.11 - Conservation Of Energy",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "bnVVUXNZV3A",
+"slug": "4.12-efficiency",
+"title": "4.12 - Efficiency",
+"module": "Module 4 - Mechanics"
+},
+{
+"id": "RklGY1lrUHE",
+"slug": "5.1-density",
+"title": "5.1 - Density",
+"module": "Module 5 - Materials"
+},
+{
+"id": "TFlWZnVhVGU",
+"slug": "5.2-hooke-s-law",
+"title": "5.2 - Hooke's Law",
+"module": "Module 5 - Materials"
+},
+{
+"id": "aXpkVHpJUmo",
+"slug": "5.3-the-young-s-modulus",
+"title": "5.3 - The Young's Modulus",
+"module": "Module 5 - Materials"
+},
+{
+"id": "QVZ6Y01NZ0o",
+"slug": "5.4-deformation-of-solids",
+"title": "5.4 - Deformation Of Solids",
+"module": "Module 5 - Materials"
+},
+{
+"id": "dE5TQU55VFI",
+"slug": "6.1-electric-current",
+"title": "6.1 - Electric Current",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "ekxQekhOREo",
+"slug": "6.2-potential-difference-power",
+"title": "6.2 - Potential difference & Power",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "VmhYTGZhaEo",
+"slug": "6.3-current-voltage-characteristics",
+"title": "6.3 - Current - Voltage Characteristics",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "cXRRU3VOanE",
+"slug": "6.4-resistivity",
+"title": "6.4 - Resistivity",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "TUl1UmtFUm8",
+"slug": "6.5-circuits",
+"title": "6.5 - Circuits",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "b3dNbXBrZXo",
+"slug": "6.6-potential-divider",
+"title": "6.6 - Potential divider",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "UkRubVNZeGk",
+"slug": "6.7-variable-components",
+"title": "6.7 - Variable Components",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "aXRIU0FLaGw",
+"slug": "6.8-electromotive-force-internal-resistance",
+"title": "6.8 - Electromotive Force & Internal Resistance",
+"module": "Module 6 - Electricity"
+},
+{
+"id": "R0dhb2licXA",
+"slug": "7.1-circular-motion",
+"title": "7.1 - Circular Motion",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "cEJ1bnRibXY",
+"slug": "7.2-centripetal-force-acceleration",
+"title": "7.2 - Centripetal Force & Acceleration",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "emlRZ21WcWo",
+"slug": "7.3-simple-harmonic-motion",
+"title": "7.3 - Simple Harmonic Motion",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "TlNHclZtU2w",
+"slug": "7.4-simple-harmonic-systems",
+"title": "7.4 - Simple Harmonic Systems",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "ZWx6YWhTeHM",
+"slug": "7.5-energy-in-simple-harmonic-motion",
+"title": "7.5 - Energy In Simple Harmonic Motion",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "YW1TZVhLTFM",
+"slug": "7.6-forced-vibrations-resonance",
+"title": "7.6 - Forced Vibrations & Resonance",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "UVFJSm5EdXo",
+"slug": "7.7-damped-oscillations",
+"title": "7.7 - Damped Oscillations",
+"module": "Module 7 - Further Mechanics"
+},
+{
+"id": "aHFtR01RT0M",
+"slug": "8.1-the-temperature-scale",
+"title": "8.1 - The Temperature Scale",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "S2hlQXFJUVg",
+"slug": "8.2-changes-of-state",
+"title": "8.2 - Changes Of State",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "c3BtYVVQWmo",
+"slug": "8.3-specific-heat-capacity",
+"title": "8.3 - Specific Heat Capacity",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "a2hyS1ZCa1E",
+"slug": "8.4-specific-latent-heat",
+"title": "8.4 - Specific Latent Heat",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "cllIZ3VlY0w",
+"slug": "8.5-experimental-gas-laws",
+"title": "8.5 - Experimental Gas Laws",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "V1lMcU1TZ1Q",
+"slug": "8.6-ideal-gas-equation",
+"title": "8.6 - Ideal Gas Equation",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "REFkZ3NDbEk",
+"slug": "8.7-kinetic-theory-of-gases",
+"title": "8.7 - Kinetic Theory Of Gases",
+"module": "Module 8 - Thermal Physics"
+},
+{
+"id": "UHlaakpUV3o",
+"slug": "9.1-uniform-radial-fields",
+"title": "9.1 - Uniform & Radial Fields",
+"module": "Module 9 - Gravitational Fields"
+},
+{
+"id": "RWRYclVNV24",
+"slug": "9.2-newton-s-law",
+"title": "9.2 - Newton's Law",
+"module": "Module 9 - Gravitational Fields"
+},
+{
+"id": "WHhTcFlGWmY",
+"slug": "9.3-gravitational-field-strength",
+"title": "9.3 - Gravitational Field Strength",
+"module": "Module 9 - Gravitational Fields"
+},
+{
+"id": "ck1HbFJDdkc",
+"slug": "9.4-gravitational-potential",
+"title": "9.4 - Gravitational Potential",
+"module": "Module 9 - Gravitational Fields"
+},
+{
+"id": "T293WE1oaXo",
+"slug": "9.5-orbits-of-planets-satellites",
+"title": "9.5 - Orbits Of Planets & Satellites",
+"module": "Module 9 - Gravitational Fields"
+},
+{
+"id": "aE1tamlWaW8",
+"slug": "10.1-coulomb-s-law",
+"title": "10.1 - Coulomb's Law",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "V1JqZW9aa1E",
+"slug": "10.2-electric-field-strength",
+"title": "10.2 - Electric Field Strength",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "TnNTQ1VCcWQ",
+"slug": "10.3-electric-potential",
+"title": "10.3 - Electric Potential",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "akpPUEdqd20",
+"slug": "10.4-capacitance",
+"title": "10.4 - Capacitance",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "dXZNUE16VXg",
+"slug": "10.5-energy-stored-in-a-capacitor",
+"title": "10.5 - Energy Stored In A Capacitor",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "RkhCd0RwUHQ",
+"slug": "10.6-capacitor-charge-discharge",
+"title": "10.6 - Capacitor Charge & Discharge",
+"module": "Module 10 - Electric Fields"
+},
+{
+"id": "dHR0bXVyQWc",
+"slug": "11.1-magnetic-fields",
+"title": "11.1 - Magnetic Fields",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "Q1ViZWRIcnk",
+"slug": "11.2-fleming-s-left-hand-rule",
+"title": "11.2 - Fleming's Left Hand rule",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "SmNaenlNaXg",
+"slug": "11.3-moving-charges-in-a-magnetic-field",
+"title": "11.3 - Moving Charges In A Magnetic Field",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "bEZkQXd6eUY",
+"slug": "11.4-faraday-s-law",
+"title": "11.4 - Faraday's Law",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "cXNiY2ZBWG8",
+"slug": "11.5-lenz-s-law",
+"title": "11.5 - Lenz's Law",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "dERkRktFcko",
+"slug": "11.6-the-a.c.-generator",
+"title": "11.6 - The A.C. Generator",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "ZGJ3UUZkVEM",
+"slug": "11.7-alternating-currents",
+"title": "11.7 - Alternating Currents",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "ZVJEa2tVc0U",
+"slug": "11.8-the-operation-of-a-transformer",
+"title": "11.8 - The Operation Of A Transformer",
+"module": "Module 11 - Magnetic Fields"
+},
+{
+"id": "U3lqak53RmY",
+"slug": "12.1-rutherford-scattering",
+"title": "12.1 - Rutherford Scattering",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "elNPV3lEaWU",
+"slug": "12.2-alpha-beta-gamma-radiation",
+"title": "12.2 - Alpha, Beta & Gamma Radiation",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "dG9kRVRrRkM",
+"slug": "12.3-nuclear-radius",
+"title": "12.3 - Nuclear Radius",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "VWJrVklHc3I",
+"slug": "12.4-radioactive-decay",
+"title": "12.4 - Radioactive Decay",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "dUNHSG9lYW8",
+"slug": "12.5-activity",
+"title": "12.5 - Activity",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "eVZEZW1ES3o",
+"slug": "12.6-exponential-decay-equations",
+"title": "12.6 - Exponential Decay Equations",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "Vm5YeEZRbVE",
+"slug": "12.7-nuclear-instability",
+"title": "12.7 - Nuclear Instability",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "UFNQSXpNTFA",
+"slug": "12.8-binding-energy",
+"title": "12.8 - Binding Energy",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "Y0J5clVMckU",
+"slug": "12.9-nuclear-fission",
+"title": "12.9 - Nuclear Fission",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "clNsT1JBaFk",
+"slug": "12.10-nuclear-fusion",
+"title": "12.10 - Nuclear Fusion",
+"module": "Module 12 - Nuclear Physics"
+},
+{
+"id": "ekR2a1NaUm0",
+"slug": "12.11-nuclear-reactor",
+"title": "12.11 - Nuclear Reactor",
+"module": "Module 12 - Nuclear Physics"
+}
+]

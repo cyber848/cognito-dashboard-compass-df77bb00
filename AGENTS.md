@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Course topic notes are stored as one JSON file per topic under src/data/notes/<course>/ and shown by one shared topic page that loads only that topic's file; this keeps thousands of notes out of the main download.

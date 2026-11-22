@@ -10,33 +10,210 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as BlogRouteImport } from './routes/blog'
+import { Route as CheatSheetsRouteImport } from './routes/cheat-sheets'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CoursesRouteImport } from './routes/courses'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as SchoolsRouteImport } from './routes/schools'
+import { Route as CoursesAlevelRouteImport } from './routes/courses_.alevel'
+import { Route as CoursesAlevelPhysicsRouteImport } from './routes/courses_.alevel_.physics'
+import { Route as CoursesAlevelPhysicsAqaRouteImport } from './routes/courses_.alevel_.physics_.aqa'
+import { Route as CoursesAlevelPhysicsAqaFlashcardsRouteImport } from './routes/courses_.alevel_.physics_.aqa_.flashcards'
+import { Route as CoursesAlevelPhysicsAqaNotesRouteImport } from './routes/courses_.alevel_.physics_.aqa_.notes'
+import { Route as CoursesAlevelPhysicsAqaQuizRouteImport } from './routes/courses_.alevel_.physics_.aqa_.quiz'
+import { Route as CoursesAlevelPhysicsAqaNotesNoteIdSlugRouteImport } from './routes/courses_.alevel_.physics_.aqa_.notes_.$noteId.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CheatSheetsRoute = CheatSheetsRouteImport.update({
+  id: '/cheat-sheets',
+  path: '/cheat-sheets',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesRoute = CoursesRouteImport.update({
+  id: '/courses',
+  path: '/courses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SchoolsRoute = SchoolsRouteImport.update({
+  id: '/schools',
+  path: '/schools',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelRoute = CoursesAlevelRouteImport.update({
+  id: '/courses_/alevel',
+  path: '/courses/alevel',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelPhysicsRoute = CoursesAlevelPhysicsRouteImport.update({
+  id: '/courses_/alevel_/physics',
+  path: '/courses/alevel/physics',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelPhysicsAqaRoute = CoursesAlevelPhysicsAqaRouteImport.update({
+  id: '/courses_/alevel_/physics_/aqa',
+  path: '/courses/alevel/physics/aqa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelPhysicsAqaFlashcardsRoute =
+  CoursesAlevelPhysicsAqaFlashcardsRouteImport.update({
+    id: '/courses_/alevel_/physics_/aqa_/flashcards',
+    path: '/courses/alevel/physics/aqa/flashcards',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelPhysicsAqaNotesRoute =
+  CoursesAlevelPhysicsAqaNotesRouteImport.update({
+    id: '/courses_/alevel_/physics_/aqa_/notes',
+    path: '/courses/alevel/physics/aqa/notes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelPhysicsAqaQuizRoute =
+  CoursesAlevelPhysicsAqaQuizRouteImport.update({
+    id: '/courses_/alevel_/physics_/aqa_/quiz',
+    path: '/courses/alevel/physics/aqa/quiz',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute =
+  CoursesAlevelPhysicsAqaNotesNoteIdSlugRouteImport.update({
+    id: '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug',
+    path: '/courses/alevel/physics/aqa/notes/$noteId/$slug',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/cheat-sheets': typeof CheatSheetsRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/faq': typeof FaqRoute
+  '/schools': typeof SchoolsRoute
+  '/courses/alevel': typeof CoursesAlevelRoute
+  '/courses/alevel/physics': typeof CoursesAlevelPhysicsRoute
+  '/courses/alevel/physics/aqa': typeof CoursesAlevelPhysicsAqaRoute
+  '/courses/alevel/physics/aqa/flashcards': typeof CoursesAlevelPhysicsAqaFlashcardsRoute
+  '/courses/alevel/physics/aqa/notes': typeof CoursesAlevelPhysicsAqaNotesRoute
+  '/courses/alevel/physics/aqa/quiz': typeof CoursesAlevelPhysicsAqaQuizRoute
+  '/courses/alevel/physics/aqa/notes/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/cheat-sheets': typeof CheatSheetsRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/faq': typeof FaqRoute
+  '/schools': typeof SchoolsRoute
+  '/courses/alevel': typeof CoursesAlevelRoute
+  '/courses/alevel/physics': typeof CoursesAlevelPhysicsRoute
+  '/courses/alevel/physics/aqa': typeof CoursesAlevelPhysicsAqaRoute
+  '/courses/alevel/physics/aqa/flashcards': typeof CoursesAlevelPhysicsAqaFlashcardsRoute
+  '/courses/alevel/physics/aqa/notes': typeof CoursesAlevelPhysicsAqaNotesRoute
+  '/courses/alevel/physics/aqa/quiz': typeof CoursesAlevelPhysicsAqaQuizRoute
+  '/courses/alevel/physics/aqa/notes/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/blog': typeof BlogRoute
+  '/cheat-sheets': typeof CheatSheetsRoute
+  '/contact': typeof ContactRoute
+  '/courses': typeof CoursesRoute
+  '/faq': typeof FaqRoute
+  '/schools': typeof SchoolsRoute
+  '/courses_/alevel': typeof CoursesAlevelRoute
+  '/courses_/alevel_/physics': typeof CoursesAlevelPhysicsRoute
+  '/courses_/alevel_/physics_/aqa': typeof CoursesAlevelPhysicsAqaRoute
+  '/courses_/alevel_/physics_/aqa_/flashcards': typeof CoursesAlevelPhysicsAqaFlashcardsRoute
+  '/courses_/alevel_/physics_/aqa_/notes': typeof CoursesAlevelPhysicsAqaNotesRoute
+  '/courses_/alevel_/physics_/aqa_/quiz': typeof CoursesAlevelPhysicsAqaQuizRoute
+  '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/blog'
+    | '/cheat-sheets'
+    | '/contact'
+    | '/courses'
+    | '/faq'
+    | '/schools'
+    | '/courses/alevel'
+    | '/courses/alevel/physics'
+    | '/courses/alevel/physics/aqa'
+    | '/courses/alevel/physics/aqa/flashcards'
+    | '/courses/alevel/physics/aqa/notes'
+    | '/courses/alevel/physics/aqa/quiz'
+    | '/courses/alevel/physics/aqa/notes/$noteId/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/blog'
+    | '/cheat-sheets'
+    | '/contact'
+    | '/courses'
+    | '/faq'
+    | '/schools'
+    | '/courses/alevel'
+    | '/courses/alevel/physics'
+    | '/courses/alevel/physics/aqa'
+    | '/courses/alevel/physics/aqa/flashcards'
+    | '/courses/alevel/physics/aqa/notes'
+    | '/courses/alevel/physics/aqa/quiz'
+    | '/courses/alevel/physics/aqa/notes/$noteId/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/blog'
+    | '/cheat-sheets'
+    | '/contact'
+    | '/courses'
+    | '/faq'
+    | '/schools'
+    | '/courses_/alevel'
+    | '/courses_/alevel_/physics'
+    | '/courses_/alevel_/physics_/aqa'
+    | '/courses_/alevel_/physics_/aqa_/flashcards'
+    | '/courses_/alevel_/physics_/aqa_/notes'
+    | '/courses_/alevel_/physics_/aqa_/quiz'
+    | '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  BlogRoute: typeof BlogRoute
+  CheatSheetsRoute: typeof CheatSheetsRoute
+  ContactRoute: typeof ContactRoute
+  CoursesRoute: typeof CoursesRoute
+  FaqRoute: typeof FaqRoute
+  SchoolsRoute: typeof SchoolsRoute
+  CoursesAlevelRoute: typeof CoursesAlevelRoute
+  CoursesAlevelPhysicsRoute: typeof CoursesAlevelPhysicsRoute
+  CoursesAlevelPhysicsAqaRoute: typeof CoursesAlevelPhysicsAqaRoute
+  CoursesAlevelPhysicsAqaFlashcardsRoute: typeof CoursesAlevelPhysicsAqaFlashcardsRoute
+  CoursesAlevelPhysicsAqaNotesRoute: typeof CoursesAlevelPhysicsAqaNotesRoute
+  CoursesAlevelPhysicsAqaQuizRoute: typeof CoursesAlevelPhysicsAqaQuizRoute
+  CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute: typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +225,117 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cheat-sheets': {
+      id: '/cheat-sheets'
+      path: '/cheat-sheets'
+      fullPath: '/cheat-sheets'
+      preLoaderRoute: typeof CheatSheetsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses': {
+      id: '/courses'
+      path: '/courses'
+      fullPath: '/courses'
+      preLoaderRoute: typeof CoursesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/schools': {
+      id: '/schools'
+      path: '/schools'
+      fullPath: '/schools'
+      preLoaderRoute: typeof SchoolsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel': {
+      id: '/courses_/alevel'
+      path: '/courses/alevel'
+      fullPath: '/courses/alevel'
+      preLoaderRoute: typeof CoursesAlevelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics': {
+      id: '/courses_/alevel_/physics'
+      path: '/courses/alevel/physics'
+      fullPath: '/courses/alevel/physics'
+      preLoaderRoute: typeof CoursesAlevelPhysicsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics_/aqa': {
+      id: '/courses_/alevel_/physics_/aqa'
+      path: '/courses/alevel/physics/aqa'
+      fullPath: '/courses/alevel/physics/aqa'
+      preLoaderRoute: typeof CoursesAlevelPhysicsAqaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics_/aqa_/flashcards': {
+      id: '/courses_/alevel_/physics_/aqa_/flashcards'
+      path: '/courses/alevel/physics/aqa/flashcards'
+      fullPath: '/courses/alevel/physics/aqa/flashcards'
+      preLoaderRoute: typeof CoursesAlevelPhysicsAqaFlashcardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics_/aqa_/notes': {
+      id: '/courses_/alevel_/physics_/aqa_/notes'
+      path: '/courses/alevel/physics/aqa/notes'
+      fullPath: '/courses/alevel/physics/aqa/notes'
+      preLoaderRoute: typeof CoursesAlevelPhysicsAqaNotesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics_/aqa_/quiz': {
+      id: '/courses_/alevel_/physics_/aqa_/quiz'
+      path: '/courses/alevel/physics/aqa/quiz'
+      fullPath: '/courses/alevel/physics/aqa/quiz'
+      preLoaderRoute: typeof CoursesAlevelPhysicsAqaQuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug': {
+      id: '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug'
+      path: '/courses/alevel/physics/aqa/notes/$noteId/$slug'
+      fullPath: '/courses/alevel/physics/aqa/notes/$noteId/$slug'
+      preLoaderRoute: typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  BlogRoute: BlogRoute,
+  CheatSheetsRoute: CheatSheetsRoute,
+  ContactRoute: ContactRoute,
+  CoursesRoute: CoursesRoute,
+  FaqRoute: FaqRoute,
+  SchoolsRoute: SchoolsRoute,
+  CoursesAlevelRoute: CoursesAlevelRoute,
+  CoursesAlevelPhysicsRoute: CoursesAlevelPhysicsRoute,
+  CoursesAlevelPhysicsAqaRoute: CoursesAlevelPhysicsAqaRoute,
+  CoursesAlevelPhysicsAqaFlashcardsRoute:
+    CoursesAlevelPhysicsAqaFlashcardsRoute,
+  CoursesAlevelPhysicsAqaNotesRoute: CoursesAlevelPhysicsAqaNotesRoute,
+  CoursesAlevelPhysicsAqaQuizRoute: CoursesAlevelPhysicsAqaQuizRoute,
+  CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute:
+    CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
