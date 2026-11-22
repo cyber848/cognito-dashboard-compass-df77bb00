@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Course topic notes are stored as one JSON file per topic under src/data/notes/<course>/ and shown by one shared topic page that loads only that topic's file; this keeps thousands of notes out of the main download.
+
+- Netlify deploys use nitro's auto-detected `netlify` preset (SSR via Netlify Functions, publish `dist`) with prerender off; prerendering crashes outside the Lovable build environment.

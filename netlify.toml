@@ -1,8 +1,5 @@
+# On Netlify, nitro auto-detects the `netlify` preset: static files go to `dist/`
+# and every page is server-rendered by a Netlify Function (it writes its own routing rules).
 [build]
   command = "bun run build"
-  publish = "dist/client"
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+  publish = "dist"
