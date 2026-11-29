@@ -1,0 +1,19 @@
+{
+ "id": "C0402",
+ "slug": "4.2-calorimetry",
+ "title": "4.2 - Calorimetry",
+ "objectives": [
+  "Using q = mcΔT to find enthalpy changes",
+  "Calculating molar enthalpy change from experimental data",
+  "Discussing sources of error and how to reduce them"
+ ],
+ "notes": [
+  "<h3>Measuring heat</h3><p>In calorimetry, <strong>q = mcΔT</strong>, where m is the mass of water (or solution) heated in grams, c = 4.18 J g<sup>−1</sup> K<sup>−1</sup> and ΔT the temperature change. Moles of the limiting reactant convert q into a molar enthalpy, with the sign set by whether heat was released or absorbed.</p>",
+  "<h3>Accuracy</h3><p>Heat loss to the surroundings makes measured combustion enthalpies less exothermic than data-book values. Errors are reduced with a lid, insulation, a flame close to the can, and by extrapolating a temperature–time graph to find the true ΔT at the moment of mixing.</p>"
+ ],
+ "next": {
+  "id": "C0403",
+  "slug": "4.3-hess-s-law",
+  "title": "4.3 - Hess's Law"
+ }
+}

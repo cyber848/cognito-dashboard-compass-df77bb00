@@ -1,0 +1,19 @@
+{
+ "id": "C0403",
+ "slug": "4.3-hess-s-law",
+ "title": "4.3 - Hess's Law",
+ "objectives": [
+  "Stating Hess's law",
+  "Constructing enthalpy cycles for formation and combustion data",
+  "Calculating unknown enthalpy changes"
+ ],
+ "notes": [
+  "<h3>Path independence</h3><p><strong>Hess's law</strong>: the enthalpy change of a reaction is independent of the route taken. This lets you find ΔH values that cannot be measured directly by constructing an <strong>enthalpy cycle</strong>.</p>",
+  "<h3>Typical cycles</h3><p>Using combustion data, ΔH<sub>reaction</sub> = ΣΔH<sub>c</sub>(reactants) − ΣΔH<sub>c</sub>(products). Using formation data, ΔH<sub>reaction</sub> = ΣΔH<sub>f</sub>(products) − ΣΔH<sub>f</sub>(reactants). Always multiply by coefficients of the balanced equation and keep state symbols consistent.</p>"
+ ],
+ "next": {
+  "id": "C0404",
+  "slug": "4.4-bond-enthalpies",
+  "title": "4.4 - Bond Enthalpies"
+ }
+}

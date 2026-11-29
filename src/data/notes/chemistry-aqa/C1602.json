@@ -1,0 +1,19 @@
+{
+ "id": "C1602",
+ "slug": "16.2-enthalpy-of-solution-entropy",
+ "title": "16.2 - Enthalpy of Solution & Entropy",
+ "objectives": [
+  "Using enthalpies of solution and hydration",
+  "Defining entropy and explaining entropy changes",
+  "Predicting the sign of ΔS for reactions"
+ ],
+ "notes": [
+  "<h3>Dissolving</h3><p>Enthalpy of solution = −lattice enthalpy + Σ(hydration enthalpies). <strong>Hydration enthalpy</strong> is more exothermic for small, highly charged ions, which is why some salts dissolve exothermically and others only when heated.</p>",
+  "<h3>Entropy</h3><p><strong>Entropy</strong> S measures disorder; units J K<sup>−1</sup> mol<sup>−1</sup>. Entropy rises from solid → liquid → gas and when moles of gas increase. ΔS is positive for reactions producing more gas molecules (e.g. carbonates decomposing) and negative for gas-consuming reactions like polymerisation.</p>"
+ ],
+ "next": {
+  "id": "C1603",
+  "slug": "16.3-free-energy",
+  "title": "16.3 - Free Energy"
+ }
+}

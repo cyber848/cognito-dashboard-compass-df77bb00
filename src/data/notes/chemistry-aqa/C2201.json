@@ -1,0 +1,18 @@
+{
+ "id": "C2201",
+ "slug": "22.1-amines-basicity-preparation",
+ "title": "22.1 - Amines: Basicity & Preparation",
+ "objectives": [
+  "Classifying amines and comparing basicity",
+  "Describing preparation from halogenoalkanes and reduction of nitriles"
+ ],
+ "notes": [
+  "<h3>Basicity</h3><p>Amines are <strong>weak bases</strong>, accepting protons via the nitrogen lone pair. Basicity order: aliphatic secondary > primary > ammonia > aromatic amines, because alkyl groups push electron density onto N (more basic) while the benzene ring pulls it away (less basic).</p>",
+  "<h3>Preparation</h3><p>Heating a halogenoalkane with excess ethanolic ammonia gives a primary amine; reducing a nitrile with LiAlH<sub>4</sub> or H<sub>2</sub>/Ni also gives amines. Excess ammonia or halogenoalkane controls over-alkylation to secondary/tertiary amines.</p>"
+ ],
+ "next": {
+  "id": "C2202",
+  "slug": "22.2-amines-in-synthesis-amides",
+  "title": "22.2 - Amines in Synthesis & Amides"
+ }
+}

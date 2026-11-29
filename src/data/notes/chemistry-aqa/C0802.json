@@ -1,0 +1,18 @@
+{
+ "id": "C0802",
+ "slug": "8.2-group-2-compounds",
+ "title": "8.2 - Group 2 Compounds",
+ "objectives": [
+  "Describing trends in solubility of hydroxides and sulfates",
+  "Recalling uses of Group 2 compounds in agriculture and medicine"
+ ],
+ "notes": [
+  "<h3>Solubility trends</h3><p>Hydroxides become <strong>more soluble</strong> down the group (Mg(OH)<sub>2</sub> insoluble, Ba(OH)<sub>2</sub> very soluble, giving alkaline solutions). Sulfates become <strong>less soluble</strong> down the group (MgSO<sub>4</sub> soluble, BaSO<sub>4</sub> insoluble).</p>",
+  "<h3>Uses</h3><p>Ca(OH)<sub>2</sub> (slaked lime) neutralises acidic soil and Flue gas; CaCO<sub>3</sub> neutralises acidic lakes; Mg(OH)<sub>2</sub> is an antacid (milk of magnesia); BaSO<sub>4</sub> is used in barium meals because its insolubility makes it non-toxic.</p>"
+ ],
+ "next": {
+  "id": "C0901",
+  "slug": "9.1-trends-reactions-of-the-halogens",
+  "title": "9.1 - Trends & Reactions of the Halogens"
+ }
+}

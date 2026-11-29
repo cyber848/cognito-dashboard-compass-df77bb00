@@ -1,0 +1,18 @@
+{
+ "id": "C0303",
+ "slug": "3.3-metallic-bonding",
+ "title": "3.3 - Metallic Bonding",
+ "objectives": [
+  "Describing metallic bonding",
+  "Relating bonding to melting point and conductivity of metals"
+ ],
+ "notes": [
+  "<h3>A lattice of ions in a sea of electrons</h3><p>In a metal, atoms release their outer electrons to form a lattice of positive ions surrounded by <strong>delocalised electrons</strong>. The electrostatic attraction between the ions and the electron sea is the <strong>metallic bond</strong>.</p>",
+  "<h3>Consequences</h3><p>Delocalised electrons move freely, so metals conduct electricity and heat well. The layers of ions can slide past each other, making metals malleable. Melting points rise with the charge on the cation and smaller ionic radius, since more electrons strengthen the attraction — compare Na with Mg and Al.</p>"
+ ],
+ "next": {
+  "id": "C0304",
+  "slug": "3.4-shapes-of-molecules",
+  "title": "3.4 - Shapes of Molecules"
+ }
+}

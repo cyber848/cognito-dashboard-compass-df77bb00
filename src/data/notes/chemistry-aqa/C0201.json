@@ -1,0 +1,19 @@
+{
+ "id": "C0201",
+ "slug": "2.1-the-mole-avogadro-constant",
+ "title": "2.1 - The Mole & Avogadro Constant",
+ "objectives": [
+  "Using the mole as the unit of amount of substance",
+  "Converting between mass, moles and particles",
+  "Calculating using n = m / Mr"
+ ],
+ "notes": [
+  "<h3>What a mole is</h3><p>One <strong>mole</strong> is the amount of substance containing as many particles as there are atoms in exactly 12 g of carbon-12. The <strong>Avogadro constant</strong>, 6.02 × 10<sup>23</sup> mol<sup>−1</sup>, is the number of particles in one mole. Number of particles = moles × 6.02 × 10<sup>23</sup>.</p>",
+  "<h3>Moles from mass</h3><p>The key relationship is <strong>n = m / M</strong>, where n is moles, m the mass in grams and M the molar mass in g mol<sup>−1</sup>. Molar masses are found by adding relative atomic masses, e.g. H<sub>2</sub>SO<sub>4</sub> has M = 98 g mol<sup>−1</sup>. Converting everything to moles is the starting point of almost every calculation in chemistry.</p>"
+ ],
+ "next": {
+  "id": "C0202",
+  "slug": "2.2-the-ideal-gas-equation",
+  "title": "2.2 - The Ideal Gas Equation"
+ }
+}

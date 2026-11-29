@@ -1,6 +1,11 @@
 import { useMemo, useState } from "react";
-import type { QuizQuestion } from "../data/revision-data";
+import type { QuizQuestion, Subject } from "../data/revision-data";
 import { getAllQuizQuestions, getQuizQuestionsByModule, getModules } from "../data/revision-data";
+
+const SPEC = {
+  physics: { name: "A-Level Physics", code: "7408" },
+  chemistry: { name: "A-Level Chemistry", code: "7405" },
+} as const;
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -11,11 +16,10 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-const MODULE_LIST = getModules();
-
 type Phase = "select" | "quiz" | "results";
 
-export function QuizRunner() {
+export function QuizRunner({ subject }: { subject: Subject }) {
+  const MODULE_LIST = useMemo(() => getModules(subject), [subject]);
   const [phase, setPhase] = useState<Phase>("select");
   const [selectedModule, setSelectedModule] = useState<string | null>(null);
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
@@ -28,13 +32,13 @@ export function QuizRunner() {
   const moduleQuestionCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const m of MODULE_LIST) {
-      counts[m] = getQuizQuestionsByModule(m).length;
+      counts[m] = getQuizQuestionsByModule(subject, m).length;
     }
     return counts;
-  }, []);
+  }, [subject, MODULE_LIST]);
 
   function startQuiz(module: string) {
-    const qs = module === "__all__" ? getAllQuizQuestions() : getQuizQuestionsByModule(module);
+    const qs = module === "__all__" ? getAllQuizQuestions(subject) : getQuizQuestionsByModule(subject, module);
     setSelectedModule(module);
     setQuestions(shuffle(qs));
     setCurrentIndex(0);
@@ -79,7 +83,7 @@ export function QuizRunner() {
         <div className="px-6 pb-6 md:px-0 lg:pb-9" data-seo-extended="true">
           <div className="rounded-md border-2 border-border-paper-default bg-surface-paper-raised px-7 py-4 shadow-paper max-tablet:px-6">
             <div className="text-2 font-medium leading-[1.65] text-text-ink-secondary">
-              <p className="mb-3 last:mb-0">Test yourself on any subtopic of A-Level Physics AQA (7408) with quick self-marking quizzes. They cover all the key facts so you can be sure you know everything.</p>
+              <p className="mb-3 last:mb-0">Test yourself on any subtopic of {SPEC[subject].name} AQA ({SPEC[subject].code}) with quick self-marking quizzes. They cover all the key facts so you can be sure you know everything.</p>
             </div>
           </div>
         </div>
@@ -92,7 +96,7 @@ export function QuizRunner() {
             >
               <div className="flex items-center justify-between">
                 <span className="font-bold text-text-brand-bold text-lg">All Modules</span>
-                <span className="rounded-full bg-overlay-black-default px-2.5 py-1 text-xs font-semibold text-text-brand-bold">{getAllQuizQuestions().length} questions</span>
+                <span className="rounded-full bg-overlay-black-default px-2.5 py-1 text-xs font-semibold text-text-brand-bold">{getAllQuizQuestions(subject).length} questions</span>
               </div>
               <p className="mt-2 text-sm text-text-ink-secondary">Test yourself across every topic in the specification.</p>
             </button>

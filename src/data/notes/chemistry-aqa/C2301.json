@@ -1,0 +1,19 @@
+{
+ "id": "C2301",
+ "slug": "23.1-amino-acids-proteins",
+ "title": "23.1 - Amino Acids & Proteins",
+ "objectives": [
+  "Describing the structure of amino acids and zwitterions",
+  "Explaining the acid–base properties and isoelectric point",
+  "Describing protein structure and hydrogen bonding"
+ ],
+ "notes": [
+  "<h3>Zwitterions</h3><p><strong>α-amino acids</strong> have –NH<sub>2</sub> and –COOH on the same carbon; at the <strong>isoelectric point</strong> they exist as <strong>zwitterions</strong> (NH<sub>3</sub><sup>+</sup> and COO<sup>−</sup>) with no net charge. In acid they are cationic; in base, anionic.</p>",
+  "<h3>Proteins</h3><p>Amino acids join by <strong>condensation polymerisation</strong> through peptide (amide) bonds. Protein shape comes from hydrogen bonds, with secondary structures (α-helix, β-pleated sheet) stabilised by these bonds. Denaturation disrupts the structure, destroying function.</p>"
+ ],
+ "next": {
+  "id": "C2302",
+  "slug": "23.2-dna-cis-trans-in-biology",
+  "title": "23.2 - DNA & cis–trans in Biology"
+ }
+}

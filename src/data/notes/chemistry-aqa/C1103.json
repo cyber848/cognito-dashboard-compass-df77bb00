@@ -1,0 +1,19 @@
+{
+ "id": "C1103",
+ "slug": "11.3-free-radical-substitution",
+ "title": "11.3 - Free-Radical Substitution",
+ "objectives": [
+  "Describing the mechanism of chlorination of alkanes",
+  "Writing initiation, propagation and termination steps",
+  "Explaining the limitations of the reaction"
+ ],
+ "notes": [
+  "<h3>Three stages</h3><p><strong>Initiation</strong>: Cl<sub>2</sub> → 2Cl• under UV (homolytic fission). <strong>Propagation</strong>: Cl• + CH<sub>4</sub> → CH<sub>3</sub>• + HCl, then CH<sub>3</sub>• + Cl<sub>2</sub> → CH<sub>3</sub>Cl + Cl• — the radical is regenerated. <strong>Termination</strong>: two radicals combine, e.g. Cl• + CH<sub>3</sub>• → CH<sub>3</sub>Cl.</p>",
+  "<h3>Limitations</h3><p>The reaction gives mixtures of mono- and poly-substituted products and substitution at different positions, so it has low atom economy. Excess methane maximises monochlorination, and products must be separated by distillation.</p>"
+ ],
+ "next": {
+  "id": "C1201",
+  "slug": "12.1-nucleophilic-substitution",
+  "title": "12.1 - Nucleophilic Substitution"
+ }
+}

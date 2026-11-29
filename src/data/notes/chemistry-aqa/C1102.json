@@ -1,0 +1,18 @@
+{
+ "id": "C1102",
+ "slug": "11.2-combustion-of-alkanes",
+ "title": "11.2 - Combustion of Alkanes",
+ "objectives": [
+  "Writing equations for complete and incomplete combustion",
+  "Discussing pollutants and pollution control"
+ ],
+ "notes": [
+  "<h3>Complete and incomplete combustion</h3><p>Complete combustion gives CO<sub>2</sub> and H<sub>2</sub>O. Limited oxygen gives <strong>carbon monoxide</strong> (toxic), carbon (soot) or H<sub>2</sub>O only, reducing the energy released and poisoning catalysts.</p>",
+  "<h3>Pollutants</h3><p>Internal engines also produce NO and CO (from high-temperature combination of N<sub>2</sub> and O<sub>2</sub>), unburnt hydrocarbons and SO<sub>2</sub>. Catalytic converters remove NO<sub>x</sub>, CO and hydrocarbons, while low-sulfur fuels and flue-gas desulfurisation reduce acid rain.</p>"
+ ],
+ "next": {
+  "id": "C1103",
+  "slug": "11.3-free-radical-substitution",
+  "title": "11.3 - Free-Radical Substitution"
+ }
+}

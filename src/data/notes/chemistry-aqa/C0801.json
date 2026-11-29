@@ -1,0 +1,18 @@
+{
+ "id": "C0801",
+ "slug": "8.1-reactions-of-group-2-metals",
+ "title": "8.1 - Reactions of Group 2 Metals",
+ "objectives": [
+  "Describing reactions with water, oxygen and dilute acids",
+  "Explaining trends in reactivity down the group"
+ ],
+ "notes": [
+  "<h3>Reactions</h3><p>Group 2 metals form 2+ ions. Reactivity <strong>increases down the group</strong> because outer electrons are further from the nucleus and easier to lose. Magnesium reacts slowly with cold water but vigorously with steam (MgO + H<sub>2</sub>); calcium, strontium and barium react readily with cold water forming hydroxides and H<sub>2</sub>.</p>",
+  "<h3>With acids</h3><p>All Group 2 metals displace hydrogen from dilute HCl and H<sub>2</sub>SO<sub>4</sub>, forming salts. Barium sulfate is insoluble, which is why barium meals are safe for X-ray imaging of the gut.</p>"
+ ],
+ "next": {
+  "id": "C0802",
+  "slug": "8.2-group-2-compounds",
+  "title": "8.2 - Group 2 Compounds"
+ }
+}

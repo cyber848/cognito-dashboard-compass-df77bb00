@@ -1,6 +1,11 @@
 import { useMemo, useState } from "react";
-import type { Flashcard } from "../data/revision-data";
+import type { Flashcard, Subject } from "../data/revision-data";
 import { getAllFlashcards, getFlashcardsByModule, getModules } from "../data/revision-data";
+
+const SPEC = {
+  physics: { name: "A-Level Physics", code: "7408" },
+  chemistry: { name: "A-Level Chemistry", code: "7405" },
+} as const;
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -11,11 +16,10 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-const MODULE_LIST = getModules();
-
 type Phase = "select" | "study" | "results";
 
-export function FlashcardDeck() {
+export function FlashcardDeck({ subject }: { subject: Subject }) {
+  const MODULE_LIST = useMemo(() => getModules(subject), [subject]);
   const [phase, setPhase] = useState<Phase>("select");
   const [selectedModule, setSelectedModule] = useState<string | null>(null);
   const [cards, setCards] = useState<Flashcard[]>([]);
@@ -28,13 +32,13 @@ export function FlashcardDeck() {
   const moduleCardCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     for (const m of MODULE_LIST) {
-      counts[m] = getFlashcardsByModule(m).length;
+      counts[m] = getFlashcardsByModule(subject, m).length;
     }
     return counts;
-  }, []);
+  }, [subject, MODULE_LIST]);
 
   function startDeck(module: string, doShuffle: boolean) {
-    const fc = module === "__all__" ? getAllFlashcards() : getFlashcardsByModule(module);
+    const fc = module === "__all__" ? getAllFlashcards(subject) : getFlashcardsByModule(subject, module);
     setSelectedModule(module);
     setCards(doShuffle ? shuffle(fc) : fc);
     setCurrentIndex(0);
@@ -82,7 +86,7 @@ export function FlashcardDeck() {
         <div className="px-6 pb-6 md:px-0 lg:pb-9" data-seo-extended="true">
           <div className="rounded-md border-2 border-border-paper-default bg-surface-paper-raised px-7 py-4 shadow-paper max-tablet:px-6">
             <div className="text-2 font-medium leading-[1.65] text-text-ink-secondary">
-              <p className="mb-3 last:mb-0">Use flashcards to memorise the key facts for A-Level Physics AQA (7408). Flip each card to reveal the answer, then rate how well you knew it.</p>
+              <p className="mb-3 last:mb-0">Use flashcards to memorise the key facts for {SPEC[subject].name} AQA ({SPEC[subject].code}). Flip each card to reveal the answer, then rate how well you knew it.</p>
             </div>
           </div>
         </div>
@@ -95,7 +99,7 @@ export function FlashcardDeck() {
             >
               <div className="flex items-center justify-between">
                 <span className="font-bold text-text-brand-bold text-lg">All Modules</span>
-                <span className="rounded-full bg-overlay-black-default px-2.5 py-1 text-xs font-semibold text-text-brand-bold">{getAllFlashcards().length} cards</span>
+                <span className="rounded-full bg-overlay-black-default px-2.5 py-1 text-xs font-semibold text-text-brand-bold">{getAllFlashcards(subject).length} cards</span>
               </div>
               <p className="mt-2 text-sm text-text-ink-secondary">Study every flashcard across the whole specification.</p>
             </button>

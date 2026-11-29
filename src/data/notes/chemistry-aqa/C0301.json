@@ -1,0 +1,19 @@
+{
+ "id": "C0301",
+ "slug": "3.1-ionic-bonding",
+ "title": "3.1 - Ionic Bonding",
+ "objectives": [
+  "Describing ionic bonding and the octet rule",
+  "Explaining properties of ionic compounds",
+  "Drawing dot-and-cross diagrams"
+ ],
+ "notes": [
+  "<h3>Forming ions</h3><p><strong>Ionic bonding</strong> is the electrostatic attraction between oppositely charged ions. Metals lose electrons to form cations; non-metals gain electrons to form anions. Ions usually gain a full outer shell (a noble-gas configuration) — for example Na → Na<sup>+</sup> + e<sup>−</sup> and Cl + e<sup>−</sup> → Cl<sup>−</sup>.</p>",
+  "<h3>Properties of ionic compounds</h3><p>Giant ionic lattices give high melting points because strong electrostatic forces require lots of energy to overcome. They conduct when molten or dissolved (ions are mobile) but not when solid, and many dissolve in polar solvents. Ionic character increases with charge and decreases with ionic size.</p>"
+ ],
+ "next": {
+  "id": "C0302",
+  "slug": "3.2-covalent-dative-bonding",
+  "title": "3.2 - Covalent & Dative Bonding"
+ }
+}

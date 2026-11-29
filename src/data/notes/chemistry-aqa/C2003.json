@@ -1,0 +1,19 @@
+{
+ "id": "C2003",
+ "slug": "20.3-carboxylic-acids-derivatives",
+ "title": "20.3 - Carboxylic Acids & Derivatives",
+ "objectives": [
+  "Describing the acidity of carboxylic acids and their reactions",
+  "Explaining ester and acyl chloride formation and reactions",
+  "Comparing reactivities of acid derivatives"
+ ],
+ "notes": [
+  "<h3>Acidity and reactions</h3><p>Carboxylic acids are weak acids (partially dissociated) but strong enough to release CO<sub>2</sub> from hydrogencarbonate. They form salts with metals, bases and carbonates, and esters with alcohols (acid catalyst, reflux).</p>",
+  "<h3>Acyl chlorides</h3><p>Acid chlorides (RCOCl) are made from acids + SOCl<sub>2</sub> and are very reactive: they hydrolyse with water, form amides with ammonia/amines, and esters with alcohols/alcoholates, releasing HCl each time (white fumes). Their high reactivity comes from the electron-withdrawing Cl and the polarised carbonyl.</p>"
+ ],
+ "next": {
+  "id": "C2101",
+  "slug": "21.1-benzene-structure-bonding",
+  "title": "21.1 - Benzene Structure & Bonding"
+ }
+}

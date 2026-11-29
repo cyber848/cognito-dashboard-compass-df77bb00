@@ -1,0 +1,19 @@
+{
+ "id": "C1701",
+ "slug": "17.1-rate-equations-orders",
+ "title": "17.1 - Rate Equations & Orders",
+ "objectives": [
+  "Writing rate equations and defining order of reaction",
+  "Determining orders from concentration–time and rate–concentration data",
+  "Calculating the rate constant k"
+ ],
+ "notes": [
+  "<h3>Rate equations</h3><p>For rate = k[A]<sup>m</sup>[B]<sup>n</sup>, m and n are the <strong>orders</strong> with respect to each reactant, found only from experiment. Zero order means the concentration does not affect rate; first order rate ∝ [A]; second order rate ∝ [A]<sup>2</sup>. Overall order is m + n; k units depend on overall order.</p>",
+  "<h3>Finding orders</h3><p>A concentration–time graph with constant slope means zero order; a straight line through the origin on rate–concentration means first order; a curve means second. Half-life is constant for first-order reactions, which is how radioactive decay and drug elimination behave.</p>"
+ ],
+ "next": {
+  "id": "C1702",
+  "slug": "17.2-clock-reactions-arrhenius",
+  "title": "17.2 - Clock Reactions & Arrhenius"
+ }
+}

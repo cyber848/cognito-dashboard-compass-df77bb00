@@ -1,0 +1,996 @@
+[
+ {
+  "id": "cf1",
+  "topicId": "C0101",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Fundamental Particles & The Atom — what are the key ideas to learn?",
+  "back": "1. The charge and mass of protons, neutrons and electrons 2. Proton number, nucleon number and nuclide notation 3. Isotopes and how they differ 4. Why the relative atomic mass of an element is rarely a whole number"
+ },
+ {
+  "id": "cf2",
+  "topicId": "C0101",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Summarise Fundamental Particles & The Atom.",
+  "back": "Inside the atom An atom has a nucleus containing protons and neutrons, surrounded by electrons arranged in shells. Protons are positive (+1), neutrons neutral, and electrons negative (−1). Protons and neutrons have almost identical masses, about 1836 times that of an electron, so almost all of the atom's mass is in the nucleus. Notation and isotopes In nuclide notation A/Z X , Z is the proton (atomic) number and A the nucleon (mass) number. Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. Isotopes have identical chemical reactions because they have the same electron configuration, which is why relative atomic mass is a weighted mean of isotopic masses and is rarely a whole number."
+ },
+ {
+  "id": "cf3",
+  "topicId": "C0102",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Mass Spectrometry & Relative Atomic Mass — what are the key ideas to learn?",
+  "back": "1. How a time-of-flight (ToF) mass spectrometer works 2. How to calculate relative atomic mass from a mass spectrum 3. Interpreting fragmentation in a spectrum"
+ },
+ {
+  "id": "cf4",
+  "topicId": "C0102",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Summarise Mass Spectrometry & Relative Atomic Mass.",
+  "back": "Time-of-flight mass spectrometry In a ToF spectrometer the sample is vaporised and then ionised (by electron impact or electrospray). Ions are accelerated by an electric field so they all have the same kinetic energy, then enter a flight tube: lighter ions travel faster and reach the detector sooner. The time of flight depends on mass and charge, so the spectrum shows the mass-to-charge (m/z) ratios of the ions. Using a spectrum For an element, each peak is an isotope. The relative atomic mass is found by multiplying each isotopic mass by its relative abundance (peak height), adding these, and dividing by the total abundance. In a compound spectrum the molecular ion peak (M + ) gives the relative molecular mass, and smaller peaks are fragments."
+ },
+ {
+  "id": "cf5",
+  "topicId": "C0103",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Electron Configuration — what are the key ideas to learn?",
+  "back": "1. The arrangement of shells, subshells and orbitals 2. Writing electron configurations up to Z = 36 3. Why chromium and copper have unusual configurations"
+ },
+ {
+  "id": "cf6",
+  "topicId": "C0103",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Summarise Electron Configuration.",
+  "back": "Shells, subshells and orbitals Electrons occupy shells numbered 1, 2, 3..., which contain subshells (s, p, d, f). A subshell is made of orbitals , each holding a maximum of two electrons with opposite spins. Electrons fill the lowest-energy subshells first (1s 2s 2p 3s 3p 4s 3d 4p...) and fill orbitals singly before pairing. Exceptions Chromium is [Ar]3d 5 4s 1 and copper is [Ar]3d 10 4s 1 , not the expected 4s 2 arrangements: half-filled and fully-filled 3d subshells are more stable. When transition metals form ions, the 4s electrons are lost first."
+ },
+ {
+  "id": "cf7",
+  "topicId": "C0104",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Ionisation Energy — what are the key ideas to learn?",
+  "back": "1. Defining the first and successive ionisation energies 2. Explaining trends across a period and down a group 3. Identifying groups from successive ionisation energies"
+ },
+ {
+  "id": "cf8",
+  "topicId": "C0104",
+  "module": "Module 1 - Atomic Structure",
+  "front": "Summarise Ionisation Energy.",
+  "back": "Definitions The first ionisation energy is the energy required to remove one electron from each atom in one mole of gaseous atoms to form one mole of gaseous 1+ ions. Successive ionisation energies rise as each electron is removed from an increasingly positive ion. Trends Ionisation energy decreases down a group because shells are further from the nucleus and shielded by inner electrons. Across a period it increases as nuclear charge rises with similar shielding, with small dips at the start of the p-block (2p above 2s) and between paired electrons in the same orbital due to repulsion."
+ },
+ {
+  "id": "cf9",
+  "topicId": "C0201",
+  "module": "Module 2 - Amount of Substance",
+  "front": "The Mole & Avogadro Constant — what are the key ideas to learn?",
+  "back": "1. Using the mole as the unit of amount of substance 2. Converting between mass, moles and particles 3. Calculating using n = m / Mr"
+ },
+ {
+  "id": "cf10",
+  "topicId": "C0201",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise The Mole & Avogadro Constant.",
+  "back": "What a mole is One mole is the amount of substance containing as many particles as there are atoms in exactly 12 g of carbon-12. The Avogadro constant , 6.02 × 10 23 mol −1 , is the number of particles in one mole. Number of particles = moles × 6.02 × 10 23 . Moles from mass The key relationship is n = m / M , where n is moles, m the mass in grams and M the molar mass in g mol −1 . Molar masses are found by adding relative atomic masses, e.g. H 2 SO 4 has M = 98 g mol −1 . Converting everything to moles is the starting point of almost every calculation in chemistry."
+ },
+ {
+  "id": "cf11",
+  "topicId": "C0202",
+  "module": "Module 2 - Amount of Substance",
+  "front": "The Ideal Gas Equation — what are the key ideas to learn?",
+  "back": "1. Recalling and applying pV = nRT 2. Converting between the units required 3. Estimating molar mass from gas data"
+ },
+ {
+  "id": "cf12",
+  "topicId": "C0202",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise The Ideal Gas Equation.",
+  "back": "pV = nRT The ideal gas equation is pV = nRT with pressure in Pa, volume in m 3 , temperature in kelvin (°C + 273) and R = 8.31 J mol −1 K −1 . Unit conversion is the most common source of error: 100 kPa = 10 5 Pa, and 1 m 3 = 1000 dm 3 = 10 6 cm 3 . Applications Rearranged, n = pV/RT lets you find moles of gas from measured conditions; combined with n = m/M it gives the molar mass of a gas or volatile liquid, which helps identify an unknown molecular formula."
+ },
+ {
+  "id": "cf13",
+  "topicId": "C0203",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Empirical & Molecular Formulae — what are the key ideas to learn?",
+  "back": "1. Calculating empirical formula from percentage or mass data 2. Deducing molecular formula from empirical formula and Mr 3. Writing balanced equations from formulae"
+ },
+ {
+  "id": "cf14",
+  "topicId": "C0203",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise Empirical & Molecular Formulae.",
+  "back": "Empirical formula The empirical formula is the simplest whole-number ratio of atoms of each element in a compound. From percentage data, assume 100 g, convert each mass to moles (n = m/M), divide all values by the smallest, and scale to whole numbers. Molecular formula The molecular formula shows the actual number of atoms of each element in a molecule. It is a whole-number multiple of the empirical formula: find the multiple by dividing the molecular Mr by the empirical formula mass. For example, a compound with empirical formula CH 2 O and Mr = 180 has molecular formula C 6 H 12 O 6 ."
+ },
+ {
+  "id": "cf15",
+  "topicId": "C0204",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Percentage Yield — what are the key ideas to learn?",
+  "back": "1. Calculating theoretical yield from a balanced equation 2. Calculating percentage yield and atom economy 3. Discussing why yields are rarely 100%"
+ },
+ {
+  "id": "cf16",
+  "topicId": "C0204",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise Percentage Yield.",
+  "back": "Theoretical vs actual yield The theoretical yield is calculated from the limiting reagent using the balanced equation: convert its moles, use the stoichiometric ratio, convert back to mass. Percentage yield = (actual yield ÷ theoretical yield) × 100. Why yields are below 100% Real reactions lose product through incomplete conversion (equilibria), side reactions, and losses during transfers such as filtration and recrystallisation. Chemists in industry maximise yield by optimising temperature, pressure and recycling unreacted materials."
+ },
+ {
+  "id": "cf17",
+  "topicId": "C0205",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Atom Economy — what are the key ideas to learn?",
+  "back": "1. Calculating atom economy of a reaction 2. Comparing routes by atom economy 3. Explaining the link to sustainable chemistry"
+ },
+ {
+  "id": "cf18",
+  "topicId": "C0205",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise Atom Economy.",
+  "back": "Definition Atom economy = (Mr of desired product ÷ total Mr of all products) × 100. It measures the proportion of reactant atoms that end up in the useful product, unlike yield, which measures efficiency of the actual conversion. Sustainability A high atom economy means less waste, so it is central to sustainable chemistry . For example, producing ethanol by fermentation gives only ethanol as product (100% atom economy), whereas hydration of ethene with a catalyst is also 100%, but addition reactions generally beat substitution reactions, which always produce a by-product."
+ },
+ {
+  "id": "cf19",
+  "topicId": "C0206",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Moles in Solution — what are the key ideas to learn?",
+  "back": "1. Using c = n / V for solutions 2. Calculating concentrations in mol dm−3 and g dm−3 3. Performing dilution calculations"
+ },
+ {
+  "id": "cf20",
+  "topicId": "C0206",
+  "module": "Module 2 - Amount of Substance",
+  "front": "Summarise Moles in Solution.",
+  "back": "Concentration Concentration is measured in mol dm −3 : c = n / V where V is in dm 3 (1 dm 3 = 1000 cm 3 ). To convert mol dm −3 to g dm −3 , multiply by the molar mass. Dilutions When a solution is diluted, moles of solute are unchanged, so c 1 V 1 = c 2 V 2 . Standard solutions are made by dissolving an accurately weighed solute and making up to a known volume in a volumetric flask."
+ },
+ {
+  "id": "cf21",
+  "topicId": "C0301",
+  "module": "Module 3 - Bonding",
+  "front": "Ionic Bonding — what are the key ideas to learn?",
+  "back": "1. Describing ionic bonding and the octet rule 2. Explaining properties of ionic compounds 3. Drawing dot-and-cross diagrams"
+ },
+ {
+  "id": "cf22",
+  "topicId": "C0301",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Ionic Bonding.",
+  "back": "Forming ions Ionic bonding is the electrostatic attraction between oppositely charged ions. Metals lose electrons to form cations; non-metals gain electrons to form anions. Ions usually gain a full outer shell (a noble-gas configuration) — for example Na → Na + + e − and Cl + e − → Cl − . Properties of ionic compounds Giant ionic lattices give high melting points because strong electrostatic forces require lots of energy to overcome. They conduct when molten or dissolved (ions are mobile) but not when solid, and many dissolve in polar solvents. Ionic character increases with charge and decreases with ionic size."
+ },
+ {
+  "id": "cf23",
+  "topicId": "C0302",
+  "module": "Module 3 - Bonding",
+  "front": "Covalent & Dative Bonding — what are the key ideas to learn?",
+  "back": "1. Describing covalent, single, double and triple bonds 2. Drawing dot-and-cross and displayed formulae 3. Recognising dative covalent (coordinate) bonds"
+ },
+ {
+  "id": "cf24",
+  "topicId": "C0302",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Covalent & Dative Bonding.",
+  "back": "Sharing electrons A covalent bond is the electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms. Single bonds share one pair; double and triple bonds share two and three pairs, and are shorter and stronger. Dative bonds In a dative covalent (coordinate) bond both electrons come from the same atom, as in NH 4 + and H 3 O + . Once formed it is identical in strength and length to an ordinary covalent bond. Simple molecules have low melting points because only weak intermolecular forces separate the molecules, even though the covalent bonds themselves are strong."
+ },
+ {
+  "id": "cf25",
+  "topicId": "C0303",
+  "module": "Module 3 - Bonding",
+  "front": "Metallic Bonding — what are the key ideas to learn?",
+  "back": "1. Describing metallic bonding 2. Relating bonding to melting point and conductivity of metals"
+ },
+ {
+  "id": "cf26",
+  "topicId": "C0303",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Metallic Bonding.",
+  "back": "A lattice of ions in a sea of electrons In a metal, atoms release their outer electrons to form a lattice of positive ions surrounded by delocalised electrons . The electrostatic attraction between the ions and the electron sea is the metallic bond . Consequences Delocalised electrons move freely, so metals conduct electricity and heat well. The layers of ions can slide past each other, making metals malleable. Melting points rise with the charge on the cation and smaller ionic radius, since more electrons strengthen the attraction — compare Na with Mg and Al."
+ },
+ {
+  "id": "cf27",
+  "topicId": "C0304",
+  "module": "Module 3 - Bonding",
+  "front": "Shapes of Molecules — what are the key ideas to learn?",
+  "back": "1. Applying electron-pair repulsion theory 2. Predicting shapes and bond angles up to six electron pairs 3. Accounting for lone-pair repulsion"
+ },
+ {
+  "id": "cf28",
+  "topicId": "C0304",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Shapes of Molecules.",
+  "back": "Electron-pair repulsion Electron pairs around a central atom repel and move as far apart as possible. The order of repulsion is lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair , so lone pairs compress bond angles by about 2.5° each. Common shapes Four bonding pairs give tetrahedral (109.5°, CH 4 ); three bonding pairs with one lone pair give trigonal pyramidal (107°, NH 3 ); two bonding pairs with two lone pairs give non-linear (104.5°, H 2 O). Six pairs give octahedral (90°, SF 6 ); three pairs give trigonal planar (120°, BF 3 )."
+ },
+ {
+  "id": "cf29",
+  "topicId": "C0305",
+  "module": "Module 3 - Bonding",
+  "front": "Electronegativity & Polarity — what are the key ideas to learn?",
+  "back": "1. Defining electronegativity 2. Explaining polar bonds and polar molecules 3. Predicting molecule polarity from shape"
+ },
+ {
+  "id": "cf30",
+  "topicId": "C0305",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Electronegativity & Polarity.",
+  "back": "Bond polarity Electronegativity is the power of an atom to attract the pair of electrons in a covalent bond. It increases across a period and decreases down a group. When two bonded atoms differ in electronegativity, the bond is polar , with δ+ and δ− partial charges. Molecule polarity A molecule with polar bonds may still be non-polar overall if the dipoles cancel by symmetry: CO 2 is non-polar (linear) while H 2 O is polar (non-linear). Symmetrical molecules like CCl 4 have polar bonds but no overall dipole."
+ },
+ {
+  "id": "cf31",
+  "topicId": "C0306",
+  "module": "Module 3 - Bonding",
+  "front": "Intermolecular Forces — what are the key ideas to learn?",
+  "back": "1. Describing London forces, permanent dipoles and hydrogen bonding 2. Ranking the strengths of the three forces 3. Explaining anomalous boiling points using hydrogen bonding"
+ },
+ {
+  "id": "cf32",
+  "topicId": "C0306",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise Intermolecular Forces.",
+  "back": "Three types of force London (dispersion) forces arise from fluctuating instantaneous dipoles induced in all molecules; they grow with the number of electrons. Permanent dipole–dipole forces act between molecules with permanent dipoles. Hydrogen bonding is the strongest, occurring when H is bonded to N, O or F and attracted to a lone pair on another N, O or F. Effects on properties Boiling points rise down the noble gases and alkanes as London forces strengthen. Water's boiling point is anomalously high because hydrogen bonds must be broken, and ice floats because hydrogen bonds hold open a less dense lattice. Hydrogen bonds also explain the solubility of alcohols and ammonia in water."
+ },
+ {
+  "id": "cf33",
+  "topicId": "C0307",
+  "module": "Module 3 - Bonding",
+  "front": "States of Matter — what are the key ideas to learn?",
+  "back": "1. Relating the four types of crystal structure to their properties 2. Comparing melting points of ionic, molecular, macromolecular and metallic structures"
+ },
+ {
+  "id": "cf34",
+  "topicId": "C0307",
+  "module": "Module 3 - Bonding",
+  "front": "Summarise States of Matter.",
+  "back": "Structure and properties Ionic crystals conduct only when molten and have high melting points. Simple molecular substances have low melting points, no conductivity, and are often soluble in non-polar solvents. Macromolecular structures like diamond (tetrahedral, hardest natural material) and graphite (layers that slide, delocalised electrons conduct) have very high melting points. Metals conduct and are malleable due to delocalised electrons and sliding layers. Comparing melting points Melting point order usually: simple molecular"
+ },
+ {
+  "id": "cf35",
+  "topicId": "C0401",
+  "module": "Module 4 - Energetics",
+  "front": "Enthalpy Changes — what are the key ideas to learn?",
+  "back": "1. Defining enthalpy change, exothermic and endothermic 2. Using standard enthalpies of formation and combustion 3. Writing thermochemical equations"
+ },
+ {
+  "id": "cf36",
+  "topicId": "C0401",
+  "module": "Module 4 - Energetics",
+  "front": "Summarise Enthalpy Changes.",
+  "back": "Exothermic and endothermic The enthalpy change ΔH is the heat energy change at constant pressure. Exothermic reactions release energy (ΔH negative, e.g. combustion); endothermic reactions absorb energy (ΔH positive, e.g. thermal decomposition). Bonds broken absorb energy; bonds made release it. Standard conditions Standard enthalpy changes (labelled ⦵) are measured at 100 kPa and a stated temperature, usually 298 K, with substances in their standard states. The standard enthalpy of formation is forming one mole of a compound from its elements; of combustion is completely burning one mole in excess oxygen."
+ },
+ {
+  "id": "cf37",
+  "topicId": "C0402",
+  "module": "Module 4 - Energetics",
+  "front": "Calorimetry — what are the key ideas to learn?",
+  "back": "1. Using q = mcΔT to find enthalpy changes 2. Calculating molar enthalpy change from experimental data 3. Discussing sources of error and how to reduce them"
+ },
+ {
+  "id": "cf38",
+  "topicId": "C0402",
+  "module": "Module 4 - Energetics",
+  "front": "Summarise Calorimetry.",
+  "back": "Measuring heat In calorimetry, q = mcΔT , where m is the mass of water (or solution) heated in grams, c = 4.18 J g −1 K −1 and ΔT the temperature change. Moles of the limiting reactant convert q into a molar enthalpy, with the sign set by whether heat was released or absorbed. Accuracy Heat loss to the surroundings makes measured combustion enthalpies less exothermic than data-book values. Errors are reduced with a lid, insulation, a flame close to the can, and by extrapolating a temperature–time graph to find the true ΔT at the moment of mixing."
+ },
+ {
+  "id": "cf39",
+  "topicId": "C0403",
+  "module": "Module 4 - Energetics",
+  "front": "Hess's Law — what are the key ideas to learn?",
+  "back": "1. Stating Hess's law 2. Constructing enthalpy cycles for formation and combustion data 3. Calculating unknown enthalpy changes"
+ },
+ {
+  "id": "cf40",
+  "topicId": "C0403",
+  "module": "Module 4 - Energetics",
+  "front": "Summarise Hess's Law.",
+  "back": "Path independence Hess's law : the enthalpy change of a reaction is independent of the route taken. This lets you find ΔH values that cannot be measured directly by constructing an enthalpy cycle . Typical cycles Using combustion data, ΔH reaction = ΣΔH c (reactants) − ΣΔH c (products). Using formation data, ΔH reaction = ΣΔH f (products) − ΣΔH f (reactants). Always multiply by coefficients of the balanced equation and keep state symbols consistent."
+ },
+ {
+  "id": "cf41",
+  "topicId": "C0404",
+  "module": "Module 4 - Energetics",
+  "front": "Bond Enthalpies — what are the key ideas to learn?",
+  "back": "1. Using average bond enthalpies to estimate ΔH 2. Explaining why data-book values differ from measured values"
+ },
+ {
+  "id": "cf42",
+  "topicId": "C0404",
+  "module": "Module 4 - Energetics",
+  "front": "Summarise Bond Enthalpies.",
+  "back": "Estimating ΔH The bond enthalpy is the energy to break one mole of a specified bond in the gas phase. ΔH ≈ Σ(bond enthalpies broken) − Σ(bond enthalpies made). Breakage is endothermic (+) and formation exothermic (−). Limits of the method Average bond enthalpies are means across different compounds, so estimates differ from measured values. The method also assumes all species are gaseous, so it cannot be applied to reactions involving solids or liquids without extra enthalpy changes."
+ },
+ {
+  "id": "cf43",
+  "topicId": "C0501",
+  "module": "Module 5 - Kinetics",
+  "front": "Collision Theory — what are the key ideas to learn?",
+  "back": "1. Explaining reactions in terms of collisions and activation energy 2. Describing the effect of concentration, pressure, surface area and temperature on rate 3. Sketching and using Maxwell–Boltzmann distributions"
+ },
+ {
+  "id": "cf44",
+  "topicId": "C0501",
+  "module": "Module 5 - Kinetics",
+  "front": "Summarise Collision Theory.",
+  "back": "Successful collisions Reactions occur when particles collide with at least the activation energy (E a ) and with the correct orientation. Rate depends on the frequency of successful collisions. Changing the rate Increasing concentration, pressure or surface area increases collision frequency, so rate rises. Increasing temperature gives particles more kinetic energy so a much greater proportion exceed E a — shown on a Maxwell–Boltzmann distribution as the curve flattening and shifting right, with the area under the curve (total particles) unchanged."
+ },
+ {
+  "id": "cf45",
+  "topicId": "C0502",
+  "module": "Module 5 - Kinetics",
+  "front": "Catalysts — what are the key ideas to learn?",
+  "back": "1. Explaining how catalysts work using energy profiles 2. Recalling examples of industrial catalysts"
+ },
+ {
+  "id": "cf46",
+  "topicId": "C0502",
+  "module": "Module 5 - Kinetics",
+  "front": "Summarise Catalysts.",
+  "back": "Lowering the barrier A catalyst increases the rate of a reaction by providing an alternative route of lower activation energy. It is not consumed, so a small amount works indefinitely, and it does not change ΔH or the position of equilibrium — only how quickly it is reached. Energy profiles On a Maxwell–Boltzmann diagram a catalysed reaction has a lower E a line, so a larger proportion of particles can react, even at the same temperature. Examples include iron in the Haber process, vanadium(V) oxide in the Contact process, and nickel in hydrogenation."
+ },
+ {
+  "id": "cf47",
+  "topicId": "C0601",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "Reversible Reactions & Le Chatelier — what are the key ideas to learn?",
+  "back": "1. Describing dynamic equilibrium 2. Predicting shifts using Le Chatelier's principle 3. Applying this to the Haber process compromise"
+ },
+ {
+  "id": "cf48",
+  "topicId": "C0601",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "Summarise Reversible Reactions & Le Chatelier.",
+  "back": "Dynamic equilibrium In a closed system a reversible reaction reaches dynamic equilibrium when forward and reverse rates are equal and concentrations stay constant. Le Chatelier's principle : when conditions change, the equilibrium shifts to oppose the change. Shifting position Adding reactant or removing product shifts equilibrium to the right; increasing pressure shifts towards fewer gas moles; heating favours the endothermic direction. The Haber process uses ~450 °C (a compromise between rate and yield), high pressure, and an iron catalyst, with ammonia removed to keep the yield rising."
+ },
+ {
+  "id": "cf49",
+  "topicId": "C0602",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "The Equilibrium Constant Kc — what are the key ideas to learn?",
+  "back": "1. Writing Kc expressions from balanced equations 2. Calculating Kc and deducing equilibrium composition 3. Interpreting the size and units of Kc"
+ },
+ {
+  "id": "cf50",
+  "topicId": "C0602",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "Summarise The Equilibrium Constant Kc.",
+  "back": "The expression For aA + bB ⇌ cC + dD, K c = [C] c [D] d / [A] a [B] b , using equilibrium concentrations in mol dm −3 . Solids and pure liquids are omitted. Units depend on the numbers of moles on each side. Interpreting Kc A large K means products dominate; a small K means reactants do. K changes only with temperature — increasing temperature changes K in the direction predicted by Le Chatelier, while concentration and pressure changes shift position without changing K."
+ },
+ {
+  "id": "cf51",
+  "topicId": "C0603",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "Oxidation, Reduction & Redox Equations — what are the key ideas to learn?",
+  "back": "1. Assigning oxidation numbers 2. Identifying oxidising and reducing agents 3. Writing balanced half-equations and full redox equations"
+ },
+ {
+  "id": "cf52",
+  "topicId": "C0603",
+  "module": "Module 6 - Equilibria & Redox",
+  "front": "Summarise Oxidation, Reduction & Redox Equations.",
+  "back": "Oxidation numbers Oxidation is loss, reduction is gain of electrons. Oxidation number rules: elements = 0; oxygen −2 (except peroxides); hydrogen +1 (except hydrides); the sum equals the overall charge. Oxidation numbers rise in oxidation and fall in reduction. Balancing redox Balance half-equations for atoms then charge with electrons, combine so electrons cancel, and check charges and atoms balance. For example MnO 4 − + 8H + + 5Fe 2+ → Mn 2+ + 4H 2 O + 5Fe 3+ ."
+ },
+ {
+  "id": "cf53",
+  "topicId": "C0701",
+  "module": "Module 7 - Periodicity",
+  "front": "Trends in Period 3 — what are the key ideas to learn?",
+  "back": "1. Describing trends in atomic radius, melting point and first ionisation energy across period 3 2. Explaining trends using structure and bonding"
+ },
+ {
+  "id": "cf54",
+  "topicId": "C0701",
+  "module": "Module 7 - Periodicity",
+  "front": "Summarise Trends in Period 3.",
+  "back": "Atomic radius and ionisation energy Across period 3, atomic radius decreases because nuclear charge increases while shielding stays similar, pulling electrons closer. First ionisation energy therefore generally increases, with dips after the third and fifth electrons enter new subshells. Melting point Melting points follow the bonding: Na, Mg, Al are metallic (rising as more delocalised electrons join), Si is macromolecular (very high), then P 4 , S 8 , Cl 2 are simple molecular (low, decreasing as molecules get smaller), and Ar is monatomic (lowest)."
+ },
+ {
+  "id": "cf55",
+  "topicId": "C0702",
+  "module": "Module 7 - Periodicity",
+  "front": "Reactions of Period 3 Elements — what are the key ideas to learn?",
+  "back": "1. Describing reactions of Na, Mg and period 3 oxides with water and oxygen 2. Explaining acid–base character of the oxides"
+ },
+ {
+  "id": "cf56",
+  "topicId": "C0702",
+  "module": "Module 7 - Periodicity",
+  "front": "Summarise Reactions of Period 3 Elements.",
+  "back": "Metals with water and oxygen Sodium reacts vigorously with cold water forming NaOH and H 2 ; magnesium reacts slowly with cold water but faster with steam to give MgO and H 2 . Both burn in oxygen to form ionic oxides. Acid–base character of oxides Na 2 O and MgO are basic, reacting with water to give alkaline solutions. Al 2 O 3 is amphoteric, reacting with both acids and bases. SiO 2 is weakly acidic and P 4 O 10 , SO 2 , SO 3 are strongly acidic — the character changes across the period from ionic basic oxides to covalent acidic ones."
+ },
+ {
+  "id": "cf57",
+  "topicId": "C0801",
+  "module": "Module 8 - Group 2, The Alkaline Earth Metals",
+  "front": "Reactions of Group 2 Metals — what are the key ideas to learn?",
+  "back": "1. Describing reactions with water, oxygen and dilute acids 2. Explaining trends in reactivity down the group"
+ },
+ {
+  "id": "cf58",
+  "topicId": "C0801",
+  "module": "Module 8 - Group 2, The Alkaline Earth Metals",
+  "front": "Summarise Reactions of Group 2 Metals.",
+  "back": "Reactions Group 2 metals form 2+ ions. Reactivity increases down the group because outer electrons are further from the nucleus and easier to lose. Magnesium reacts slowly with cold water but vigorously with steam (MgO + H 2 ); calcium, strontium and barium react readily with cold water forming hydroxides and H 2 . With acids All Group 2 metals displace hydrogen from dilute HCl and H 2 SO 4 , forming salts. Barium sulfate is insoluble, which is why barium meals are safe for X-ray imaging of the gut."
+ },
+ {
+  "id": "cf59",
+  "topicId": "C0802",
+  "module": "Module 8 - Group 2, The Alkaline Earth Metals",
+  "front": "Group 2 Compounds — what are the key ideas to learn?",
+  "back": "1. Describing trends in solubility of hydroxides and sulfates 2. Recalling uses of Group 2 compounds in agriculture and medicine"
+ },
+ {
+  "id": "cf60",
+  "topicId": "C0802",
+  "module": "Module 8 - Group 2, The Alkaline Earth Metals",
+  "front": "Summarise Group 2 Compounds.",
+  "back": "Solubility trends Hydroxides become more soluble down the group (Mg(OH) 2 insoluble, Ba(OH) 2 very soluble, giving alkaline solutions). Sulfates become less soluble down the group (MgSO 4 soluble, BaSO 4 insoluble). Uses Ca(OH) 2 (slaked lime) neutralises acidic soil and Flue gas; CaCO 3 neutralises acidic lakes; Mg(OH) 2 is an antacid (milk of magnesia); BaSO 4 is used in barium meals because its insolubility makes it non-toxic."
+ },
+ {
+  "id": "cf61",
+  "topicId": "C0901",
+  "module": "Module 9 - Group 7, The Halogens",
+  "front": "Trends & Reactions of the Halogens — what are the key ideas to learn?",
+  "back": "1. Describing physical state and reactivity trends down group 7 2. Explaining reactivity using oxidation and displacement 3. Recalling tests for halide ions"
+ },
+ {
+  "id": "cf62",
+  "topicId": "C0901",
+  "module": "Module 9 - Group 7, The Halogens",
+  "front": "Summarise Trends & Reactions of the Halogens.",
+  "back": "Down the group Chlorine (gas), bromine (red-brown liquid) and iodine (grey solid) show decreasing reactivity down the group: the incoming electron is attracted less strongly to larger atoms further from the nucleus, and shielding increases. Each halogen is a stronger oxidising agent than those below it. Displacement and tests A more reactive halogen displaces a less reactive halide from solution — chlorine displaces bromide and iodide. Add AgNO 3 then dilute NH 3 : chloride gives a white ppt soluble in dilute NH 3 , bromide cream (soluble in concentrated), iodide yellow (insoluble)."
+ },
+ {
+  "id": "cf63",
+  "topicId": "C0902",
+  "module": "Module 9 - Group 7, The Halogens",
+  "front": "Halide Ions & Disproportionation — what are the key ideas to learn?",
+  "back": "1. Explaining redox reactions of halogens with halide solutions 2. Describing disproportionation reactions of chlorine with water and alkali 3. Recalling uses of chlorine in water treatment"
+ },
+ {
+  "id": "cf64",
+  "topicId": "C0902",
+  "module": "Module 9 - Group 7, The Halogens",
+  "front": "Summarise Halide Ions & Disproportionation.",
+  "back": "Redox with halides When chlorine reacts with bromide ions, chlorine is reduced (0 to −1) and bromide oxidised (−1 to 0): Cl 2 + 2Br − → 2Cl − + Br 2 . Reactivity comparisons are made by these displacement experiments. Disproportionation In disproportionation an element is simultaneously oxidised and reduced. Cl 2 + H 2 O ⇌ HClO + HCl (water treatment), and Cl 2 + 2NaOH → NaCl + NaClO + H 2 O (making bleach). Benefits of chlorinated water must be weighed against risks such as possible formation of chlorinated hydrocarbons."
+ },
+ {
+  "id": "cf65",
+  "topicId": "C1001",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Nomenclature & Representation — what are the key ideas to learn?",
+  "back": "1. Using IUPAC rules to name organic compounds 2. Drawing molecular, displayed and skeletal formulae 3. Classifying reactions and functional groups"
+ },
+ {
+  "id": "cf66",
+  "topicId": "C1001",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Summarise Nomenclature & Representation.",
+  "back": "Naming compounds IUPAC names combine a root (meth-, eth-, prop-...), a suffix for the main functional group, and prefixes for substituents with locants. The lowest locants are used, and functional group priority runs: carboxylic acids > aldehydes > ketones > alcohols > alkenes. Formulae and groups Organic structures are shown as molecular (C 2 H 6 ), displayed (every bond drawn) or skeletal formulae. Key functional groups include alkenes (C=C), alcohols (–OH), aldehydes (–CHO), ketones (–CO–), carboxylic acids (–COOH) and haloalkanes. Reactions are classified as addition, substitution, elimination, oxidation, reduction or hydrolysis."
+ },
+ {
+  "id": "cf67",
+  "topicId": "C1002",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Isomerism — what are the key ideas to learn?",
+  "back": "1. Distinguishing structural isomerism types 2. Describing E/Z and cis–trans stereoisomerism 3. Explaining why restricted rotation causes stereoisomers"
+ },
+ {
+  "id": "cf68",
+  "topicId": "C1002",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Summarise Isomerism.",
+  "back": "Structural isomers Structural isomers have the same molecular formula but different structures: chain (branched differently), position (functional group elsewhere) or functional group (different groups entirely, like aldehydes and ketones). Stereoisomers E/Z isomerism arises around a C=C double bond, which cannot rotate freely; each carbon must carry two different groups. Identical groups on the same side give Z (cis); opposite sides give E (trans). Isomers differ in physical properties and sometimes biology — the drug thalidomide is a famous example."
+ },
+ {
+  "id": "cf69",
+  "topicId": "C1003",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Reaction Mechanisms & Hazards — what are the key ideas to learn?",
+  "back": "1. Using curly arrows and displayed formulae in mechanisms 2. Describing homolytic and heterolytic fission 3. Assessing risks in organic preparation"
+ },
+ {
+  "id": "cf70",
+  "topicId": "C1003",
+  "module": "Module 10 - Introduction to Organic Chemistry",
+  "front": "Summarise Reaction Mechanisms & Hazards.",
+  "back": "Drawing mechanisms Mechanisms use curly arrows to show electron-pair movement: a double-headed arrow moves a pair, a single-headed (fishhook) arrow a single electron. Heterolytic fission gives ions; homolytic fission gives radicals, each taking one electron. Safety in practice Organic preparation involves flammable solvents and hazardous reagents, so risks are controlled with fume cupboards, reflux instead of open flames, and quickfit apparatus. Hazard symbols and risk assessments are required for every reagent used."
+ },
+ {
+  "id": "cf71",
+  "topicId": "C1101",
+  "module": "Module 11 - Alkanes",
+  "front": "Fractional Distillation & Cracking — what are the key ideas to learn?",
+  "back": "1. Describing fractional distillation of crude oil 2. Explaining why cracking is needed and its types"
+ },
+ {
+  "id": "cf72",
+  "topicId": "C1101",
+  "module": "Module 11 - Alkanes",
+  "front": "Summarise Fractional Distillation & Cracking.",
+  "back": "Separating crude oil Crude oil is a mixture of alkanes separated by fractional distillation : fractions vaporise in a tower and condense at different heights according to boiling point, which rises with chain length because London forces strengthen. Cracking Demand for short-chain alkanes exceeds supply, so long-chain fractions are cracked — broken into shorter, more useful molecules including alkenes. Thermal cracking uses high temperature and pressure; catalytic cracking uses a zeolite catalyst at lower severity and gives branched alkanes for fuels."
+ },
+ {
+  "id": "cf73",
+  "topicId": "C1102",
+  "module": "Module 11 - Alkanes",
+  "front": "Combustion of Alkanes — what are the key ideas to learn?",
+  "back": "1. Writing equations for complete and incomplete combustion 2. Discussing pollutants and pollution control"
+ },
+ {
+  "id": "cf74",
+  "topicId": "C1102",
+  "module": "Module 11 - Alkanes",
+  "front": "Summarise Combustion of Alkanes.",
+  "back": "Complete and incomplete combustion Complete combustion gives CO 2 and H 2 O. Limited oxygen gives carbon monoxide (toxic), carbon (soot) or H 2 O only, reducing the energy released and poisoning catalysts. Pollutants Internal engines also produce NO and CO (from high-temperature combination of N 2 and O 2 ), unburnt hydrocarbons and SO 2 . Catalytic converters remove NO x , CO and hydrocarbons, while low-sulfur fuels and flue-gas desulfurisation reduce acid rain."
+ },
+ {
+  "id": "cf75",
+  "topicId": "C1103",
+  "module": "Module 11 - Alkanes",
+  "front": "Free-Radical Substitution — what are the key ideas to learn?",
+  "back": "1. Describing the mechanism of chlorination of alkanes 2. Writing initiation, propagation and termination steps 3. Explaining the limitations of the reaction"
+ },
+ {
+  "id": "cf76",
+  "topicId": "C1103",
+  "module": "Module 11 - Alkanes",
+  "front": "Summarise Free-Radical Substitution.",
+  "back": "Three stages Initiation : Cl 2 → 2Cl• under UV (homolytic fission). Propagation : Cl• + CH 4 → CH 3 • + HCl, then CH 3 • + Cl 2 → CH 3 Cl + Cl• — the radical is regenerated. Termination : two radicals combine, e.g. Cl• + CH 3 • → CH 3 Cl. Limitations The reaction gives mixtures of mono- and poly-substituted products and substitution at different positions, so it has low atom economy. Excess methane maximises monochlorination, and products must be separated by distillation."
+ },
+ {
+  "id": "cf77",
+  "topicId": "C1201",
+  "module": "Module 12 - Halogenoalkanes",
+  "front": "Nucleophilic Substitution — what are the key ideas to learn?",
+  "back": "1. Describing the SN1/SN2-style substitution of halogenoalkanes 2. Comparing rates for Cl, Br and I derivatives 3. Relating the reaction to the carbon–halogen bond strength"
+ },
+ {
+  "id": "cf78",
+  "topicId": "C1201",
+  "module": "Module 12 - Halogenoalkanes",
+  "front": "Summarise Nucleophilic Substitution.",
+  "back": "The mechanism Halogenoalkanes react with OH − by nucleophilic substitution : the nucleophile attacks the δ+ carbon, and the halide leaves. Curly arrows show the attack and the C–X bond breaking to X − . Bond strength controls rate C–I bonds are weakest and longest, so iodoalkanes react fastest; fluoroalkanes barely react. Rates are measured by warming with aqueous silver nitrate in ethanol: the precipitate of AgX appears fastest for iodide."
+ },
+ {
+  "id": "cf79",
+  "topicId": "C1202",
+  "module": "Module 12 - Halogenoalkanes",
+  "front": "Elimination & Uses — what are the key ideas to learn?",
+  "back": "1. Describing elimination with hydroxide in ethanol 2. Contrasting substitution and elimination conditions 3. Linking halogenoalkanes to ozone depletion"
+ },
+ {
+  "id": "cf80",
+  "topicId": "C1202",
+  "module": "Module 12 - Halogenoalkanes",
+  "front": "Summarise Elimination & Uses.",
+  "back": "Elimination With hot, concentrated ethanolic KOH, halogenoalkanes undergo elimination , losing HX and forming an alkene. Aqueous conditions favour substitution to alcohols; alcoholic conditions favour elimination. The mechanism shows OH − removing a β-hydrogen as the halide leaves. Ozone depletion CFCs were used as refrigerants but release Cl• radicals in the stratosphere: Cl• + O 3 → ClO• + O 2 , and ClO• + O → Cl• + O 2 — the radical is regenerated and acts as a catalyst for ozone destruction. HFCs replaced CFCs because C–H bonds break instead."
+ },
+ {
+  "id": "cf81",
+  "topicId": "C1301",
+  "module": "Module 13 - Alkenes",
+  "front": "Structure, Bonding & Reactivity — what are the key ideas to learn?",
+  "back": "1. Describing the π bond and its consequences 2. Explaining why alkenes are more reactive than alkanes"
+ },
+ {
+  "id": "cf82",
+  "topicId": "C1301",
+  "module": "Module 13 - Alkenes",
+  "front": "Summarise Structure, Bonding & Reactivity.",
+  "back": "The C=C double bond The C=C consists of a σ bond plus a π bond formed by sideways overlap of p orbitals. The π electron cloud sits above and below the bond plane, making it an area of high electron density and locking the bond, giving rise to E/Z isomerism. Reactivity The π bond's high electron density attracts electrophiles, and its lower bond enthalpy than the σ bond means it breaks preferentially — so alkenes undergo electrophilic addition , unlike the unreactive, non-polar σ bonds of alkanes."
+ },
+ {
+  "id": "cf83",
+  "topicId": "C1302",
+  "module": "Module 13 - Alkenes",
+  "front": "Electrophilic Addition — what are the key ideas to learn?",
+  "back": "1. Describing the mechanism with HBr, Br2 and H2SO4 2. Explaining Markovnikov's rule using carbocation stability"
+ },
+ {
+  "id": "cf84",
+  "topicId": "C1302",
+  "module": "Module 13 - Alkenes",
+  "front": "Summarise Electrophilic Addition.",
+  "back": "Mechanism Alkenes react with electrophiles by electrophilic addition : the π pair attacks the electrophile (e.g. Brδ+ in Br–Br), forming a carbocation intermediate and a halide ion; the halide then attacks the positive carbon. The bromine water test (decolourisation) identifies alkenes. Markovnikov's rule With unsymmetrical alkenes, H attaches to the carbon with more hydrogens, giving the more stable carbocation (more alkyl groups donating electron density), so the major product has the new group on the more substituted carbon."
+ },
+ {
+  "id": "cf85",
+  "topicId": "C1303",
+  "module": "Module 13 - Alkenes",
+  "front": "Alkene Polymers — what are the key ideas to learn?",
+  "back": "1. Describing addition polymerisation 2. Discussing uses and environmental problems of polymers 3. Introducing biodegradable alternatives"
+ },
+ {
+  "id": "cf86",
+  "topicId": "C1303",
+  "module": "Module 13 - Alkenes",
+  "front": "Summarise Alkene Polymers.",
+  "back": "Addition polymers Alkenes join without losing atoms to form addition polymers like poly(ethene) and PVC. The repeating unit shows the C–C backbone with the side group; no by-product is formed, so atom economy is 100%. Environmental issues Poly(alkenes) are resistant to attack, so waste accumulates. Solutions include combustion for energy, recycling, use of biodegradable polymers (e.g. polylactic acid, where ester bonds are hydrolysed) and photodegradable polymers with starch or light-sensitive additives."
+ },
+ {
+  "id": "cf87",
+  "topicId": "C1401",
+  "module": "Module 14 - Alcohols",
+  "front": "Classification & Preparation — what are the key ideas to learn?",
+  "back": "1. Classifying alcohols as primary, secondary and tertiary 2. Describing industrial production by hydration of alkenes and fermentation"
+ },
+ {
+  "id": "cf88",
+  "topicId": "C1401",
+  "module": "Module 14 - Alcohols",
+  "front": "Summarise Classification & Preparation.",
+  "back": "Types of alcohol Alcohols are classified by the carbon bearing the –OH: primary (one alkyl group), secondary (two) or tertiary (three). Classification determines oxidation products. Production Ethene is hydrated with steam over a phosphoric acid catalyst (continuous, fast, non-renewable ethene). Fermentation of glucose with yeast at ~35 °C gives bioethanol (batch, slow, renewable) but is limited to ~15% alcohol concentration as the yeast dies."
+ },
+ {
+  "id": "cf89",
+  "topicId": "C1402",
+  "module": "Module 14 - Alcohols",
+  "front": "Oxidation of Alcohols — what are the key ideas to learn?",
+  "back": "1. Oxidising primary and secondary alcohols with acidified dichromate 2. Distinguishing alcohols by oxidation behaviour and tests 3. Explaining distillation vs reflux choices"
+ },
+ {
+  "id": "cf90",
+  "topicId": "C1402",
+  "module": "Module 14 - Alcohols",
+  "front": "Summarise Oxidation of Alcohols.",
+  "back": "Products of oxidation Heating with acidified K 2 Cr 2 O 7 : primary alcohols give aldehydes (distil immediately) then carboxylic acids (reflux); secondary alcohols give ketones; tertiary alcohols resist oxidation, so the orange dichromate stays orange. Identifying the product Aldehydes give a silver mirror with Tollens' reagent or a brick-red precipitate with Fehling's solution; ketones give no change. This distinguishes the oxidation product of a primary alcohol from that of a secondary one."
+ },
+ {
+  "id": "cf91",
+  "topicId": "C1403",
+  "module": "Module 14 - Alcohols",
+  "front": "Elimination & Esterification — what are the key ideas to learn?",
+  "back": "1. Dehydrating alcohols to alkenes 2. Describing ester formation from alcohols and carboxylic acids"
+ },
+ {
+  "id": "cf92",
+  "topicId": "C1403",
+  "module": "Module 14 - Alcohols",
+  "front": "Summarise Elimination & Esterification.",
+  "back": "Dehydration Heating an alcohol with concentrated H 2 SO 4 or passing vapour over hot Al 2 O 3 eliminates water to give an alkene — useful for preparing alkenes from bioethanol. Esterification Alcohols react reversibly with carboxylic acids, warmed with a strong acid catalyst, to form esters and water. Esters are sweet-smelling, used in perfumes and flavourings, and form the basis of condensation polymers met later in the course."
+ },
+ {
+  "id": "cf93",
+  "topicId": "C1501",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Tests for Functional Groups — what are the key ideas to learn?",
+  "back": "1. Recalling tests for alkenes, haloalkanes, alcohols, aldehydes and carboxylic acids 2. Designing a sequence of tests for an unknown"
+ },
+ {
+  "id": "cf94",
+  "topicId": "C1501",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Summarise Tests for Functional Groups.",
+  "back": "Standard tests Bromine water decolourises with alkenes . Acidified dichromate turns green with primary/secondary alcohols and aldehydes . Tollens' reagent gives a silver mirror with aldehydes . NaHCO 3 fizzes (CO 2 ) with carboxylic acids . Warm with NaOH then add AgNO 3 to identify halide ions after hydrolysis. Using tests in sequence Test order matters because acidic groups interfere with others; carry out tests on separate portions, and record observations precisely (colour changes, gas evolved, precipitate formed) to deduce the functional groups present."
+ },
+ {
+  "id": "cf95",
+  "topicId": "C1502",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Mass Spectrometry of Organic Molecules — what are the key ideas to learn?",
+  "back": "1. Using the molecular ion peak to find Mr 2. Identifying fragments and the M+1 and M+2 peaks"
+ },
+ {
+  "id": "cf96",
+  "topicId": "C1502",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Summarise Mass Spectrometry of Organic Molecules.",
+  "back": "Molecular ion and fragments Electron impact knocks out an electron to give M + , whose m/z equals the molecular mass. Fragment ions identify structural features: m/z 15 = CH 3 + , 29 = C 2 H 5 + or CHO + , 45 = COOH + . The tallest peak (base peak) is the most stable fragment. Isotope peaks The M+1 peak arises from 13 C (about 1.1% per carbon, so its height indicates carbon number). A large M+2 peak indicates chlorine (3:1 pattern) or bromine (1:1 pattern) in the molecule."
+ },
+ {
+  "id": "cf97",
+  "topicId": "C1503",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Infrared Spectroscopy — what are the key ideas to learn?",
+  "back": "1. Interpreting IR absorptions for key bonds 2. Using IR spectra to identify functional groups and monitor pollutants"
+ },
+ {
+  "id": "cf98",
+  "topicId": "C1503",
+  "module": "Module 15 - Organic Analysis",
+  "front": "Summarise Infrared Spectroscopy.",
+  "back": "Reading a spectrum Bonds absorb IR at characteristic wavenumbers: O–H (broad, 3200–3550 cm −1 in alcohols; very broad 2500–3300 in acids), N–H (3300), C=O (1630–1750, sharp and strong), C–X (500–1500). Comparing with a database identifies unknowns. Applications IR spectroscopy monitors CO, NO and unburnt hydrocarbons in vehicle emissions and climate studies of greenhouse gases. Combining IR and mass spectrometry with chemical tests allows complete identification of an unknown organic compound."
+ },
+ {
+  "id": "cf99",
+  "topicId": "C1601",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Lattice Enthalpy & Born–Haber Cycles — what are the key ideas to learn?",
+  "back": "1. Defining lattice enthalpy of formation and dissociation 2. Constructing Born–Haber cycles 3. Explaining trends using ionic radius and charge"
+ },
+ {
+  "id": "cf100",
+  "topicId": "C1601",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Summarise Lattice Enthalpy & Born–Haber Cycles.",
+  "back": "Definitions Lattice enthalpy of formation is the enthalpy change when one mole of an ionic compound forms from its gaseous ions (exothermic); of dissociation is the reverse (endothermic). It cannot be measured directly, so a Born–Haber cycle applies Hess's law through formation, atomisation, ionisation and electron affinity steps. Trends Lattice enthalpy becomes more exothermic with smaller ions (closer approach) and higher charge (stronger attraction): MgO (2+/2−) is far more exothermic than NaCl (1+/1−). These same factors explain melting points and solubilities of ionic solids."
+ },
+ {
+  "id": "cf101",
+  "topicId": "C1602",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Enthalpy of Solution & Entropy — what are the key ideas to learn?",
+  "back": "1. Using enthalpies of solution and hydration 2. Defining entropy and explaining entropy changes 3. Predicting the sign of ΔS for reactions"
+ },
+ {
+  "id": "cf102",
+  "topicId": "C1602",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Summarise Enthalpy of Solution & Entropy.",
+  "back": "Dissolving Enthalpy of solution = −lattice enthalpy + Σ(hydration enthalpies). Hydration enthalpy is more exothermic for small, highly charged ions, which is why some salts dissolve exothermically and others only when heated. Entropy Entropy S measures disorder; units J K −1 mol −1 . Entropy rises from solid → liquid → gas and when moles of gas increase. ΔS is positive for reactions producing more gas molecules (e.g. carbonates decomposing) and negative for gas-consuming reactions like polymerisation."
+ },
+ {
+  "id": "cf103",
+  "topicId": "C1603",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Free Energy — what are the key ideas to learn?",
+  "back": "1. Calculating ΔG = ΔH − TΔS 2. Determining reaction feasibility and the temperature at which it becomes feasible 3. Discussing why feasible reactions may still not occur"
+ },
+ {
+  "id": "cf104",
+  "topicId": "C1603",
+  "module": "Module 16 - Thermodynamics",
+  "front": "Summarise Free Energy.",
+  "back": "The equation ΔG = ΔH − TΔS (T in kelvin, ΔS in kJ K −1 mol −1 ). A reaction is feasible (spontaneous) when ΔG &lt; 0. Temperature can switch feasibility: endothermic, entropy-driven reactions become feasible above T = ΔH/ΔS. Feasible ≠ fast A negative ΔG says nothing about rate: diamond → graphite is feasible but kinetically inert because of a huge activation energy. Feasibility also ignores kinetics when, e.g., Mg burns in CO 2 yet a lit spiralled Mg continues to burn in CO 2 ."
+ },
+ {
+  "id": "cf105",
+  "topicId": "C1701",
+  "module": "Module 17 - Rate Equations",
+  "front": "Rate Equations & Orders — what are the key ideas to learn?",
+  "back": "1. Writing rate equations and defining order of reaction 2. Determining orders from concentration–time and rate–concentration data 3. Calculating the rate constant k"
+ },
+ {
+  "id": "cf106",
+  "topicId": "C1701",
+  "module": "Module 17 - Rate Equations",
+  "front": "Summarise Rate Equations & Orders.",
+  "back": "Rate equations For rate = k[A] m [B] n , m and n are the orders with respect to each reactant, found only from experiment. Zero order means the concentration does not affect rate; first order rate ∝ [A]; second order rate ∝ [A] 2 . Overall order is m + n; k units depend on overall order. Finding orders A concentration–time graph with constant slope means zero order; a straight line through the origin on rate–concentration means first order; a curve means second. Half-life is constant for first-order reactions, which is how radioactive decay and drug elimination behave."
+ },
+ {
+  "id": "cf107",
+  "topicId": "C1702",
+  "module": "Module 17 - Rate Equations",
+  "front": "Clock Reactions & Arrhenius — what are the key ideas to learn?",
+  "back": "1. Using the initial-rates method and iodine clock 2. Using the Arrhenius equation graphically and numerically 3. Linking rate equations to mechanisms"
+ },
+ {
+  "id": "cf108",
+  "topicId": "C1702",
+  "module": "Module 17 - Rate Equations",
+  "front": "Summarise Clock Reactions & Arrhenius.",
+  "back": "Initial rates In an iodine clock , a small amount of thiosulfate delays the blue-black colour until a fixed amount of iodine forms; the time to colour change gives the initial rate (1/t). Repeating with varied concentrations gives orders and k. Arrhenius The Arrhenius equation k = Ae −Ea/RT links rate constant to temperature. Plotting ln k against 1/T gives a straight line of gradient −Ea/R. Rate equations also show the slow step: species in the rate equation appear in or before the rate-determining step of the mechanism."
+ },
+ {
+  "id": "cf109",
+  "topicId": "C1801",
+  "module": "Module 18 - Electrode Potentials & Electrochemical Cells",
+  "front": "Electrochemical Cells — what are the key ideas to learn?",
+  "back": "1. Describing how electrochemical cells work 2. Writing cell conventions and representing cells with standard notation 3. Explaining how EMF relates to feasibility"
+ },
+ {
+  "id": "cf110",
+  "topicId": "C1801",
+  "module": "Module 18 - Electrode Potentials & Electrochemical Cells",
+  "front": "Summarise Electrochemical Cells.",
+  "back": "Half-cells An electrochemical cell uses two half-cells joined by a salt bridge and external circuit. Oxidation occurs at the anode (negative), reduction at the cathode (positive). A cell is written with the more negative electrode on the left: Zn|Zn 2+ ||Cu 2+ |Cu. EMF and feasibility EMF (E cell ) is the difference between the electrode potentials: E cell = E right − E left . A positive EMF indicates a feasible reaction; the larger the EMF, the greater the driving force, but EMF says nothing about rate."
+ },
+ {
+  "id": "cf111",
+  "topicId": "C1802",
+  "module": "Module 18 - Electrode Potentials & Electrochemical Cells",
+  "front": "Electrode Potentials & Their Uses — what are the key ideas to learn?",
+  "back": "1. Using standard electrode potentials to predict reactions 2. Recalling how standard cells are set up 3. Describing rechargeable and fuel cells"
+ },
+ {
+  "id": "cf112",
+  "topicId": "C1802",
+  "module": "Module 18 - Electrode Potentials & Electrochemical Cells",
+  "front": "Summarise Electrode Potentials & Their Uses.",
+  "back": "Standard conditions Standard electrode potentials (E⦵) are measured against a hydrogen electrode at 298 K, 100 kPa and 1 mol dm −3 ion concentration. More positive E⦵ means a stronger oxidising agent; a metal displaces any metal below it in the list. Cells in use Lithium cells and rechargeable batteries rely on reversible cell reactions; fuel cells use hydrogen and oxygen to generate electricity with water as the only product. Advantages include high efficiency and no CO 2 emission; disadvantages include hydrogen storage and production issues."
+ },
+ {
+  "id": "cf113",
+  "topicId": "C1901",
+  "module": "Module 19 - Acids & Bases",
+  "front": "Brønsted–Lowry Acids & pH — what are the key ideas to learn?",
+  "back": "1. Defining acids, bases and conjugate pairs 2. Calculating pH of strong acids and dilutions 3. Using Ka for weak acids"
+ },
+ {
+  "id": "cf114",
+  "topicId": "C1901",
+  "module": "Module 19 - Acids & Bases",
+  "front": "Summarise Brønsted–Lowry Acids & pH.",
+  "back": "Conjugate pairs A Brønsted–Lowry acid is a proton donor; a base a proton acceptor. Acid–base reactions involve conjugate pairs differing by H + : e.g. HCl/Cl − and H 3 O + /H 2 O. Water is amphoteric, acting as both. pH calculations pH = −log[H + ]. For strong monoprotic acids [H + ] = acid concentration. For weak acids, K a = [H + ][A − ]/[HA] ≈ [H + ] 2 /[HA], so [H + ] = √(K a × [HA]). Each pH unit is a tenfold change in [H + ]."
+ },
+ {
+  "id": "cf115",
+  "topicId": "C1902",
+  "module": "Module 19 - Acids & Bases",
+  "front": "Kw, Buffers & pH Curves — what are the key ideas to learn?",
+  "back": "1. Using Kw to find pH of strong bases 2. Explaining how buffer solutions resist pH change 3. Interpreting titration pH curves and indicators"
+ },
+ {
+  "id": "cf116",
+  "topicId": "C1902",
+  "module": "Module 19 - Acids & Bases",
+  "front": "Summarise Kw, Buffers & pH Curves.",
+  "back": "Water and bases K w = [H + ][OH − ] = 10 −14 at 298 K. For strong bases [OH − ] = base concentration, so [H + ] = K w /[OH − ]. Kw rises with temperature, so pure water's pH falls above 25 °C while remaining neutral. Buffers and titrations An acid buffer (weak acid + its salt) removes added acid or base, keeping pH nearly constant: the equilibrium HA ⇌ H + + A − shifts to consume additions. pH curves show a sharp vertical section at the equivalence point; choose an indicator changing within that vertical range (phenolphthalein for strong acid–strong base)."
+ },
+ {
+  "id": "cf117",
+  "topicId": "C2001",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Optical Isomerism — what are the key ideas to learn?",
+  "back": "1. Identifying chiral centres and drawing enantiomers 2. Explaining optical activity and racemic mixtures"
+ },
+ {
+  "id": "cf118",
+  "topicId": "C2001",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Summarise Optical Isomerism.",
+  "back": "Chirality A chiral centre is a carbon with four different groups attached. The two mirror-image forms are enantiomers , which rotate plane-polarised light in opposite directions. A racemic mixture (50:50) is optically inactive because the rotations cancel. Mechanisms and chirality Planar carbocations in addition reactions can be attacked from either side, giving racemic mixtures — evidence used to argue against SN2 in nucleophilic substitution of carbonyls."
+ },
+ {
+  "id": "cf119",
+  "topicId": "C2002",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Aldehydes & Ketones — what are the key ideas to learn?",
+  "back": "1. Describing oxidation of aldehydes and resistance of ketones 2. Explaining the addition–elimination (condensation) reactions with HCN and 2,4-DNPH 3. Using tests to distinguish aldehydes and ketones"
+ },
+ {
+  "id": "cf120",
+  "topicId": "C2002",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Summarise Aldehydes & Ketones.",
+  "back": "Oxidation Aldehydes oxidise easily to carboxylic acids with acidified dichromate (orange → green) and reduce Tollens' (silver mirror) and Fehling's (brick-red ppt). Ketones resist oxidation, giving no change with these reagents — a clean distinction. Nucleophilic addition Carbonyls react by nucleophilic addition : with HCN (NaCN/H 2 SO 4 catalyst) forming hydroxynitriles; with 2,4-dinitrophenylhydrazine giving an orange precipitate used to identify the carbonyl, whose melting point confirms the exact aldehyde or ketone."
+ },
+ {
+  "id": "cf121",
+  "topicId": "C2003",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Carboxylic Acids & Derivatives — what are the key ideas to learn?",
+  "back": "1. Describing the acidity of carboxylic acids and their reactions 2. Explaining ester and acyl chloride formation and reactions 3. Comparing reactivities of acid derivatives"
+ },
+ {
+  "id": "cf122",
+  "topicId": "C2003",
+  "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry",
+  "front": "Summarise Carboxylic Acids & Derivatives.",
+  "back": "Acidity and reactions Carboxylic acids are weak acids (partially dissociated) but strong enough to release CO 2 from hydrogencarbonate. They form salts with metals, bases and carbonates, and esters with alcohols (acid catalyst, reflux). Acyl chlorides Acid chlorides (RCOCl) are made from acids + SOCl 2 and are very reactive: they hydrolyse with water, form amides with ammonia/amines, and esters with alcohols/alcoholates, releasing HCl each time (white fumes). Their high reactivity comes from the electron-withdrawing Cl and the polarised carbonyl."
+ },
+ {
+  "id": "cf123",
+  "topicId": "C2101",
+  "module": "Module 21 - Aromatic Chemistry",
+  "front": "Benzene Structure & Bonding — what are the key ideas to learn?",
+  "back": "1. Describing the delocalised model of benzene 2. Comparing benzene's reactivity with alkenes"
+ },
+ {
+  "id": "cf124",
+  "topicId": "C2101",
+  "module": "Module 21 - Aromatic Chemistry",
+  "front": "Summarise Benzene Structure & Bonding.",
+  "back": "Delocalised model Benzene's six carbons each supply one electron to a delocalised π system spread above and below the ring. All C–C bonds are the same length (between single and double), and the real enthalpy of hydrogenation is less exothermic than Kekulé's cyclohexa-1,3,5-triene model predicts, showing extra stability. Reactivity Benzene's electron density is lower than an alkene's, so it repels electrophiles less and undergoes electrophilic substitution , preserving aromatic stability, rather than addition which would destroy it."
+ },
+ {
+  "id": "cf125",
+  "topicId": "C2102",
+  "module": "Module 21 - Aromatic Chemistry",
+  "front": "Electrophilic Substitution — what are the key ideas to learn?",
+  "back": "1. Describing nitration and Friedel–Crafts acylation mechanisms 2. Explaining the role of catalysts and conditions 3. Predicting substitution patterns of substituted benzenes"
+ },
+ {
+  "id": "cf126",
+  "topicId": "C2102",
+  "module": "Module 21 - Aromatic Chemistry",
+  "front": "Summarise Electrophilic Substitution.",
+  "back": "Nitration With concentrated HNO 3 /H 2 SO 4 at ~50 °C, the nitronium ion NO 2 + is generated; benzene attacks it, and H + is lost to regenerate aromaticity. Nitrobenzene is made this way. Acylation and further substitutions Friedel–Crafts acylation uses an acyl chloride with an AlCl 3 catalyst to attach an acyl group. Existing substituents direct further substitution: electron-donating groups (–OH, –CH 3 ) direct to 2/4 positions; electron-withdrawing groups (–NO 2 ) direct to 3."
+ },
+ {
+  "id": "cf127",
+  "topicId": "C2201",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Amines: Basicity & Preparation — what are the key ideas to learn?",
+  "back": "1. Classifying amines and comparing basicity 2. Describing preparation from halogenoalkanes and reduction of nitriles"
+ },
+ {
+  "id": "cf128",
+  "topicId": "C2201",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Summarise Amines: Basicity & Preparation.",
+  "back": "Basicity Amines are weak bases , accepting protons via the nitrogen lone pair. Basicity order: aliphatic secondary > primary > ammonia > aromatic amines, because alkyl groups push electron density onto N (more basic) while the benzene ring pulls it away (less basic). Preparation Heating a halogenoalkane with excess ethanolic ammonia gives a primary amine; reducing a nitrile with LiAlH 4 or H 2 /Ni also gives amines. Excess ammonia or halogenoalkane controls over-alkylation to secondary/tertiary amines."
+ },
+ {
+  "id": "cf129",
+  "topicId": "C2202",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Amines in Synthesis & Amides — what are the key ideas to learn?",
+  "back": "1. Describing amine reactions with acids and acyl chlorides 2. Explaining the formation and structure of amides"
+ },
+ {
+  "id": "cf130",
+  "topicId": "C2202",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Summarise Amines in Synthesis & Amides.",
+  "back": "Reactions Amines react with acids to form ammonium salts , used as medicines (more soluble). With acyl chlorides they form amides (N-substituted if from substituted amines), releasing HCl and white fumes. Amides are neutral because the lone pair interacts with the carbonyl. Azo dyes Aromatic amines are diazotised with nitrous acid below 10 °C, then coupled with phenol under alkali to form brightly coloured azo dyes — a classic synthesis question."
+ },
+ {
+  "id": "cf131",
+  "topicId": "C2203",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Condensation Polymers — what are the key ideas to learn?",
+  "back": "1. Describing polyesters and polyamides and their monomers 2. Comparing addition and condensation polymers 3. Explaining hydrolysability and biodegradability"
+ },
+ {
+  "id": "cf132",
+  "topicId": "C2203",
+  "module": "Module 22 - Amines & Polymers",
+  "front": "Summarise Condensation Polymers.",
+  "back": "Making condensation polymers Polyesters form from diols and dicarboxylic acids (or acyl chlorides); polyamides from diamines and dicarboxylic acids. A small molecule (H 2 O or HCl) is eliminated per link, so atom economy is below 100%. Biodegradability Unlike poly(alkenes), polyesters and polyamides can be hydrolysed (by acids, bases or enzymes) at their ester/amide links, so they are biodegradable. This makes condensation polymers preferable environmentally to addition polymers, which resist attack."
+ },
+ {
+  "id": "cf133",
+  "topicId": "C2301",
+  "module": "Module 23 - Amino Acids, Proteins & DNA",
+  "front": "Amino Acids & Proteins — what are the key ideas to learn?",
+  "back": "1. Describing the structure of amino acids and zwitterions 2. Explaining the acid–base properties and isoelectric point 3. Describing protein structure and hydrogen bonding"
+ },
+ {
+  "id": "cf134",
+  "topicId": "C2301",
+  "module": "Module 23 - Amino Acids, Proteins & DNA",
+  "front": "Summarise Amino Acids & Proteins.",
+  "back": "Zwitterions α-amino acids have –NH 2 and –COOH on the same carbon; at the isoelectric point they exist as zwitterions (NH 3 + and COO − ) with no net charge. In acid they are cationic; in base, anionic. Proteins Amino acids join by condensation polymerisation through peptide (amide) bonds. Protein shape comes from hydrogen bonds, with secondary structures (α-helix, β-pleated sheet) stabilised by these bonds. Denaturation disrupts the structure, destroying function."
+ },
+ {
+  "id": "cf135",
+  "topicId": "C2302",
+  "module": "Module 23 - Amino Acids, Proteins & DNA",
+  "front": "DNA & cis–trans in Biology — what are the key ideas to learn?",
+  "back": "1. Describing the structure of nucleotides and DNA 2. Explaining hydrogen bonding in base pairing and cis–trans isomerism in vision"
+ },
+ {
+  "id": "cf136",
+  "topicId": "C2302",
+  "module": "Module 23 - Amino Acids, Proteins & DNA",
+  "front": "Summarise DNA & cis–trans in Biology.",
+  "back": "DNA structure DNA nucleotides consist of a deoxyribose sugar, a phosphate group, and a base (A, T, C, G). The sugar–phosphate backbone is a polyester-like condensation polymer; the double helix is held by hydrogen bonds between complementary base pairs (A–T with two H-bonds, C–G with three). cis–trans isomerism in vision Retinal in the eye has a C=C that isomerises from cis to trans when light is absorbed, triggering the nerve impulse. This biological example shows how stereoisomerism is central to life processes."
+ },
+ {
+  "id": "cf137",
+  "topicId": "C2401",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Organic Synthesis Routes — what are the key ideas to learn?",
+  "back": "1. Planning two-step and multi-step syntheses 2. Choosing reagents and conditions for each functional group interconversion 3. Using reflux, distillation and purification techniques"
+ },
+ {
+  "id": "cf138",
+  "topicId": "C2401",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Summarise Organic Synthesis Routes.",
+  "back": "Interconversions Key routes: alkene → alcohol (steam/H 3 PO 4 ); alcohol → aldehyde/ketone (oxidation); aldehyde → acid (oxidation); alcohol + acid → ester; halogenoalkane → alcohol (aqueous OH − ); nitrile → amine (reduction). Planning means choosing routes that avoid unwanted side reactions and controlling conditions carefully. Purification Techniques include reflux (heating without loss), distillation (separating by boiling point), recrystallisation (dissolving hot, cooling slowly), and melting point measurement to assess purity. Organic solids are dried and checked by TLC or melting point."
+ },
+ {
+  "id": "cf139",
+  "topicId": "C2402",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Combined Spectroscopy — what are the key ideas to learn?",
+  "back": "1. Using IR, mass spectra and 13C NMR together to identify molecules 2. Interpreting proton NMR splitting and integration 3. Applying TMS and the n+1 rule"
+ },
+ {
+  "id": "cf140",
+  "topicId": "C2402",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Summarise Combined Spectroscopy.",
+  "back": "13C and 1H NMR 13C NMR shows one peak per unique carbon environment. Proton NMR shows peaks for each hydrogen environment; integration gives the number of H, and splitting follows the n+1 rule from neighbouring H. TMS is the reference at δ 0. Putting it together Use Mr from mass spectrometry, functional groups from IR, environments from 13C NMR, and H environments/splitting from 1H NMR. D 2 O exchange identifies O–H and N–H peaks, which disappear on addition."
+ },
+ {
+  "id": "cf141",
+  "topicId": "C2403",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Chromatography — what are the key ideas to learn?",
+  "back": "1. Describing TLC and gas chromatography 2. Calculating and using Rf values and retention times"
+ },
+ {
+  "id": "cf142",
+  "topicId": "C2403",
+  "module": "Module 24 - Organic Synthesis & Analysis",
+  "front": "Summarise Chromatography.",
+  "back": "Thin-layer chromatography In TLC a solvent moves up a plate; substances separate by differing affinity for the stationary phase. Rf = distance moved by substance ÷ distance moved by solvent front , compared with known values for identification. Gas chromatography GC separates volatile mixtures; each component has a retention time and peak area proportional to amount. GC-MS combines separation with identification by mass spectrum, used in drug testing, forensics and doping analysis."
+ }
+]

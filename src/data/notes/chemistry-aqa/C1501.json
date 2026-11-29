@@ -1,0 +1,18 @@
+{
+ "id": "C1501",
+ "slug": "15.1-tests-for-functional-groups",
+ "title": "15.1 - Tests for Functional Groups",
+ "objectives": [
+  "Recalling tests for alkenes, haloalkanes, alcohols, aldehydes and carboxylic acids",
+  "Designing a sequence of tests for an unknown"
+ ],
+ "notes": [
+  "<h3>Standard tests</h3><p>Bromine water decolourises with <strong>alkenes</strong>. Acidified dichromate turns green with primary/secondary <strong>alcohols and aldehydes</strong>. Tollens' reagent gives a silver mirror with <strong>aldehydes</strong>. NaHCO<sub>3</sub> fizzes (CO<sub>2</sub>) with <strong>carboxylic acids</strong>. Warm with NaOH then add AgNO<sub>3</sub> to identify <strong>halide ions</strong> after hydrolysis.</p>",
+  "<h3>Using tests in sequence</h3><p>Test order matters because acidic groups interfere with others; carry out tests on separate portions, and record observations precisely (colour changes, gas evolved, precipitate formed) to deduce the functional groups present.</p>"
+ ],
+ "next": {
+  "id": "C1502",
+  "slug": "15.2-mass-spectrometry-of-organic-molecules",
+  "title": "15.2 - Mass Spectrometry of Organic Molecules"
+ }
+}

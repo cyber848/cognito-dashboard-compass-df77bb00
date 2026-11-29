@@ -1,0 +1,19 @@
+{
+ "id": "C0501",
+ "slug": "5.1-collision-theory",
+ "title": "5.1 - Collision Theory",
+ "objectives": [
+  "Explaining reactions in terms of collisions and activation energy",
+  "Describing the effect of concentration, pressure, surface area and temperature on rate",
+  "Sketching and using Maxwell–Boltzmann distributions"
+ ],
+ "notes": [
+  "<h3>Successful collisions</h3><p>Reactions occur when particles collide with at least the <strong>activation energy</strong> (E<sub>a</sub>) and with the correct orientation. Rate depends on the frequency of successful collisions.</p>",
+  "<h3>Changing the rate</h3><p>Increasing concentration, pressure or surface area increases collision frequency, so rate rises. Increasing temperature gives particles more kinetic energy so a much greater proportion exceed E<sub>a</sub> — shown on a <strong>Maxwell–Boltzmann distribution</strong> as the curve flattening and shifting right, with the area under the curve (total particles) unchanged.</p>"
+ ],
+ "next": {
+  "id": "C0502",
+  "slug": "5.2-catalysts",
+  "title": "5.2 - Catalysts"
+ }
+}

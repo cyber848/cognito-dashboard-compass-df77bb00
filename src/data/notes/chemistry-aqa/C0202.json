@@ -1,0 +1,19 @@
+{
+ "id": "C0202",
+ "slug": "2.2-the-ideal-gas-equation",
+ "title": "2.2 - The Ideal Gas Equation",
+ "objectives": [
+  "Recalling and applying pV = nRT",
+  "Converting between the units required",
+  "Estimating molar mass from gas data"
+ ],
+ "notes": [
+  "<h3>pV = nRT</h3><p>The <strong>ideal gas equation</strong> is pV = nRT with pressure in Pa, volume in m<sup>3</sup>, temperature in kelvin (°C + 273) and R = 8.31 J mol<sup>−1</sup> K<sup>−1</sup>. Unit conversion is the most common source of error: 100 kPa = 10<sup>5</sup> Pa, and 1 m<sup>3</sup> = 1000 dm<sup>3</sup> = 10<sup>6</sup> cm<sup>3</sup>.</p>",
+  "<h3>Applications</h3><p>Rearranged, n = pV/RT lets you find moles of gas from measured conditions; combined with n = m/M it gives the <strong>molar mass</strong> of a gas or volatile liquid, which helps identify an unknown molecular formula.</p>"
+ ],
+ "next": {
+  "id": "C0203",
+  "slug": "2.3-empirical-molecular-formulae",
+  "title": "2.3 - Empirical & Molecular Formulae"
+ }
+}

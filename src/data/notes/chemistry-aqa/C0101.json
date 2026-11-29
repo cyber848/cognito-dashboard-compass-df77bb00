@@ -1,0 +1,20 @@
+{
+ "id": "C0101",
+ "slug": "1.1-fundamental-particles-the-atom",
+ "title": "1.1 - Fundamental Particles & The Atom",
+ "objectives": [
+  "The charge and mass of protons, neutrons and electrons",
+  "Proton number, nucleon number and nuclide notation",
+  "Isotopes and how they differ",
+  "Why the relative atomic mass of an element is rarely a whole number"
+ ],
+ "notes": [
+  "<h3>Inside the atom</h3><p>An atom has a <strong>nucleus</strong> containing protons and neutrons, surrounded by <strong>electrons</strong> arranged in shells. Protons are positive (+1), neutrons neutral, and electrons negative (−1). Protons and neutrons have almost identical masses, about 1836 times that of an electron, so almost all of the atom's mass is in the nucleus.</p>",
+  "<h3>Notation and isotopes</h3><p>In nuclide notation <strong>A/Z X</strong>, Z is the proton (atomic) number and A the nucleon (mass) number. <strong>Isotopes</strong> are atoms of the same element with the same number of protons but different numbers of neutrons. Isotopes have identical chemical reactions because they have the same electron configuration, which is why relative atomic mass is a weighted mean of isotopic masses and is rarely a whole number.</p>"
+ ],
+ "next": {
+  "id": "C0102",
+  "slug": "1.2-mass-spectrometry-relative-atomic-mass",
+  "title": "1.2 - Mass Spectrometry & Relative Atomic Mass"
+ }
+}

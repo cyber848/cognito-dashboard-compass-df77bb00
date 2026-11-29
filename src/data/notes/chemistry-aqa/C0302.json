@@ -1,0 +1,19 @@
+{
+ "id": "C0302",
+ "slug": "3.2-covalent-dative-bonding",
+ "title": "3.2 - Covalent & Dative Bonding",
+ "objectives": [
+  "Describing covalent, single, double and triple bonds",
+  "Drawing dot-and-cross and displayed formulae",
+  "Recognising dative covalent (coordinate) bonds"
+ ],
+ "notes": [
+  "<h3>Sharing electrons</h3><p>A <strong>covalent bond</strong> is the electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms. Single bonds share one pair; double and triple bonds share two and three pairs, and are shorter and stronger.</p>",
+  "<h3>Dative bonds</h3><p>In a <strong>dative covalent (coordinate) bond</strong> both electrons come from the same atom, as in NH<sub>4</sub><sup>+</sup> and H<sub>3</sub>O<sup>+</sup>. Once formed it is identical in strength and length to an ordinary covalent bond. Simple molecules have low melting points because only weak intermolecular forces separate the molecules, even though the covalent bonds themselves are strong.</p>"
+ ],
+ "next": {
+  "id": "C0303",
+  "slug": "3.3-metallic-bonding",
+  "title": "3.3 - Metallic Bonding"
+ }
+}

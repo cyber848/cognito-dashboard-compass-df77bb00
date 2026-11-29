@@ -1,0 +1,19 @@
+{
+ "id": "C1002",
+ "slug": "10.2-isomerism",
+ "title": "10.2 - Isomerism",
+ "objectives": [
+  "Distinguishing structural isomerism types",
+  "Describing E/Z and cis–trans stereoisomerism",
+  "Explaining why restricted rotation causes stereoisomers"
+ ],
+ "notes": [
+  "<h3>Structural isomers</h3><p><strong>Structural isomers</strong> have the same molecular formula but different structures: chain (branched differently), position (functional group elsewhere) or functional group (different groups entirely, like aldehydes and ketones).</p>",
+  "<h3>Stereoisomers</h3><p><strong>E/Z isomerism</strong> arises around a C=C double bond, which cannot rotate freely; each carbon must carry two different groups. Identical groups on the same side give Z (cis); opposite sides give E (trans). Isomers differ in physical properties and sometimes biology — the drug thalidomide is a famous example.</p>"
+ ],
+ "next": {
+  "id": "C1003",
+  "slug": "10.3-reaction-mechanisms-hazards",
+  "title": "10.3 - Reaction Mechanisms & Hazards"
+ }
+}

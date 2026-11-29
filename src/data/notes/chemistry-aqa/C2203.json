@@ -1,0 +1,19 @@
+{
+ "id": "C2203",
+ "slug": "22.3-condensation-polymers",
+ "title": "22.3 - Condensation Polymers",
+ "objectives": [
+  "Describing polyesters and polyamides and their monomers",
+  "Comparing addition and condensation polymers",
+  "Explaining hydrolysability and biodegradability"
+ ],
+ "notes": [
+  "<h3>Making condensation polymers</h3><p><strong>Polyesters</strong> form from diols and dicarboxylic acids (or acyl chlorides); <strong>polyamides</strong> from diamines and dicarboxylic acids. A small molecule (H<sub>2</sub>O or HCl) is eliminated per link, so atom economy is below 100%.</p>",
+  "<h3>Biodegradability</h3><p>Unlike poly(alkenes), polyesters and polyamides can be <strong>hydrolysed</strong> (by acids, bases or enzymes) at their ester/amide links, so they are biodegradable. This makes condensation polymers preferable environmentally to addition polymers, which resist attack.</p>"
+ ],
+ "next": {
+  "id": "C2301",
+  "slug": "23.1-amino-acids-proteins",
+  "title": "23.1 - Amino Acids & Proteins"
+ }
+}

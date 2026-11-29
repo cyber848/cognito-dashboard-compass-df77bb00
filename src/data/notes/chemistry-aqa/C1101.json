@@ -1,0 +1,18 @@
+{
+ "id": "C1101",
+ "slug": "11.1-fractional-distillation-cracking",
+ "title": "11.1 - Fractional Distillation & Cracking",
+ "objectives": [
+  "Describing fractional distillation of crude oil",
+  "Explaining why cracking is needed and its types"
+ ],
+ "notes": [
+  "<h3>Separating crude oil</h3><p>Crude oil is a mixture of alkanes separated by <strong>fractional distillation</strong>: fractions vaporise in a tower and condense at different heights according to boiling point, which rises with chain length because London forces strengthen.</p>",
+  "<h3>Cracking</h3><p>Demand for short-chain alkanes exceeds supply, so long-chain fractions are <strong>cracked</strong> — broken into shorter, more useful molecules including alkenes. Thermal cracking uses high temperature and pressure; catalytic cracking uses a zeolite catalyst at lower severity and gives branched alkanes for fuels.</p>"
+ ],
+ "next": {
+  "id": "C1102",
+  "slug": "11.2-combustion-of-alkanes",
+  "title": "11.2 - Combustion of Alkanes"
+ }
+}

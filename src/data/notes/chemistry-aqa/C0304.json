@@ -1,0 +1,19 @@
+{
+ "id": "C0304",
+ "slug": "3.4-shapes-of-molecules",
+ "title": "3.4 - Shapes of Molecules",
+ "objectives": [
+  "Applying electron-pair repulsion theory",
+  "Predicting shapes and bond angles up to six electron pairs",
+  "Accounting for lone-pair repulsion"
+ ],
+ "notes": [
+  "<h3>Electron-pair repulsion</h3><p>Electron pairs around a central atom repel and move as far apart as possible. The order of repulsion is <strong>lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair</strong>, so lone pairs compress bond angles by about 2.5° each.</p>",
+  "<h3>Common shapes</h3><p>Four bonding pairs give tetrahedral (109.5°, CH<sub>4</sub>); three bonding pairs with one lone pair give trigonal pyramidal (107°, NH<sub>3</sub>); two bonding pairs with two lone pairs give non-linear (104.5°, H<sub>2</sub>O). Six pairs give octahedral (90°, SF<sub>6</sub>); three pairs give trigonal planar (120°, BF<sub>3</sub>).</p>"
+ ],
+ "next": {
+  "id": "C0305",
+  "slug": "3.5-electronegativity-polarity",
+  "title": "3.5 - Electronegativity & Polarity"
+ }
+}

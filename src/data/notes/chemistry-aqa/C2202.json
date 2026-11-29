@@ -1,0 +1,18 @@
+{
+ "id": "C2202",
+ "slug": "22.2-amines-in-synthesis-amides",
+ "title": "22.2 - Amines in Synthesis & Amides",
+ "objectives": [
+  "Describing amine reactions with acids and acyl chlorides",
+  "Explaining the formation and structure of amides"
+ ],
+ "notes": [
+  "<h3>Reactions</h3><p>Amines react with acids to form <strong>ammonium salts</strong>, used as medicines (more soluble). With acyl chlorides they form <strong>amides</strong> (N-substituted if from substituted amines), releasing HCl and white fumes. Amides are neutral because the lone pair interacts with the carbonyl.</p>",
+  "<h3>Azo dyes</h3><p>Aromatic amines are diazotised with nitrous acid below 10 °C, then coupled with phenol under alkali to form brightly coloured <strong>azo dyes</strong> — a classic synthesis question.</p>"
+ ],
+ "next": {
+  "id": "C2203",
+  "slug": "22.3-condensation-polymers",
+  "title": "22.3 - Condensation Polymers"
+ }
+}

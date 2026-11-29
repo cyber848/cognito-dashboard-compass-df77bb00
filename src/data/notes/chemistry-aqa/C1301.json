@@ -1,0 +1,18 @@
+{
+ "id": "C1301",
+ "slug": "13.1-structure-bonding-reactivity",
+ "title": "13.1 - Structure, Bonding & Reactivity",
+ "objectives": [
+  "Describing the π bond and its consequences",
+  "Explaining why alkenes are more reactive than alkanes"
+ ],
+ "notes": [
+  "<h3>The C=C double bond</h3><p>The C=C consists of a σ bond plus a <strong>π bond</strong> formed by sideways overlap of p orbitals. The π electron cloud sits above and below the bond plane, making it an area of high electron density and locking the bond, giving rise to E/Z isomerism.</p>",
+  "<h3>Reactivity</h3><p>The π bond's high electron density attracts electrophiles, and its lower bond enthalpy than the σ bond means it breaks preferentially — so alkenes undergo <strong>electrophilic addition</strong>, unlike the unreactive, non-polar σ bonds of alkanes.</p>"
+ ],
+ "next": {
+  "id": "C1302",
+  "slug": "13.2-electrophilic-addition",
+  "title": "13.2 - Electrophilic Addition"
+ }
+}

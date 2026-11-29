@@ -1,0 +1,18 @@
+{
+ "id": "C1503",
+ "slug": "15.3-infrared-spectroscopy",
+ "title": "15.3 - Infrared Spectroscopy",
+ "objectives": [
+  "Interpreting IR absorptions for key bonds",
+  "Using IR spectra to identify functional groups and monitor pollutants"
+ ],
+ "notes": [
+  "<h3>Reading a spectrum</h3><p>Bonds absorb IR at characteristic wavenumbers: O–H (broad, 3200–3550 cm<sup>−1</sup> in alcohols; very broad 2500–3300 in acids), N–H (3300), C=O (1630–1750, sharp and strong), C–X (500–1500). Comparing with a database identifies unknowns.</p>",
+  "<h3>Applications</h3><p>IR spectroscopy monitors CO, NO and unburnt hydrocarbons in vehicle emissions and climate studies of greenhouse gases. Combining IR and mass spectrometry with chemical tests allows complete identification of an unknown organic compound.</p>"
+ ],
+ "next": {
+  "id": "C1601",
+  "slug": "16.1-lattice-enthalpy-born-haber-cycles",
+  "title": "16.1 - Lattice Enthalpy & Born–Haber Cycles"
+ }
+}

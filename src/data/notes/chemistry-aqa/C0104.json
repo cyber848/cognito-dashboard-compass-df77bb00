@@ -1,0 +1,19 @@
+{
+ "id": "C0104",
+ "slug": "1.4-ionisation-energy",
+ "title": "1.4 - Ionisation Energy",
+ "objectives": [
+  "Defining the first and successive ionisation energies",
+  "Explaining trends across a period and down a group",
+  "Identifying groups from successive ionisation energies"
+ ],
+ "notes": [
+  "<h3>Definitions</h3><p>The <strong>first ionisation energy</strong> is the energy required to remove one electron from each atom in one mole of gaseous atoms to form one mole of gaseous 1+ ions. Successive ionisation energies rise as each electron is removed from an increasingly positive ion.</p>",
+  "<h3>Trends</h3><p>Ionisation energy <strong>decreases down a group</strong> because shells are further from the nucleus and shielded by inner electrons. Across a period it <strong>increases</strong> as nuclear charge rises with similar shielding, with small dips at the start of the p-block (2p above 2s) and between paired electrons in the same orbital due to repulsion.</p>"
+ ],
+ "next": {
+  "id": "C0201",
+  "slug": "2.1-the-mole-avogadro-constant",
+  "title": "2.1 - The Mole & Avogadro Constant"
+ }
+}

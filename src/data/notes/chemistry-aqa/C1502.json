@@ -1,0 +1,18 @@
+{
+ "id": "C1502",
+ "slug": "15.2-mass-spectrometry-of-organic-molecules",
+ "title": "15.2 - Mass Spectrometry of Organic Molecules",
+ "objectives": [
+  "Using the molecular ion peak to find Mr",
+  "Identifying fragments and the M+1 and M+2 peaks"
+ ],
+ "notes": [
+  "<h3>Molecular ion and fragments</h3><p>Electron impact knocks out an electron to give M<sup>+</sup>, whose m/z equals the molecular mass. Fragment ions identify structural features: m/z 15 = CH<sub>3</sub><sup>+</sup>, 29 = C<sub>2</sub>H<sub>5</sub><sup>+</sup> or CHO<sup>+</sup>, 45 = COOH<sup>+</sup>. The tallest peak (base peak) is the most stable fragment.</p>",
+  "<h3>Isotope peaks</h3><p>The <strong>M+1 peak</strong> arises from <sup>13</sup>C (about 1.1% per carbon, so its height indicates carbon number). A large <strong>M+2 peak</strong> indicates chlorine (3:1 pattern) or bromine (1:1 pattern) in the molecule.</p>"
+ ],
+ "next": {
+  "id": "C1503",
+  "slug": "15.3-infrared-spectroscopy",
+  "title": "15.3 - Infrared Spectroscopy"
+ }
+}

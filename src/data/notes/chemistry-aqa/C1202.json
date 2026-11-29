@@ -1,0 +1,19 @@
+{
+ "id": "C1202",
+ "slug": "12.2-elimination-uses",
+ "title": "12.2 - Elimination & Uses",
+ "objectives": [
+  "Describing elimination with hydroxide in ethanol",
+  "Contrasting substitution and elimination conditions",
+  "Linking halogenoalkanes to ozone depletion"
+ ],
+ "notes": [
+  "<h3>Elimination</h3><p>With hot, concentrated ethanolic KOH, halogenoalkanes undergo <strong>elimination</strong>, losing HX and forming an alkene. Aqueous conditions favour substitution to alcohols; alcoholic conditions favour elimination. The mechanism shows OH<sup>−</sup> removing a β-hydrogen as the halide leaves.</p>",
+  "<h3>Ozone depletion</h3><p>CFCs were used as refrigerants but release Cl• radicals in the stratosphere: Cl• + O<sub>3</sub> → ClO• + O<sub>2</sub>, and ClO• + O → Cl• + O<sub>2</sub> — the radical is regenerated and acts as a <strong>catalyst</strong> for ozone destruction. HFCs replaced CFCs because C–H bonds break instead.</p>"
+ ],
+ "next": {
+  "id": "C1301",
+  "slug": "13.1-structure-bonding-reactivity",
+  "title": "13.1 - Structure, Bonding & Reactivity"
+ }
+}

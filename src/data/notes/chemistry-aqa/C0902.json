@@ -1,0 +1,19 @@
+{
+ "id": "C0902",
+ "slug": "9.2-halide-ions-disproportionation",
+ "title": "9.2 - Halide Ions & Disproportionation",
+ "objectives": [
+  "Explaining redox reactions of halogens with halide solutions",
+  "Describing disproportionation reactions of chlorine with water and alkali",
+  "Recalling uses of chlorine in water treatment"
+ ],
+ "notes": [
+  "<h3>Redox with halides</h3><p>When chlorine reacts with bromide ions, chlorine is reduced (0 to −1) and bromide oxidised (−1 to 0): Cl<sub>2</sub> + 2Br<sup>−</sup> → 2Cl<sup>−</sup> + Br<sub>2</sub>. Reactivity comparisons are made by these displacement experiments.</p>",
+  "<h3>Disproportionation</h3><p>In <strong>disproportionation</strong> an element is simultaneously oxidised and reduced. Cl<sub>2</sub> + H<sub>2</sub>O ⇌ HClO + HCl (water treatment), and Cl<sub>2</sub> + 2NaOH → NaCl + NaClO + H<sub>2</sub>O (making bleach). Benefits of chlorinated water must be weighed against risks such as possible formation of chlorinated hydrocarbons.</p>"
+ ],
+ "next": {
+  "id": "C1001",
+  "slug": "10.1-nomenclature-representation",
+  "title": "10.1 - Nomenclature & Representation"
+ }
+}

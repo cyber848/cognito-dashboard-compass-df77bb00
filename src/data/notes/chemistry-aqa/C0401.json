@@ -1,0 +1,19 @@
+{
+ "id": "C0401",
+ "slug": "4.1-enthalpy-changes",
+ "title": "4.1 - Enthalpy Changes",
+ "objectives": [
+  "Defining enthalpy change, exothermic and endothermic",
+  "Using standard enthalpies of formation and combustion",
+  "Writing thermochemical equations"
+ ],
+ "notes": [
+  "<h3>Exothermic and endothermic</h3><p>The <strong>enthalpy change</strong> ΔH is the heat energy change at constant pressure. <strong>Exothermic</strong> reactions release energy (ΔH negative, e.g. combustion); <strong>endothermic</strong> reactions absorb energy (ΔH positive, e.g. thermal decomposition). Bonds broken absorb energy; bonds made release it.</p>",
+  "<h3>Standard conditions</h3><p><strong>Standard enthalpy changes</strong> (labelled ⦵) are measured at 100 kPa and a stated temperature, usually 298 K, with substances in their standard states. The standard enthalpy of formation is forming one mole of a compound from its elements; of combustion is completely burning one mole in excess oxygen.</p>"
+ ],
+ "next": {
+  "id": "C0402",
+  "slug": "4.2-calorimetry",
+  "title": "4.2 - Calorimetry"
+ }
+}

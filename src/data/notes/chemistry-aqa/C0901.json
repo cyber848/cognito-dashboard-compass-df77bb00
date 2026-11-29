@@ -1,0 +1,19 @@
+{
+ "id": "C0901",
+ "slug": "9.1-trends-reactions-of-the-halogens",
+ "title": "9.1 - Trends & Reactions of the Halogens",
+ "objectives": [
+  "Describing physical state and reactivity trends down group 7",
+  "Explaining reactivity using oxidation and displacement",
+  "Recalling tests for halide ions"
+ ],
+ "notes": [
+  "<h3>Down the group</h3><p>Chlorine (gas), bromine (red-brown liquid) and iodine (grey solid) show <strong>decreasing reactivity</strong> down the group: the incoming electron is attracted less strongly to larger atoms further from the nucleus, and shielding increases. Each halogen is a stronger oxidising agent than those below it.</p>",
+  "<h3>Displacement and tests</h3><p>A more reactive halogen displaces a less reactive halide from solution — chlorine displaces bromide and iodide. Add AgNO<sub>3</sub> then dilute NH<sub>3</sub>: chloride gives a white ppt soluble in dilute NH<sub>3</sub>, bromide cream (soluble in concentrated), iodide yellow (insoluble).</p>"
+ ],
+ "next": {
+  "id": "C0902",
+  "slug": "9.2-halide-ions-disproportionation",
+  "title": "9.2 - Halide Ions & Disproportionation"
+ }
+}

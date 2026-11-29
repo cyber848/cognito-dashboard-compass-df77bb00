@@ -1,0 +1,19 @@
+{
+ "id": "C1201",
+ "slug": "12.1-nucleophilic-substitution",
+ "title": "12.1 - Nucleophilic Substitution",
+ "objectives": [
+  "Describing the SN1/SN2-style substitution of halogenoalkanes",
+  "Comparing rates for Cl, Br and I derivatives",
+  "Relating the reaction to the carbon–halogen bond strength"
+ ],
+ "notes": [
+  "<h3>The mechanism</h3><p>Halogenoalkanes react with OH<sup>−</sup> by <strong>nucleophilic substitution</strong>: the nucleophile attacks the δ+ carbon, and the halide leaves. Curly arrows show the attack and the C–X bond breaking to X<sup>−</sup>.</p>",
+  "<h3>Bond strength controls rate</h3><p>C–I bonds are weakest and longest, so iodoalkanes react fastest; fluoroalkanes barely react. Rates are measured by warming with aqueous silver nitrate in ethanol: the precipitate of AgX appears fastest for iodide.</p>"
+ ],
+ "next": {
+  "id": "C1202",
+  "slug": "12.2-elimination-uses",
+  "title": "12.2 - Elimination & Uses"
+ }
+}

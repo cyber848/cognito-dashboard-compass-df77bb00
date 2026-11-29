@@ -1,0 +1,19 @@
+{
+ "id": "C0102",
+ "slug": "1.2-mass-spectrometry-relative-atomic-mass",
+ "title": "1.2 - Mass Spectrometry & Relative Atomic Mass",
+ "objectives": [
+  "How a time-of-flight (ToF) mass spectrometer works",
+  "How to calculate relative atomic mass from a mass spectrum",
+  "Interpreting fragmentation in a spectrum"
+ ],
+ "notes": [
+  "<h3>Time-of-flight mass spectrometry</h3><p>In a <strong>ToF spectrometer</strong> the sample is vaporised and then ionised (by electron impact or electrospray). Ions are accelerated by an electric field so they all have the same kinetic energy, then enter a flight tube: lighter ions travel faster and reach the detector sooner. The time of flight depends on mass and charge, so the spectrum shows the mass-to-charge (m/z) ratios of the ions.</p>",
+  "<h3>Using a spectrum</h3><p>For an element, each peak is an isotope. The relative atomic mass is found by multiplying each isotopic mass by its relative abundance (peak height), adding these, and dividing by the total abundance. In a compound spectrum the <strong>molecular ion peak</strong> (M<sup>+</sup>) gives the relative molecular mass, and smaller peaks are fragments.</p>"
+ ],
+ "next": {
+  "id": "C0103",
+  "slug": "1.3-electron-configuration",
+  "title": "1.3 - Electron Configuration"
+ }
+}

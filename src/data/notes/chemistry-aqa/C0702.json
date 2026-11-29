@@ -1,0 +1,18 @@
+{
+ "id": "C0702",
+ "slug": "7.2-reactions-of-period-3-elements",
+ "title": "7.2 - Reactions of Period 3 Elements",
+ "objectives": [
+  "Describing reactions of Na, Mg and period 3 oxides with water and oxygen",
+  "Explaining acid–base character of the oxides"
+ ],
+ "notes": [
+  "<h3>Metals with water and oxygen</h3><p>Sodium reacts vigorously with cold water forming NaOH and H<sub>2</sub>; magnesium reacts slowly with cold water but faster with steam to give MgO and H<sub>2</sub>. Both burn in oxygen to form ionic oxides.</p>",
+  "<h3>Acid–base character of oxides</h3><p>Na<sub>2</sub>O and MgO are basic, reacting with water to give alkaline solutions. Al<sub>2</sub>O<sub>3</sub> is amphoteric, reacting with both acids and bases. SiO<sub>2</sub> is weakly acidic and P<sub>4</sub>O<sub>10</sub>, SO<sub>2</sub>, SO<sub>3</sub> are strongly acidic — the character changes across the period from ionic basic oxides to covalent acidic ones.</p>"
+ ],
+ "next": {
+  "id": "C0801",
+  "slug": "8.1-reactions-of-group-2-metals",
+  "title": "8.1 - Reactions of Group 2 Metals"
+ }
+}

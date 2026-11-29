@@ -128,7 +128,7 @@ module.exports = [
         "<h3>With acids</h3><p>All Group 2 metals displace hydrogen from dilute HCl and H<sub>2</sub>SO<sub>4</sub>, forming salts. Barium sulfate is insoluble, which is why barium meals are safe for X-ray imaging of the gut.</p>" ] },
       { t: "Group 2 Compounds", obj: ["Describing trends in solubility of hydroxides and sulfates", "Recalling uses of Group 2 compounds in agriculture and medicine"], n: [
         "<h3>Solubility trends</h3><p>Hydroxides become <strong>more soluble</strong> down the group (Mg(OH)<sub>2</sub> insoluble, Ba(OH)<sub>2</sub> very soluble, giving alkaline solutions). Sulfates become <strong>less soluble</strong> down the group (MgSO<sub>4</sub> soluble, BaSO<sub>4</sub> insoluble).</p>",
-        "<h3>Uses</h3><p>Ca(OH)<sub>2</sub> (slaked lime) neutralises acidic soil and Flue gas; CaCO<sub>3</sub> neutralises acidic lakes; Mg(OH)<sub>2</sub> is an antacid ("milk of magnesia"); BaSO<sub>4</sub> is used in barium meals because its insolubility makes it non-toxic.</p>" ] },
+        "<h3>Uses</h3><p>Ca(OH)<sub>2</sub> (slaked lime) neutralises acidic soil and Flue gas; CaCO<sub>3</sub> neutralises acidic lakes; Mg(OH)<sub>2</sub> is an antacid (milk of magnesia); BaSO<sub>4</sub> is used in barium meals because its insolubility makes it non-toxic.</p>" ] },
     ],
   },
   {

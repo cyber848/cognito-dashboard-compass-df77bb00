@@ -1,0 +1,19 @@
+{
+ "id": "C1702",
+ "slug": "17.2-clock-reactions-arrhenius",
+ "title": "17.2 - Clock Reactions & Arrhenius",
+ "objectives": [
+  "Using the initial-rates method and iodine clock",
+  "Using the Arrhenius equation graphically and numerically",
+  "Linking rate equations to mechanisms"
+ ],
+ "notes": [
+  "<h3>Initial rates</h3><p>In an <strong>iodine clock</strong>, a small amount of thiosulfate delays the blue-black colour until a fixed amount of iodine forms; the time to colour change gives the initial rate (1/t). Repeating with varied concentrations gives orders and k.</p>",
+  "<h3>Arrhenius</h3><p>The <strong>Arrhenius equation</strong> k = Ae<sup>−Ea/RT</sup> links rate constant to temperature. Plotting ln k against 1/T gives a straight line of gradient −Ea/R. Rate equations also show the slow step: species in the rate equation appear in or before the rate-determining step of the mechanism.</p>"
+ ],
+ "next": {
+  "id": "C1801",
+  "slug": "18.1-electrochemical-cells",
+  "title": "18.1 - Electrochemical Cells"
+ }
+}

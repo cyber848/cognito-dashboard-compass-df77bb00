@@ -1,0 +1,19 @@
+{
+ "id": "C1003",
+ "slug": "10.3-reaction-mechanisms-hazards",
+ "title": "10.3 - Reaction Mechanisms & Hazards",
+ "objectives": [
+  "Using curly arrows and displayed formulae in mechanisms",
+  "Describing homolytic and heterolytic fission",
+  "Assessing risks in organic preparation"
+ ],
+ "notes": [
+  "<h3>Drawing mechanisms</h3><p>Mechanisms use <strong>curly arrows</strong> to show electron-pair movement: a double-headed arrow moves a pair, a single-headed (fishhook) arrow a single electron. <strong>Heterolytic fission</strong> gives ions; <strong>homolytic fission</strong> gives radicals, each taking one electron.</p>",
+  "<h3>Safety in practice</h3><p>Organic preparation involves flammable solvents and hazardous reagents, so risks are controlled with fume cupboards, reflux instead of open flames, and quickfit apparatus. Hazard symbols and risk assessments are required for every reagent used.</p>"
+ ],
+ "next": {
+  "id": "C1101",
+  "slug": "11.1-fractional-distillation-cracking",
+  "title": "11.1 - Fractional Distillation & Cracking"
+ }
+}

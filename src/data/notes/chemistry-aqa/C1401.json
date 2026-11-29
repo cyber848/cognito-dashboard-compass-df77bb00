@@ -1,0 +1,18 @@
+{
+ "id": "C1401",
+ "slug": "14.1-classification-preparation",
+ "title": "14.1 - Classification & Preparation",
+ "objectives": [
+  "Classifying alcohols as primary, secondary and tertiary",
+  "Describing industrial production by hydration of alkenes and fermentation"
+ ],
+ "notes": [
+  "<h3>Types of alcohol</h3><p>Alcohols are classified by the carbon bearing the –OH: <strong>primary</strong> (one alkyl group), <strong>secondary</strong> (two) or <strong>tertiary</strong> (three). Classification determines oxidation products.</p>",
+  "<h3>Production</h3><p>Ethene is hydrated with steam over a phosphoric acid catalyst (continuous, fast, non-renewable ethene). Fermentation of glucose with yeast at ~35 °C gives bioethanol (batch, slow, renewable) but is limited to ~15% alcohol concentration as the yeast dies.</p>"
+ ],
+ "next": {
+  "id": "C1402",
+  "slug": "14.2-oxidation-of-alcohols",
+  "title": "14.2 - Oxidation of Alcohols"
+ }
+}

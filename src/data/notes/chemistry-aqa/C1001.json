@@ -1,0 +1,19 @@
+{
+ "id": "C1001",
+ "slug": "10.1-nomenclature-representation",
+ "title": "10.1 - Nomenclature & Representation",
+ "objectives": [
+  "Using IUPAC rules to name organic compounds",
+  "Drawing molecular, displayed and skeletal formulae",
+  "Classifying reactions and functional groups"
+ ],
+ "notes": [
+  "<h3>Naming compounds</h3><p>IUPAC names combine a root (meth-, eth-, prop-...), a suffix for the main functional group, and prefixes for substituents with locants. The lowest locants are used, and functional group priority runs: carboxylic acids > aldehydes > ketones > alcohols > alkenes.</p>",
+  "<h3>Formulae and groups</h3><p>Organic structures are shown as molecular (C<sub>2</sub>H<sub>6</sub>), displayed (every bond drawn) or <strong>skeletal</strong> formulae. Key functional groups include alkenes (C=C), alcohols (–OH), aldehydes (–CHO), ketones (–CO–), carboxylic acids (–COOH) and haloalkanes. Reactions are classified as addition, substitution, elimination, oxidation, reduction or hydrolysis.</p>"
+ ],
+ "next": {
+  "id": "C1002",
+  "slug": "10.2-isomerism",
+  "title": "10.2 - Isomerism"
+ }
+}

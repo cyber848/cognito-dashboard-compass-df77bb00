@@ -1,0 +1,19 @@
+{
+ "id": "C0306",
+ "slug": "3.6-intermolecular-forces",
+ "title": "3.6 - Intermolecular Forces",
+ "objectives": [
+  "Describing London forces, permanent dipoles and hydrogen bonding",
+  "Ranking the strengths of the three forces",
+  "Explaining anomalous boiling points using hydrogen bonding"
+ ],
+ "notes": [
+  "<h3>Three types of force</h3><p><strong>London (dispersion) forces</strong> arise from fluctuating instantaneous dipoles induced in all molecules; they grow with the number of electrons. <strong>Permanent dipole–dipole forces</strong> act between molecules with permanent dipoles. <strong>Hydrogen bonding</strong> is the strongest, occurring when H is bonded to N, O or F and attracted to a lone pair on another N, O or F.</p>",
+  "<h3>Effects on properties</h3><p>Boiling points rise down the noble gases and alkanes as London forces strengthen. Water's boiling point is anomalously high because hydrogen bonds must be broken, and ice floats because hydrogen bonds hold open a less dense lattice. Hydrogen bonds also explain the solubility of alcohols and ammonia in water.</p>"
+ ],
+ "next": {
+  "id": "C0307",
+  "slug": "3.7-states-of-matter",
+  "title": "3.7 - States of Matter"
+ }
+}

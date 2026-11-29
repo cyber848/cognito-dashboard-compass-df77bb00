@@ -1,0 +1,19 @@
+{
+ "id": "C2401",
+ "slug": "24.1-organic-synthesis-routes",
+ "title": "24.1 - Organic Synthesis Routes",
+ "objectives": [
+  "Planning two-step and multi-step syntheses",
+  "Choosing reagents and conditions for each functional group interconversion",
+  "Using reflux, distillation and purification techniques"
+ ],
+ "notes": [
+  "<h3>Interconversions</h3><p>Key routes: alkene → alcohol (steam/H<sub>3</sub>PO<sub>4</sub>); alcohol → aldehyde/ketone (oxidation); aldehyde → acid (oxidation); alcohol + acid → ester; halogenoalkane → alcohol (aqueous OH<sup>−</sup>); nitrile → amine (reduction). Planning means choosing routes that avoid unwanted side reactions and controlling conditions carefully.</p>",
+  "<h3>Purification</h3><p>Techniques include <strong>reflux</strong> (heating without loss), <strong>distillation</strong> (separating by boiling point), <strong>recrystallisation</strong> (dissolving hot, cooling slowly), and melting point measurement to assess purity. Organic solids are dried and checked by TLC or melting point.</p>"
+ ],
+ "next": {
+  "id": "C2402",
+  "slug": "24.2-combined-spectroscopy",
+  "title": "24.2 - Combined Spectroscopy"
+ }
+}

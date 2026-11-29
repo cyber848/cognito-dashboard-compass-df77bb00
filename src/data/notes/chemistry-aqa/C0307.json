@@ -1,0 +1,18 @@
+{
+ "id": "C0307",
+ "slug": "3.7-states-of-matter",
+ "title": "3.7 - States of Matter",
+ "objectives": [
+  "Relating the four types of crystal structure to their properties",
+  "Comparing melting points of ionic, molecular, macromolecular and metallic structures"
+ ],
+ "notes": [
+  "<h3>Structure and properties</h3><p><strong>Ionic crystals</strong> conduct only when molten and have high melting points. <strong>Simple molecular</strong> substances have low melting points, no conductivity, and are often soluble in non-polar solvents. <strong>Macromolecular</strong> structures like diamond (tetrahedral, hardest natural material) and graphite (layers that slide, delocalised electrons conduct) have very high melting points. <strong>Metals</strong> conduct and are malleable due to delocalised electrons and sliding layers.</p>",
+  "<h3>Comparing melting points</h3><p>Melting point order usually: simple molecular < metallic < ionic < macromolecular, because melting only overcomes the weakest interaction present in each structure.</p>"
+ ],
+ "next": {
+  "id": "C0401",
+  "slug": "4.1-enthalpy-changes",
+  "title": "4.1 - Enthalpy Changes"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "C0204",
+ "slug": "2.4-percentage-yield",
+ "title": "2.4 - Percentage Yield",
+ "objectives": [
+  "Calculating theoretical yield from a balanced equation",
+  "Calculating percentage yield and atom economy",
+  "Discussing why yields are rarely 100%"
+ ],
+ "notes": [
+  "<h3>Theoretical vs actual yield</h3><p>The <strong>theoretical yield</strong> is calculated from the limiting reagent using the balanced equation: convert its moles, use the stoichiometric ratio, convert back to mass. <strong>Percentage yield</strong> = (actual yield ÷ theoretical yield) × 100.</p>",
+  "<h3>Why yields are below 100%</h3><p>Real reactions lose product through incomplete conversion (equilibria), side reactions, and losses during transfers such as filtration and recrystallisation. Chemists in industry maximise yield by optimising temperature, pressure and recycling unreacted materials.</p>"
+ ],
+ "next": {
+  "id": "C0205",
+  "slug": "2.5-atom-economy",
+  "title": "2.5 - Atom Economy"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "C1402",
+ "slug": "14.2-oxidation-of-alcohols",
+ "title": "14.2 - Oxidation of Alcohols",
+ "objectives": [
+  "Oxidising primary and secondary alcohols with acidified dichromate",
+  "Distinguishing alcohols by oxidation behaviour and tests",
+  "Explaining distillation vs reflux choices"
+ ],
+ "notes": [
+  "<h3>Products of oxidation</h3><p>Heating with acidified K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>: <strong>primary alcohols</strong> give aldehydes (distil immediately) then carboxylic acids (reflux); <strong>secondary alcohols</strong> give ketones; <strong>tertiary alcohols</strong> resist oxidation, so the orange dichromate stays orange.</p>",
+  "<h3>Identifying the product</h3><p>Aldehydes give a silver mirror with Tollens' reagent or a brick-red precipitate with Fehling's solution; ketones give no change. This distinguishes the oxidation product of a primary alcohol from that of a secondary one.</p>"
+ ],
+ "next": {
+  "id": "C1403",
+  "slug": "14.3-elimination-esterification",
+  "title": "14.3 - Elimination & Esterification"
+ }
+}

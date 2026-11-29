@@ -1,0 +1,18 @@
+{
+ "id": "C0502",
+ "slug": "5.2-catalysts",
+ "title": "5.2 - Catalysts",
+ "objectives": [
+  "Explaining how catalysts work using energy profiles",
+  "Recalling examples of industrial catalysts"
+ ],
+ "notes": [
+  "<h3>Lowering the barrier</h3><p>A <strong>catalyst</strong> increases the rate of a reaction by providing an alternative route of lower activation energy. It is not consumed, so a small amount works indefinitely, and it does not change ΔH or the position of equilibrium — only how quickly it is reached.</p>",
+  "<h3>Energy profiles</h3><p>On a Maxwell–Boltzmann diagram a catalysed reaction has a lower E<sub>a</sub> line, so a larger proportion of particles can react, even at the same temperature. Examples include iron in the Haber process, vanadium(V) oxide in the Contact process, and nickel in hydrogenation.</p>"
+ ],
+ "next": {
+  "id": "C0601",
+  "slug": "6.1-reversible-reactions-le-chatelier",
+  "title": "6.1 - Reversible Reactions & Le Chatelier"
+ }
+}

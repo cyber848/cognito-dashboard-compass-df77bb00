@@ -1,0 +1,19 @@
+{
+ "id": "C1603",
+ "slug": "16.3-free-energy",
+ "title": "16.3 - Free Energy",
+ "objectives": [
+  "Calculating ΔG = ΔH − TΔS",
+  "Determining reaction feasibility and the temperature at which it becomes feasible",
+  "Discussing why feasible reactions may still not occur"
+ ],
+ "notes": [
+  "<h3>The equation</h3><p><strong>ΔG = ΔH − TΔS</strong> (T in kelvin, ΔS in kJ K<sup>−1</sup> mol<sup>−1</sup>). A reaction is <strong>feasible</strong> (spontaneous) when ΔG &lt; 0. Temperature can switch feasibility: endothermic, entropy-driven reactions become feasible above T = ΔH/ΔS.</p>",
+  "<h3>Feasible ≠ fast</h3><p>A negative ΔG says nothing about rate: diamond → graphite is feasible but kinetically inert because of a huge activation energy. Feasibility also ignores kinetics when, e.g., Mg burns in CO<sub>2</sub> yet a lit spiralled Mg continues to burn in CO<sub>2</sub>.</p>"
+ ],
+ "next": {
+  "id": "C1701",
+  "slug": "17.1-rate-equations-orders",
+  "title": "17.1 - Rate Equations & Orders"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "C0206",
+ "slug": "2.6-moles-in-solution",
+ "title": "2.6 - Moles in Solution",
+ "objectives": [
+  "Using c = n / V for solutions",
+  "Calculating concentrations in mol dm−3 and g dm−3",
+  "Performing dilution calculations"
+ ],
+ "notes": [
+  "<h3>Concentration</h3><p><strong>Concentration</strong> is measured in mol dm<sup>−3</sup>: c = n / V where V is in dm<sup>3</sup> (1 dm<sup>3</sup> = 1000 cm<sup>3</sup>). To convert mol dm<sup>−3</sup> to g dm<sup>−3</sup>, multiply by the molar mass.</p>",
+  "<h3>Dilutions</h3><p>When a solution is diluted, moles of solute are unchanged, so c<sub>1</sub>V<sub>1</sub> = c<sub>2</sub>V<sub>2</sub>. Standard solutions are made by dissolving an accurately weighed solute and making up to a known volume in a volumetric flask.</p>"
+ ],
+ "next": {
+  "id": "C0301",
+  "slug": "3.1-ionic-bonding",
+  "title": "3.1 - Ionic Bonding"
+ }
+}

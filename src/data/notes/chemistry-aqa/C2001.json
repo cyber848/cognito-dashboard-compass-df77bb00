@@ -1,0 +1,18 @@
+{
+ "id": "C2001",
+ "slug": "20.1-optical-isomerism",
+ "title": "20.1 - Optical Isomerism",
+ "objectives": [
+  "Identifying chiral centres and drawing enantiomers",
+  "Explaining optical activity and racemic mixtures"
+ ],
+ "notes": [
+  "<h3>Chirality</h3><p>A <strong>chiral centre</strong> is a carbon with four different groups attached. The two mirror-image forms are <strong>enantiomers</strong>, which rotate plane-polarised light in opposite directions. A racemic mixture (50:50) is optically inactive because the rotations cancel.</p>",
+  "<h3>Mechanisms and chirality</h3><p>Planar carbocations in addition reactions can be attacked from either side, giving racemic mixtures — evidence used to argue against SN2 in nucleophilic substitution of carbonyls.</p>"
+ ],
+ "next": {
+  "id": "C2002",
+  "slug": "20.2-aldehydes-ketones",
+  "title": "20.2 - Aldehydes & Ketones"
+ }
+}

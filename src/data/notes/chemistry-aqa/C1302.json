@@ -1,0 +1,18 @@
+{
+ "id": "C1302",
+ "slug": "13.2-electrophilic-addition",
+ "title": "13.2 - Electrophilic Addition",
+ "objectives": [
+  "Describing the mechanism with HBr, Br2 and H2SO4",
+  "Explaining Markovnikov's rule using carbocation stability"
+ ],
+ "notes": [
+  "<h3>Mechanism</h3><p>Alkenes react with electrophiles by <strong>electrophilic addition</strong>: the π pair attacks the electrophile (e.g. Brδ+ in Br–Br), forming a <strong>carbocation</strong> intermediate and a halide ion; the halide then attacks the positive carbon. The bromine water test (decolourisation) identifies alkenes.</p>",
+  "<h3>Markovnikov's rule</h3><p>With unsymmetrical alkenes, H attaches to the carbon with more hydrogens, giving the <strong>more stable carbocation</strong> (more alkyl groups donating electron density), so the major product has the new group on the more substituted carbon.</p>"
+ ],
+ "next": {
+  "id": "C1303",
+  "slug": "13.3-alkene-polymers",
+  "title": "13.3 - Alkene Polymers"
+ }
+}

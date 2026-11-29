@@ -1,0 +1,19 @@
+{
+ "id": "C1902",
+ "slug": "19.2-kw-buffers-ph-curves",
+ "title": "19.2 - Kw, Buffers & pH Curves",
+ "objectives": [
+  "Using Kw to find pH of strong bases",
+  "Explaining how buffer solutions resist pH change",
+  "Interpreting titration pH curves and indicators"
+ ],
+ "notes": [
+  "<h3>Water and bases</h3><p>K<sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] = 10<sup>−14</sup> at 298 K. For strong bases [OH<sup>−</sup>] = base concentration, so [H<sup>+</sup>] = K<sub>w</sub>/[OH<sup>−</sup>]. Kw rises with temperature, so pure water's pH falls above 25 °C while remaining neutral.</p>",
+  "<h3>Buffers and titrations</h3><p>An acid buffer (weak acid + its salt) removes added acid or base, keeping pH nearly constant: the equilibrium HA ⇌ H<sup>+</sup> + A<sup>−</sup> shifts to consume additions. pH curves show a sharp vertical section at the equivalence point; choose an indicator changing within that vertical range (phenolphthalein for strong acid–strong base).</p>"
+ ],
+ "next": {
+  "id": "C2001",
+  "slug": "20.1-optical-isomerism",
+  "title": "20.1 - Optical Isomerism"
+ }
+}

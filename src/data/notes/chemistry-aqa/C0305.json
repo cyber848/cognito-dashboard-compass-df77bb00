@@ -1,0 +1,19 @@
+{
+ "id": "C0305",
+ "slug": "3.5-electronegativity-polarity",
+ "title": "3.5 - Electronegativity & Polarity",
+ "objectives": [
+  "Defining electronegativity",
+  "Explaining polar bonds and polar molecules",
+  "Predicting molecule polarity from shape"
+ ],
+ "notes": [
+  "<h3>Bond polarity</h3><p><strong>Electronegativity</strong> is the power of an atom to attract the pair of electrons in a covalent bond. It increases across a period and decreases down a group. When two bonded atoms differ in electronegativity, the bond is <strong>polar</strong>, with δ+ and δ− partial charges.</p>",
+  "<h3>Molecule polarity</h3><p>A molecule with polar bonds may still be non-polar overall if the dipoles cancel by symmetry: CO<sub>2</sub> is non-polar (linear) while H<sub>2</sub>O is polar (non-linear). Symmetrical molecules like CCl<sub>4</sub> have polar bonds but no overall dipole.</p>"
+ ],
+ "next": {
+  "id": "C0306",
+  "slug": "3.6-intermolecular-forces",
+  "title": "3.6 - Intermolecular Forces"
+ }
+}

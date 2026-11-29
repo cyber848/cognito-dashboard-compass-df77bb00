@@ -1,0 +1,18 @@
+{
+ "id": "C0701",
+ "slug": "7.1-trends-in-period-3",
+ "title": "7.1 - Trends in Period 3",
+ "objectives": [
+  "Describing trends in atomic radius, melting point and first ionisation energy across period 3",
+  "Explaining trends using structure and bonding"
+ ],
+ "notes": [
+  "<h3>Atomic radius and ionisation energy</h3><p>Across period 3, atomic radius <strong>decreases</strong> because nuclear charge increases while shielding stays similar, pulling electrons closer. First ionisation energy therefore generally increases, with dips after the third and fifth electrons enter new subshells.</p>",
+  "<h3>Melting point</h3><p>Melting points follow the bonding: Na, Mg, Al are metallic (rising as more delocalised electrons join), Si is macromolecular (very high), then P<sub>4</sub>, S<sub>8</sub>, Cl<sub>2</sub> are simple molecular (low, decreasing as molecules get smaller), and Ar is monatomic (lowest).</p>"
+ ],
+ "next": {
+  "id": "C0702",
+  "slug": "7.2-reactions-of-period-3-elements",
+  "title": "7.2 - Reactions of Period 3 Elements"
+ }
+}

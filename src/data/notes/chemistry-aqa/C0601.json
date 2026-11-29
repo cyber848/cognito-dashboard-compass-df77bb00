@@ -1,0 +1,19 @@
+{
+ "id": "C0601",
+ "slug": "6.1-reversible-reactions-le-chatelier",
+ "title": "6.1 - Reversible Reactions & Le Chatelier",
+ "objectives": [
+  "Describing dynamic equilibrium",
+  "Predicting shifts using Le Chatelier's principle",
+  "Applying this to the Haber process compromise"
+ ],
+ "notes": [
+  "<h3>Dynamic equilibrium</h3><p>In a closed system a reversible reaction reaches <strong>dynamic equilibrium</strong> when forward and reverse rates are equal and concentrations stay constant. <strong>Le Chatelier's principle</strong>: when conditions change, the equilibrium shifts to oppose the change.</p>",
+  "<h3>Shifting position</h3><p>Adding reactant or removing product shifts equilibrium to the right; increasing pressure shifts towards fewer gas moles; heating favours the endothermic direction. The Haber process uses ~450 °C (a compromise between rate and yield), high pressure, and an iron catalyst, with ammonia removed to keep the yield rising.</p>"
+ ],
+ "next": {
+  "id": "C0602",
+  "slug": "6.2-the-equilibrium-constant-kc",
+  "title": "6.2 - The Equilibrium Constant Kc"
+ }
+}

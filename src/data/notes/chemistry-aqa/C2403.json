@@ -1,0 +1,14 @@
+{
+ "id": "C2403",
+ "slug": "24.3-chromatography",
+ "title": "24.3 - Chromatography",
+ "objectives": [
+  "Describing TLC and gas chromatography",
+  "Calculating and using Rf values and retention times"
+ ],
+ "notes": [
+  "<h3>Thin-layer chromatography</h3><p>In <strong>TLC</strong> a solvent moves up a plate; substances separate by differing affinity for the stationary phase. <strong>Rf = distance moved by substance ÷ distance moved by solvent front</strong>, compared with known values for identification.</p>",
+  "<h3>Gas chromatography</h3><p>GC separates volatile mixtures; each component has a <strong>retention time</strong> and peak area proportional to amount. GC-MS combines separation with identification by mass spectrum, used in drug testing, forensics and doping analysis.</p>"
+ ],
+ "next": null
+}

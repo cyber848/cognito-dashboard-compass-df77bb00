@@ -1,0 +1,19 @@
+{
+ "id": "C1303",
+ "slug": "13.3-alkene-polymers",
+ "title": "13.3 - Alkene Polymers",
+ "objectives": [
+  "Describing addition polymerisation",
+  "Discussing uses and environmental problems of polymers",
+  "Introducing biodegradable alternatives"
+ ],
+ "notes": [
+  "<h3>Addition polymers</h3><p>Alkenes join without losing atoms to form <strong>addition polymers</strong> like poly(ethene) and PVC. The repeating unit shows the C–C backbone with the side group; no by-product is formed, so atom economy is 100%.</p>",
+  "<h3>Environmental issues</h3><p>Poly(alkenes) are resistant to attack, so waste accumulates. Solutions include combustion for energy, recycling, use of <strong>biodegradable</strong> polymers (e.g. polylactic acid, where ester bonds are hydrolysed) and photodegradable polymers with starch or light-sensitive additives.</p>"
+ ],
+ "next": {
+  "id": "C1401",
+  "slug": "14.1-classification-preparation",
+  "title": "14.1 - Classification & Preparation"
+ }
+}

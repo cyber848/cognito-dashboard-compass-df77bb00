@@ -1,0 +1,19 @@
+{
+ "id": "C1601",
+ "slug": "16.1-lattice-enthalpy-born-haber-cycles",
+ "title": "16.1 - Lattice Enthalpy & Born–Haber Cycles",
+ "objectives": [
+  "Defining lattice enthalpy of formation and dissociation",
+  "Constructing Born–Haber cycles",
+  "Explaining trends using ionic radius and charge"
+ ],
+ "notes": [
+  "<h3>Definitions</h3><p><strong>Lattice enthalpy of formation</strong> is the enthalpy change when one mole of an ionic compound forms from its gaseous ions (exothermic); of dissociation is the reverse (endothermic). It cannot be measured directly, so a <strong>Born–Haber cycle</strong> applies Hess's law through formation, atomisation, ionisation and electron affinity steps.</p>",
+  "<h3>Trends</h3><p>Lattice enthalpy becomes more exothermic with <strong>smaller ions</strong> (closer approach) and <strong>higher charge</strong> (stronger attraction): MgO (2+/2−) is far more exothermic than NaCl (1+/1−). These same factors explain melting points and solubilities of ionic solids.</p>"
+ ],
+ "next": {
+  "id": "C1602",
+  "slug": "16.2-enthalpy-of-solution-entropy",
+  "title": "16.2 - Enthalpy of Solution & Entropy"
+ }
+}

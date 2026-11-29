@@ -1,0 +1,19 @@
+{
+ "id": "C2002",
+ "slug": "20.2-aldehydes-ketones",
+ "title": "20.2 - Aldehydes & Ketones",
+ "objectives": [
+  "Describing oxidation of aldehydes and resistance of ketones",
+  "Explaining the addition–elimination (condensation) reactions with HCN and 2,4-DNPH",
+  "Using tests to distinguish aldehydes and ketones"
+ ],
+ "notes": [
+  "<h3>Oxidation</h3><p><strong>Aldehydes</strong> oxidise easily to carboxylic acids with acidified dichromate (orange → green) and reduce Tollens' (silver mirror) and Fehling's (brick-red ppt). <strong>Ketones</strong> resist oxidation, giving no change with these reagents — a clean distinction.</p>",
+  "<h3>Nucleophilic addition</h3><p>Carbonyls react by <strong>nucleophilic addition</strong>: with HCN (NaCN/H<sub>2</sub>SO<sub>4</sub> catalyst) forming hydroxynitriles; with 2,4-dinitrophenylhydrazine giving an orange precipitate used to identify the carbonyl, whose melting point confirms the exact aldehyde or ketone.</p>"
+ ],
+ "next": {
+  "id": "C2003",
+  "slug": "20.3-carboxylic-acids-derivatives",
+  "title": "20.3 - Carboxylic Acids & Derivatives"
+ }
+}

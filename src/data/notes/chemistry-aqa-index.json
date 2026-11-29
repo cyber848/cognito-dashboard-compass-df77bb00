@@ -1,0 +1,428 @@
+[
+  {
+    "id": "C0101",
+    "slug": "1.1-fundamental-particles-the-atom",
+    "title": "1.1 - Fundamental Particles & The Atom",
+    "module": "Module 1 - Atomic Structure"
+  },
+  {
+    "id": "C0102",
+    "slug": "1.2-mass-spectrometry-relative-atomic-mass",
+    "title": "1.2 - Mass Spectrometry & Relative Atomic Mass",
+    "module": "Module 1 - Atomic Structure"
+  },
+  {
+    "id": "C0103",
+    "slug": "1.3-electron-configuration",
+    "title": "1.3 - Electron Configuration",
+    "module": "Module 1 - Atomic Structure"
+  },
+  {
+    "id": "C0104",
+    "slug": "1.4-ionisation-energy",
+    "title": "1.4 - Ionisation Energy",
+    "module": "Module 1 - Atomic Structure"
+  },
+  {
+    "id": "C0201",
+    "slug": "2.1-the-mole-avogadro-constant",
+    "title": "2.1 - The Mole & Avogadro Constant",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0202",
+    "slug": "2.2-the-ideal-gas-equation",
+    "title": "2.2 - The Ideal Gas Equation",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0203",
+    "slug": "2.3-empirical-molecular-formulae",
+    "title": "2.3 - Empirical & Molecular Formulae",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0204",
+    "slug": "2.4-percentage-yield",
+    "title": "2.4 - Percentage Yield",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0205",
+    "slug": "2.5-atom-economy",
+    "title": "2.5 - Atom Economy",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0206",
+    "slug": "2.6-moles-in-solution",
+    "title": "2.6 - Moles in Solution",
+    "module": "Module 2 - Amount of Substance"
+  },
+  {
+    "id": "C0301",
+    "slug": "3.1-ionic-bonding",
+    "title": "3.1 - Ionic Bonding",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0302",
+    "slug": "3.2-covalent-dative-bonding",
+    "title": "3.2 - Covalent & Dative Bonding",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0303",
+    "slug": "3.3-metallic-bonding",
+    "title": "3.3 - Metallic Bonding",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0304",
+    "slug": "3.4-shapes-of-molecules",
+    "title": "3.4 - Shapes of Molecules",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0305",
+    "slug": "3.5-electronegativity-polarity",
+    "title": "3.5 - Electronegativity & Polarity",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0306",
+    "slug": "3.6-intermolecular-forces",
+    "title": "3.6 - Intermolecular Forces",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0307",
+    "slug": "3.7-states-of-matter",
+    "title": "3.7 - States of Matter",
+    "module": "Module 3 - Bonding"
+  },
+  {
+    "id": "C0401",
+    "slug": "4.1-enthalpy-changes",
+    "title": "4.1 - Enthalpy Changes",
+    "module": "Module 4 - Energetics"
+  },
+  {
+    "id": "C0402",
+    "slug": "4.2-calorimetry",
+    "title": "4.2 - Calorimetry",
+    "module": "Module 4 - Energetics"
+  },
+  {
+    "id": "C0403",
+    "slug": "4.3-hess-s-law",
+    "title": "4.3 - Hess's Law",
+    "module": "Module 4 - Energetics"
+  },
+  {
+    "id": "C0404",
+    "slug": "4.4-bond-enthalpies",
+    "title": "4.4 - Bond Enthalpies",
+    "module": "Module 4 - Energetics"
+  },
+  {
+    "id": "C0501",
+    "slug": "5.1-collision-theory",
+    "title": "5.1 - Collision Theory",
+    "module": "Module 5 - Kinetics"
+  },
+  {
+    "id": "C0502",
+    "slug": "5.2-catalysts",
+    "title": "5.2 - Catalysts",
+    "module": "Module 5 - Kinetics"
+  },
+  {
+    "id": "C0601",
+    "slug": "6.1-reversible-reactions-le-chatelier",
+    "title": "6.1 - Reversible Reactions & Le Chatelier",
+    "module": "Module 6 - Equilibria & Redox"
+  },
+  {
+    "id": "C0602",
+    "slug": "6.2-the-equilibrium-constant-kc",
+    "title": "6.2 - The Equilibrium Constant Kc",
+    "module": "Module 6 - Equilibria & Redox"
+  },
+  {
+    "id": "C0603",
+    "slug": "6.3-oxidation-reduction-redox-equations",
+    "title": "6.3 - Oxidation, Reduction & Redox Equations",
+    "module": "Module 6 - Equilibria & Redox"
+  },
+  {
+    "id": "C0701",
+    "slug": "7.1-trends-in-period-3",
+    "title": "7.1 - Trends in Period 3",
+    "module": "Module 7 - Periodicity"
+  },
+  {
+    "id": "C0702",
+    "slug": "7.2-reactions-of-period-3-elements",
+    "title": "7.2 - Reactions of Period 3 Elements",
+    "module": "Module 7 - Periodicity"
+  },
+  {
+    "id": "C0801",
+    "slug": "8.1-reactions-of-group-2-metals",
+    "title": "8.1 - Reactions of Group 2 Metals",
+    "module": "Module 8 - Group 2, The Alkaline Earth Metals"
+  },
+  {
+    "id": "C0802",
+    "slug": "8.2-group-2-compounds",
+    "title": "8.2 - Group 2 Compounds",
+    "module": "Module 8 - Group 2, The Alkaline Earth Metals"
+  },
+  {
+    "id": "C0901",
+    "slug": "9.1-trends-reactions-of-the-halogens",
+    "title": "9.1 - Trends & Reactions of the Halogens",
+    "module": "Module 9 - Group 7, The Halogens"
+  },
+  {
+    "id": "C0902",
+    "slug": "9.2-halide-ions-disproportionation",
+    "title": "9.2 - Halide Ions & Disproportionation",
+    "module": "Module 9 - Group 7, The Halogens"
+  },
+  {
+    "id": "C1001",
+    "slug": "10.1-nomenclature-representation",
+    "title": "10.1 - Nomenclature & Representation",
+    "module": "Module 10 - Introduction to Organic Chemistry"
+  },
+  {
+    "id": "C1002",
+    "slug": "10.2-isomerism",
+    "title": "10.2 - Isomerism",
+    "module": "Module 10 - Introduction to Organic Chemistry"
+  },
+  {
+    "id": "C1003",
+    "slug": "10.3-reaction-mechanisms-hazards",
+    "title": "10.3 - Reaction Mechanisms & Hazards",
+    "module": "Module 10 - Introduction to Organic Chemistry"
+  },
+  {
+    "id": "C1101",
+    "slug": "11.1-fractional-distillation-cracking",
+    "title": "11.1 - Fractional Distillation & Cracking",
+    "module": "Module 11 - Alkanes"
+  },
+  {
+    "id": "C1102",
+    "slug": "11.2-combustion-of-alkanes",
+    "title": "11.2 - Combustion of Alkanes",
+    "module": "Module 11 - Alkanes"
+  },
+  {
+    "id": "C1103",
+    "slug": "11.3-free-radical-substitution",
+    "title": "11.3 - Free-Radical Substitution",
+    "module": "Module 11 - Alkanes"
+  },
+  {
+    "id": "C1201",
+    "slug": "12.1-nucleophilic-substitution",
+    "title": "12.1 - Nucleophilic Substitution",
+    "module": "Module 12 - Halogenoalkanes"
+  },
+  {
+    "id": "C1202",
+    "slug": "12.2-elimination-uses",
+    "title": "12.2 - Elimination & Uses",
+    "module": "Module 12 - Halogenoalkanes"
+  },
+  {
+    "id": "C1301",
+    "slug": "13.1-structure-bonding-reactivity",
+    "title": "13.1 - Structure, Bonding & Reactivity",
+    "module": "Module 13 - Alkenes"
+  },
+  {
+    "id": "C1302",
+    "slug": "13.2-electrophilic-addition",
+    "title": "13.2 - Electrophilic Addition",
+    "module": "Module 13 - Alkenes"
+  },
+  {
+    "id": "C1303",
+    "slug": "13.3-alkene-polymers",
+    "title": "13.3 - Alkene Polymers",
+    "module": "Module 13 - Alkenes"
+  },
+  {
+    "id": "C1401",
+    "slug": "14.1-classification-preparation",
+    "title": "14.1 - Classification & Preparation",
+    "module": "Module 14 - Alcohols"
+  },
+  {
+    "id": "C1402",
+    "slug": "14.2-oxidation-of-alcohols",
+    "title": "14.2 - Oxidation of Alcohols",
+    "module": "Module 14 - Alcohols"
+  },
+  {
+    "id": "C1403",
+    "slug": "14.3-elimination-esterification",
+    "title": "14.3 - Elimination & Esterification",
+    "module": "Module 14 - Alcohols"
+  },
+  {
+    "id": "C1501",
+    "slug": "15.1-tests-for-functional-groups",
+    "title": "15.1 - Tests for Functional Groups",
+    "module": "Module 15 - Organic Analysis"
+  },
+  {
+    "id": "C1502",
+    "slug": "15.2-mass-spectrometry-of-organic-molecules",
+    "title": "15.2 - Mass Spectrometry of Organic Molecules",
+    "module": "Module 15 - Organic Analysis"
+  },
+  {
+    "id": "C1503",
+    "slug": "15.3-infrared-spectroscopy",
+    "title": "15.3 - Infrared Spectroscopy",
+    "module": "Module 15 - Organic Analysis"
+  },
+  {
+    "id": "C1601",
+    "slug": "16.1-lattice-enthalpy-born-haber-cycles",
+    "title": "16.1 - Lattice Enthalpy & Born–Haber Cycles",
+    "module": "Module 16 - Thermodynamics"
+  },
+  {
+    "id": "C1602",
+    "slug": "16.2-enthalpy-of-solution-entropy",
+    "title": "16.2 - Enthalpy of Solution & Entropy",
+    "module": "Module 16 - Thermodynamics"
+  },
+  {
+    "id": "C1603",
+    "slug": "16.3-free-energy",
+    "title": "16.3 - Free Energy",
+    "module": "Module 16 - Thermodynamics"
+  },
+  {
+    "id": "C1701",
+    "slug": "17.1-rate-equations-orders",
+    "title": "17.1 - Rate Equations & Orders",
+    "module": "Module 17 - Rate Equations"
+  },
+  {
+    "id": "C1702",
+    "slug": "17.2-clock-reactions-arrhenius",
+    "title": "17.2 - Clock Reactions & Arrhenius",
+    "module": "Module 17 - Rate Equations"
+  },
+  {
+    "id": "C1801",
+    "slug": "18.1-electrochemical-cells",
+    "title": "18.1 - Electrochemical Cells",
+    "module": "Module 18 - Electrode Potentials & Electrochemical Cells"
+  },
+  {
+    "id": "C1802",
+    "slug": "18.2-electrode-potentials-their-uses",
+    "title": "18.2 - Electrode Potentials & Their Uses",
+    "module": "Module 18 - Electrode Potentials & Electrochemical Cells"
+  },
+  {
+    "id": "C1901",
+    "slug": "19.1-br-nsted-lowry-acids-ph",
+    "title": "19.1 - Brønsted–Lowry Acids & pH",
+    "module": "Module 19 - Acids & Bases"
+  },
+  {
+    "id": "C1902",
+    "slug": "19.2-kw-buffers-ph-curves",
+    "title": "19.2 - Kw, Buffers & pH Curves",
+    "module": "Module 19 - Acids & Bases"
+  },
+  {
+    "id": "C2001",
+    "slug": "20.1-optical-isomerism",
+    "title": "20.1 - Optical Isomerism",
+    "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry"
+  },
+  {
+    "id": "C2002",
+    "slug": "20.2-aldehydes-ketones",
+    "title": "20.2 - Aldehydes & Ketones",
+    "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry"
+  },
+  {
+    "id": "C2003",
+    "slug": "20.3-carboxylic-acids-derivatives",
+    "title": "20.3 - Carboxylic Acids & Derivatives",
+    "module": "Module 20 - Optical Isomerism & Carbonyl Chemistry"
+  },
+  {
+    "id": "C2101",
+    "slug": "21.1-benzene-structure-bonding",
+    "title": "21.1 - Benzene Structure & Bonding",
+    "module": "Module 21 - Aromatic Chemistry"
+  },
+  {
+    "id": "C2102",
+    "slug": "21.2-electrophilic-substitution",
+    "title": "21.2 - Electrophilic Substitution",
+    "module": "Module 21 - Aromatic Chemistry"
+  },
+  {
+    "id": "C2201",
+    "slug": "22.1-amines-basicity-preparation",
+    "title": "22.1 - Amines: Basicity & Preparation",
+    "module": "Module 22 - Amines & Polymers"
+  },
+  {
+    "id": "C2202",
+    "slug": "22.2-amines-in-synthesis-amides",
+    "title": "22.2 - Amines in Synthesis & Amides",
+    "module": "Module 22 - Amines & Polymers"
+  },
+  {
+    "id": "C2203",
+    "slug": "22.3-condensation-polymers",
+    "title": "22.3 - Condensation Polymers",
+    "module": "Module 22 - Amines & Polymers"
+  },
+  {
+    "id": "C2301",
+    "slug": "23.1-amino-acids-proteins",
+    "title": "23.1 - Amino Acids & Proteins",
+    "module": "Module 23 - Amino Acids, Proteins & DNA"
+  },
+  {
+    "id": "C2302",
+    "slug": "23.2-dna-cis-trans-in-biology",
+    "title": "23.2 - DNA & cis–trans in Biology",
+    "module": "Module 23 - Amino Acids, Proteins & DNA"
+  },
+  {
+    "id": "C2401",
+    "slug": "24.1-organic-synthesis-routes",
+    "title": "24.1 - Organic Synthesis Routes",
+    "module": "Module 24 - Organic Synthesis & Analysis"
+  },
+  {
+    "id": "C2402",
+    "slug": "24.2-combined-spectroscopy",
+    "title": "24.2 - Combined Spectroscopy",
+    "module": "Module 24 - Organic Synthesis & Analysis"
+  },
+  {
+    "id": "C2403",
+    "slug": "24.3-chromatography",
+    "title": "24.3 - Chromatography",
+    "module": "Module 24 - Organic Synthesis & Analysis"
+  }
+]

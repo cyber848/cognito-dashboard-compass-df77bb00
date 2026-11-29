@@ -1,0 +1,19 @@
+{
+ "id": "C0602",
+ "slug": "6.2-the-equilibrium-constant-kc",
+ "title": "6.2 - The Equilibrium Constant Kc",
+ "objectives": [
+  "Writing Kc expressions from balanced equations",
+  "Calculating Kc and deducing equilibrium composition",
+  "Interpreting the size and units of Kc"
+ ],
+ "notes": [
+  "<h3>The expression</h3><p>For aA + bB ⇌ cC + dD, <strong>K<sub>c</sub> = [C]<sup>c</sup>[D]<sup>d</sup> / [A]<sup>a</sup>[B]<sup>b</sup></strong>, using equilibrium concentrations in mol dm<sup>−3</sup>. Solids and pure liquids are omitted. Units depend on the numbers of moles on each side.</p>",
+  "<h3>Interpreting Kc</h3><p>A large K means products dominate; a small K means reactants do. K changes only with <strong>temperature</strong> — increasing temperature changes K in the direction predicted by Le Chatelier, while concentration and pressure changes shift position without changing K.</p>"
+ ],
+ "next": {
+  "id": "C0603",
+  "slug": "6.3-oxidation-reduction-redox-equations",
+  "title": "6.3 - Oxidation, Reduction & Redox Equations"
+ }
+}

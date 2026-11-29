@@ -1,0 +1,19 @@
+{
+ "id": "C2402",
+ "slug": "24.2-combined-spectroscopy",
+ "title": "24.2 - Combined Spectroscopy",
+ "objectives": [
+  "Using IR, mass spectra and 13C NMR together to identify molecules",
+  "Interpreting proton NMR splitting and integration",
+  "Applying TMS and the n+1 rule"
+ ],
+ "notes": [
+  "<h3>13C and 1H NMR</h3><p><strong>13C NMR</strong> shows one peak per unique carbon environment. <strong>Proton NMR</strong> shows peaks for each hydrogen environment; integration gives the number of H, and <strong>splitting</strong> follows the n+1 rule from neighbouring H. TMS is the reference at δ 0.</p>",
+  "<h3>Putting it together</h3><p>Use Mr from mass spectrometry, functional groups from IR, environments from 13C NMR, and H environments/splitting from 1H NMR. D<sub>2</sub>O exchange identifies O–H and N–H peaks, which disappear on addition.</p>"
+ ],
+ "next": {
+  "id": "C2403",
+  "slug": "24.3-chromatography",
+  "title": "24.3 - Chromatography"
+ }
+}

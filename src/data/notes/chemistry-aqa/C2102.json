@@ -1,0 +1,19 @@
+{
+ "id": "C2102",
+ "slug": "21.2-electrophilic-substitution",
+ "title": "21.2 - Electrophilic Substitution",
+ "objectives": [
+  "Describing nitration and Friedel–Crafts acylation mechanisms",
+  "Explaining the role of catalysts and conditions",
+  "Predicting substitution patterns of substituted benzenes"
+ ],
+ "notes": [
+  "<h3>Nitration</h3><p>With concentrated HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> at ~50 °C, the <strong>nitronium ion</strong> NO<sub>2</sub><sup>+</sup> is generated; benzene attacks it, and H<sup>+</sup> is lost to regenerate aromaticity. Nitrobenzene is made this way.</p>",
+  "<h3>Acylation and further substitutions</h3><p><strong>Friedel–Crafts acylation</strong> uses an acyl chloride with an AlCl<sub>3</sub> catalyst to attach an acyl group. Existing substituents direct further substitution: electron-donating groups (–OH, –CH<sub>3</sub>) direct to 2/4 positions; electron-withdrawing groups (–NO<sub>2</sub>) direct to 3.</p>"
+ ],
+ "next": {
+  "id": "C2201",
+  "slug": "22.1-amines-basicity-preparation",
+  "title": "22.1 - Amines: Basicity & Preparation"
+ }
+}

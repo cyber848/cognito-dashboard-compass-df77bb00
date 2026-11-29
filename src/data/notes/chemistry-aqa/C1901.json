@@ -1,0 +1,19 @@
+{
+ "id": "C1901",
+ "slug": "19.1-br-nsted-lowry-acids-ph",
+ "title": "19.1 - Brønsted–Lowry Acids & pH",
+ "objectives": [
+  "Defining acids, bases and conjugate pairs",
+  "Calculating pH of strong acids and dilutions",
+  "Using Ka for weak acids"
+ ],
+ "notes": [
+  "<h3>Conjugate pairs</h3><p>A <strong>Brønsted–Lowry acid</strong> is a proton donor; a base a proton acceptor. Acid–base reactions involve <strong>conjugate pairs</strong> differing by H<sup>+</sup>: e.g. HCl/Cl<sup>−</sup> and H<sub>3</sub>O<sup>+</sup>/H<sub>2</sub>O. Water is amphoteric, acting as both.</p>",
+  "<h3>pH calculations</h3><p>pH = −log[H<sup>+</sup>]. For strong monoprotic acids [H<sup>+</sup>] = acid concentration. For weak acids, K<sub>a</sub> = [H<sup>+</sup>][A<sup>−</sup>]/[HA] ≈ [H<sup>+</sup>]<sup>2</sup>/[HA], so [H<sup>+</sup>] = √(K<sub>a</sub> × [HA]). Each pH unit is a tenfold change in [H<sup>+</sup>].</p>"
+ ],
+ "next": {
+  "id": "C1902",
+  "slug": "19.2-kw-buffers-ph-curves",
+  "title": "19.2 - Kw, Buffers & pH Curves"
+ }
+}

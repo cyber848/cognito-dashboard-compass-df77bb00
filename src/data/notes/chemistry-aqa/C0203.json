@@ -1,0 +1,19 @@
+{
+ "id": "C0203",
+ "slug": "2.3-empirical-molecular-formulae",
+ "title": "2.3 - Empirical & Molecular Formulae",
+ "objectives": [
+  "Calculating empirical formula from percentage or mass data",
+  "Deducing molecular formula from empirical formula and Mr",
+  "Writing balanced equations from formulae"
+ ],
+ "notes": [
+  "<h3>Empirical formula</h3><p>The <strong>empirical formula</strong> is the simplest whole-number ratio of atoms of each element in a compound. From percentage data, assume 100 g, convert each mass to moles (n = m/M), divide all values by the smallest, and scale to whole numbers.</p>",
+  "<h3>Molecular formula</h3><p>The <strong>molecular formula</strong> shows the actual number of atoms of each element in a molecule. It is a whole-number multiple of the empirical formula: find the multiple by dividing the molecular Mr by the empirical formula mass. For example, a compound with empirical formula CH<sub>2</sub>O and Mr = 180 has molecular formula C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>.</p>"
+ ],
+ "next": {
+  "id": "C0204",
+  "slug": "2.4-percentage-yield",
+  "title": "2.4 - Percentage Yield"
+ }
+}

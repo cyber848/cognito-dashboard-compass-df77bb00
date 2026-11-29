@@ -1,0 +1,19 @@
+{
+ "id": "C0603",
+ "slug": "6.3-oxidation-reduction-redox-equations",
+ "title": "6.3 - Oxidation, Reduction & Redox Equations",
+ "objectives": [
+  "Assigning oxidation numbers",
+  "Identifying oxidising and reducing agents",
+  "Writing balanced half-equations and full redox equations"
+ ],
+ "notes": [
+  "<h3>Oxidation numbers</h3><p><strong>Oxidation is loss, reduction is gain</strong> of electrons. Oxidation number rules: elements = 0; oxygen −2 (except peroxides); hydrogen +1 (except hydrides); the sum equals the overall charge. Oxidation numbers rise in oxidation and fall in reduction.</p>",
+  "<h3>Balancing redox</h3><p>Balance half-equations for atoms then charge with electrons, combine so electrons cancel, and check charges and atoms balance. For example MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> + 5Fe<sup>2+</sup> → Mn<sup>2+</sup> + 4H<sub>2</sub>O + 5Fe<sup>3+</sup>.</p>"
+ ],
+ "next": {
+  "id": "C0701",
+  "slug": "7.1-trends-in-period-3",
+  "title": "7.1 - Trends in Period 3"
+ }
+}

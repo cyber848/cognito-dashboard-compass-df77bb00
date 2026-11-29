@@ -1,0 +1,18 @@
+{
+ "id": "C2302",
+ "slug": "23.2-dna-cis-trans-in-biology",
+ "title": "23.2 - DNA & cis–trans in Biology",
+ "objectives": [
+  "Describing the structure of nucleotides and DNA",
+  "Explaining hydrogen bonding in base pairing and cis–trans isomerism in vision"
+ ],
+ "notes": [
+  "<h3>DNA structure</h3><p>DNA nucleotides consist of a deoxyribose sugar, a phosphate group, and a base (A, T, C, G). The sugar–phosphate backbone is a polyester-like condensation polymer; the double helix is held by <strong>hydrogen bonds</strong> between complementary base pairs (A–T with two H-bonds, C–G with three).</p>",
+  "<h3>cis–trans isomerism in vision</h3><p>Retinal in the eye has a C=C that <strong>isomerises from cis to trans</strong> when light is absorbed, triggering the nerve impulse. This biological example shows how stereoisomerism is central to life processes.</p>"
+ ],
+ "next": {
+  "id": "C2401",
+  "slug": "24.1-organic-synthesis-routes",
+  "title": "24.1 - Organic Synthesis Routes"
+ }
+}

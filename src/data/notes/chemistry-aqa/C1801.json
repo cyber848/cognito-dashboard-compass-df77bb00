@@ -1,0 +1,19 @@
+{
+ "id": "C1801",
+ "slug": "18.1-electrochemical-cells",
+ "title": "18.1 - Electrochemical Cells",
+ "objectives": [
+  "Describing how electrochemical cells work",
+  "Writing cell conventions and representing cells with standard notation",
+  "Explaining how EMF relates to feasibility"
+ ],
+ "notes": [
+  "<h3>Half-cells</h3><p>An electrochemical cell uses two <strong>half-cells</strong> joined by a salt bridge and external circuit. Oxidation occurs at the anode (negative), reduction at the cathode (positive). A cell is written with the more negative electrode on the left: Zn|Zn<sup>2+</sup>||Cu<sup>2+</sup>|Cu.</p>",
+  "<h3>EMF and feasibility</h3><p><strong>EMF</strong> (E<sub>cell</sub>) is the difference between the electrode potentials: E<sub>cell</sub> = E<sub>right</sub> − E<sub>left</sub>. A positive EMF indicates a feasible reaction; the larger the EMF, the greater the driving force, but EMF says nothing about rate.</p>"
+ ],
+ "next": {
+  "id": "C1802",
+  "slug": "18.2-electrode-potentials-their-uses",
+  "title": "18.2 - Electrode Potentials & Their Uses"
+ }
+}

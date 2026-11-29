@@ -1,0 +1,18 @@
+{
+ "id": "C0404",
+ "slug": "4.4-bond-enthalpies",
+ "title": "4.4 - Bond Enthalpies",
+ "objectives": [
+  "Using average bond enthalpies to estimate ΔH",
+  "Explaining why data-book values differ from measured values"
+ ],
+ "notes": [
+  "<h3>Estimating ΔH</h3><p>The <strong>bond enthalpy</strong> is the energy to break one mole of a specified bond in the gas phase. ΔH ≈ Σ(bond enthalpies broken) − Σ(bond enthalpies made). Breakage is endothermic (+) and formation exothermic (−).</p>",
+  "<h3>Limits of the method</h3><p>Average bond enthalpies are means across different compounds, so estimates differ from measured values. The method also assumes all species are gaseous, so it cannot be applied to reactions involving solids or liquids without extra enthalpy changes.</p>"
+ ],
+ "next": {
+  "id": "C0501",
+  "slug": "5.1-collision-theory",
+  "title": "5.1 - Collision Theory"
+ }
+}

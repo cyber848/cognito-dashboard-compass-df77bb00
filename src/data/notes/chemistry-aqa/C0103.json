@@ -1,0 +1,19 @@
+{
+ "id": "C0103",
+ "slug": "1.3-electron-configuration",
+ "title": "1.3 - Electron Configuration",
+ "objectives": [
+  "The arrangement of shells, subshells and orbitals",
+  "Writing electron configurations up to Z = 36",
+  "Why chromium and copper have unusual configurations"
+ ],
+ "notes": [
+  "<h3>Shells, subshells and orbitals</h3><p>Electrons occupy <strong>shells</strong> numbered 1, 2, 3..., which contain <strong>subshells</strong> (s, p, d, f). A subshell is made of <strong>orbitals</strong>, each holding a maximum of two electrons with opposite spins. Electrons fill the lowest-energy subshells first (1s 2s 2p 3s 3p 4s 3d 4p...) and fill orbitals singly before pairing.</p>",
+  "<h3>Exceptions</h3><p>Chromium is [Ar]3d<sup>5</sup>4s<sup>1</sup> and copper is [Ar]3d<sup>10</sup>4s<sup>1</sup>, not the expected 4s<sup>2</sup> arrangements: half-filled and fully-filled 3d subshells are more stable. When transition metals form ions, the 4s electrons are lost first.</p>"
+ ],
+ "next": {
+  "id": "C0104",
+  "slug": "1.4-ionisation-energy",
+  "title": "1.4 - Ionisation Energy"
+ }
+}

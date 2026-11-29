@@ -1,0 +1,19 @@
+{
+ "id": "C0205",
+ "slug": "2.5-atom-economy",
+ "title": "2.5 - Atom Economy",
+ "objectives": [
+  "Calculating atom economy of a reaction",
+  "Comparing routes by atom economy",
+  "Explaining the link to sustainable chemistry"
+ ],
+ "notes": [
+  "<h3>Definition</h3><p><strong>Atom economy</strong> = (Mr of desired product ÷ total Mr of all products) × 100. It measures the proportion of reactant atoms that end up in the useful product, unlike yield, which measures efficiency of the actual conversion.</p>",
+  "<h3>Sustainability</h3><p>A high atom economy means less waste, so it is central to <strong>sustainable chemistry</strong>. For example, producing ethanol by fermentation gives only ethanol as product (100% atom economy), whereas hydration of ethene with a catalyst is also 100%, but addition reactions generally beat substitution reactions, which always produce a by-product.</p>"
+ ],
+ "next": {
+  "id": "C0206",
+  "slug": "2.6-moles-in-solution",
+  "title": "2.6 - Moles in Solution"
+ }
+}

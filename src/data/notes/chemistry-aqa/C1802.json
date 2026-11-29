@@ -1,0 +1,19 @@
+{
+ "id": "C1802",
+ "slug": "18.2-electrode-potentials-their-uses",
+ "title": "18.2 - Electrode Potentials & Their Uses",
+ "objectives": [
+  "Using standard electrode potentials to predict reactions",
+  "Recalling how standard cells are set up",
+  "Describing rechargeable and fuel cells"
+ ],
+ "notes": [
+  "<h3>Standard conditions</h3><p>Standard electrode potentials (E⦵) are measured against a hydrogen electrode at 298 K, 100 kPa and 1 mol dm<sup>−3</sup> ion concentration. More positive E⦵ means a stronger oxidising agent; a metal displaces any metal below it in the list.</p>",
+  "<h3>Cells in use</h3><p>Lithium cells and rechargeable batteries rely on reversible cell reactions; <strong>fuel cells</strong> use hydrogen and oxygen to generate electricity with water as the only product. Advantages include high efficiency and no CO<sub>2</sub> emission; disadvantages include hydrogen storage and production issues.</p>"
+ ],
+ "next": {
+  "id": "C1901",
+  "slug": "19.1-br-nsted-lowry-acids-ph",
+  "title": "19.1 - Brønsted–Lowry Acids & pH"
+ }
+}
