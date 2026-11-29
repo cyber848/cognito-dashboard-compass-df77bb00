@@ -1,0 +1,97 @@
+// Authored quiz questions, AQA A-Level Chemistry Year 1 (modules 1-15).
+module.exports = {
+  1: [
+    { q: "How many protons, neutrons and electrons are in the ion 37/17 Cl−?", o: ["17 protons, 20 neutrons, 18 electrons", "17 protons, 20 neutrons, 17 electrons", "20 protons, 17 neutrons, 18 electrons", "17 protons, 18 neutrons, 20 electrons"], c: 0, e: "Proton number 17; nucleon number 37 gives 20 neutrons; the 1− charge means one extra electron." },
+    { q: "Why do isotopes of an element have identical chemical properties?", o: ["They have the same number of protons", "They have the same electron configuration", "They have the same mass", "They have the same number of neutrons"], c: 1, e: "Chemical reactions involve electrons, so the same electron configuration gives identical chemistry." },
+    { q: "In a time-of-flight mass spectrometer, what allows lighter ions to reach the detector first?", o: ["They have a larger charge", "All ions are given the same kinetic energy, so lighter ions travel faster", "They are accelerated for longer", "They are deflected more by a magnetic field"], c: 1, e: "Ions leave the accelerator with equal KE; since KE = ½mv², ions with lower m have higher velocity." },
+    { q: "Which element has the electron configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s²?", o: ["Chromium", "Iron", "Manganese", "Nickel"], c: 1, e: "Counting electrons gives 26, which is iron; the 4s subshell fills before 3d." },
+    { q: "Why does neon have a higher first ionisation energy than sodium?", o: ["Neon has more electrons", "Neon has a full outer shell with a greater effective nuclear charge and no electron to lose easily", "Sodium's outer electron is in a lower shell", "Neon is a smaller atom with less shielding"], c: 1, e: "Neon's outer 2p electrons experience a much higher effective nuclear charge and are harder to remove; removing one also breaks a stable octet." },
+    { q: "Which sequence shows successive ionisation energies that jump sharply after the 4th electron removed?", o: ["An element in group 4", "An element in group 2", "An element in group 7", "An element in group 0"], c: 0, e: "The big jump occurs when removing from the next shell in, so a sharp jump after the 4th electron indicates 4 outer electrons — group 4." },
+  ],
+  2: [
+    { q: "How many moles are in 4.9 g of H₂SO₄ (Mr = 98)?", o: ["0.05", "0.5", "0.02", "2.0"], c: 0, e: "n = m/M = 4.9/98 = 0.05 mol." },
+    { q: "What volume does 0.5 mol of an ideal gas occupy at 298 K and 101 kPa? (R = 8.31 J K⁻¹ mol⁻¹)", o: ["0.0123 m³", "12.3 dm³", "24.0 dm³", "0.123 m³"], c: 1, e: "V = nRT/p = (0.5 × 8.31 × 298)/101000 = 0.01224 m³ = 12.2 dm³, i.e. roughly 12.3 dm³." },
+    { q: "A hydrocarbon contains 85.7% C and 14.3% H with Mr = 56. What is its molecular formula?", o: ["C₃H₆", "C₂H₄", "C₄H₈", "CH₂"], c: 2, e: "Moles: 85.7/12 ≈ 7.14 C, 14.3/1 = 14.3 H → empirical formula CH₂ (mass 14). 56/14 = 4, so molecular formula C₄H₈." },
+    { q: "A reaction has theoretical yield 12.0 g but produces 9.0 g. What is the percentage yield?", o: ["133%", "25%", "75%", "80%"], c: 2, e: "Percentage yield = (9.0/12.0) × 100 = 75%." },
+    { q: "Which route to ethanol has 100% atom economy?", o: ["Fermentation of glucose", "Hydration of ethene with steam", "Bromination of ethane followed by hydrolysis", "Combustion of ethene"], c: 1, e: "C₂H₄ + H₂O → C₂H₅OH has a single product, so all reactant atoms end up in the desired product." },
+    { q: "25.0 cm³ of 0.100 mol dm⁻³ NaOH is diluted to 250 cm³. What is the new concentration?", o: ["0.0100 mol dm⁻³", "0.100 mol dm⁻³", "1.00 mol dm⁻³", "0.00100 mol dm⁻³"], c: 0, e: "Moles = 0.025 × 0.100 = 2.5 × 10⁻³ mol; c = n/V = 2.5 × 10⁻³/0.250 = 0.0100 mol dm⁻³." },
+  ],
+  3: [
+    { q: "What is the bond angle and shape of the ammonium ion, NH₄⁺?", o: ["107°, trigonal pyramidal", "104.5°, non-linear", "109.5°, tetrahedral", "120°, trigonal planar"], c: 2, e: "NH₄⁺ has four bonding pairs and no lone pairs on N, so it is tetrahedral with 109.5° angles." },
+    { q: "Why does water have a higher boiling point than hydrogen sulfide?", o: ["Water has more electrons", "Water forms hydrogen bonds, which are stronger than London forces", "H₂S has a larger dipole", "Water has stronger covalent bonds"], c: 1, e: "O is more electronegative than S and has lone pairs, so water hydrogen bonds; only weaker London forces separate H₂S molecules." },
+    { q: "Which molecule is non-polar despite having polar bonds?", o: ["H₂O", "NH₃", "CO₂", "HF"], c: 2, e: "CO₂ is linear and symmetrical, so the two C=O dipoles cancel, leaving no overall dipole." },
+    { q: "Why is the melting point of SiO₂ much higher than that of CO₂?", o: ["SiO₂ has ionic bonds", "SiO₂ is a macromolecular covalent solid, while CO₂ is simple molecular", "SiO₂ has hydrogen bonds", "CO₂ has stronger London forces"], c: 1, e: "Melting SiO₂ requires breaking strong covalent bonds throughout a giant network; melting CO₂ only overcomes weak intermolecular forces." },
+    { q: "What is the maximum number of electrons in the 3d subshell?", o: ["6", "10", "14", "2"], c: 1, e: "A d subshell has five orbitals × 2 electrons = 10." },
+    { q: "Which pair of substances reacts to form a dative covalent bond in the product?", o: ["NH₃ and H⁺", "Na and Cl₂", "CH₄ and Cl₂", "Mg and O₂"], c: 0, e: "The nitrogen lone pair in NH₃ donates to H⁺, forming the coordinate bond in NH₄⁺." },
+  ],
+  4: [
+    { q: "An exothermic reaction has ΔH = −180 kJ mol⁻¹. Which statement is true?", o: ["The products have more enthalpy than the reactants", "The temperature of the surroundings rises", "The reaction absorbs energy from the surroundings", "Bonds broken release energy"], c: 1, e: "Exothermic reactions release heat to the surroundings, raising their temperature; products have lower enthalpy." },
+    { q: "50.0 g of water rises 8.0 °C when a fuel burns beneath it. How much heat is absorbed? (c = 4.18 J g⁻¹ K⁻¹)", o: ["1672 J", "167 J", "2000 J", "16.7 kJ"], c: 0, e: "q = mcΔT = 50.0 × 4.18 × 8.0 = 1672 J." },
+    { q: "Using ΔHf data, how is the enthalpy of a reaction found?", o: ["ΣΔHf(reactants) − ΣΔHf(products)", "ΣΔHf(products) − ΣΔHf(reactants)", "ΣΔHf(products) + ΣΔHf(reactants)", "Σbond broken − Σbond made in solution"], c: 1, e: "Hess's law with formation enthalpies: ΔH = ΣΔHf(products) − ΣΔHf(reactants)." },
+    { q: "Why do average bond enthalpies give imprecise estimates of ΔH?", o: ["They only apply to ionic bonds", "They are averages across many compounds and assume all species are gaseous", "They ignore temperature", "They apply only to diatomic molecules"], c: 1, e: "Average bond enthalpies are not exact for any one compound and require gaseous reactants and products." },
+    { q: "The standard enthalpy of combustion of a fuel measured in a lab is less exothermic than the data book. Why?", o: ["The fuel was impure", "Heat was lost to the surroundings", "The water equivalent was too small", "The reaction was incomplete in the data book"], c: 1, e: "Heat loss to the surroundings during calorimetry means less heat is measured, so ΔH appears less exothermic." },
+  ],
+  5: [
+    { q: "On a Maxwell–Boltzmann distribution, what does the area under the curve represent?", o: ["The activation energy", "The total number of molecules", "The mean energy", "The number of successful collisions"], c: 1, e: "The area is the total number of molecules; the fraction beyond Ea can react." },
+    { q: "Why does a small rise in temperature greatly increase reaction rate?", o: ["Particles collide more often only", "Many more molecules exceed the activation energy", "The activation energy falls", "The molecules become smaller"], c: 1, e: "Raising T shifts the distribution so the proportion of molecules with E > Ea increases sharply; collision frequency rises only slightly." },
+    { q: "How does a catalyst affect a reaction?", o: ["It shifts the equilibrium position right", "It provides an alternative route with lower Ea without changing ΔH", "It increases the kinetic energy of molecules", "It raises the temperature needed"], c: 1, e: "Catalysts lower activation energy by offering a different mechanism; ΔH and the equilibrium position are unchanged." },
+  ],
+  6: [
+    { q: "For the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, what effect does raising the pressure have?", o: ["Shifts right, more NH₃", "Shifts left, less NH₃", "No effect on position", "Increases the rate only"], c: 0, e: "Higher pressure favours the side with fewer gas moles (2 vs 4), so equilibrium shifts right." },
+    { q: "For that same equilibrium, what effect does increasing temperature have on the yield of ammonia?", o: ["Increases yield", "Decreases yield because the forward reaction is exothermic", "No effect on yield", "Increases rate and yield"], c: 1, e: "Le Chatelier: heating opposes the exothermic forward reaction, so yield falls (a compromise temperature is used industrially)." },
+    { q: "What are the units of Kc for H₂(g) + I₂(g) ⇌ 2HI(g)?", o: ["mol⁻¹ dm³", "mol dm⁻³", "No units", "mol⁻² dm⁶"], c: 2, e: "Equal moles of gas on each side cancel, so Kc has no units." },
+    { q: "In the reaction MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺, which species is the oxidising agent?", o: ["Fe²⁺", "MnO₄⁻", "H⁺", "Fe³⁺"], c: 1, e: "Mn in MnO₄⁻ falls from +7 to +2 (reduction), so MnO₄⁻ is reduced and therefore the oxidising agent." },
+    { q: "What is the oxidation number of sulfur in S₂O₈²⁻?", o: ["+7", "+6", "+2", "−2"], c: 0, e: "2x + 8(−2) = −2 → 2x = 14 → x = +7 per sulfur (a peroxodisulfate with an O–O bond)." },
+  ],
+  7: [
+    { q: "Why does atomic radius decrease across period 3?", o: ["Shells are removed", "Nuclear charge increases with similar shielding, pulling electrons closer", "Electrons become lighter", "Protons are lost"], c: 1, e: "Across a period electrons enter the same shell, so shielding stays similar while nuclear charge rises." },
+    { q: "Why is the melting point of silicon much higher than that of phosphorus?", o: ["Si has metallic bonding", "Si has a giant covalent structure; P₄ is simple molecular", "P has hydrogen bonds", "Si has a larger atomic radius"], c: 1, e: "Melting silicon requires breaking covalent bonds in a macromolecular lattice; P₄ only has weak London forces between molecules." },
+    { q: "Which period 3 oxide is amphoteric?", o: ["Na₂O", "MgO", "Al₂O₃", "SiO₂"], c: 2, e: "Al₂O₃ reacts with both acids and bases, showing the transition from ionic to covalent oxide character." },
+  ],
+  8: [
+    { q: "Why does magnesium react more slowly with cold water than calcium?", o: ["Mg is less reactive — its outer electrons are harder to lose", "Mg is a smaller atom with more shells", "Calcium is a weaker reducing agent", "Mg has a lower melting point"], c: 0, e: "Reactivity increases down group 2 because ionisation energy falls as atomic radius and shielding increase." },
+    { q: "Which group 2 sulfate is insoluble in water?", o: ["MgSO₄", "CaSO₄", "BaSO₄", "SrSO₄"], c: 2, e: "Sulfate solubility decreases down the group; BaSO₄ is insoluble, making it safe for barium meals." },
+    { q: "What is observed when magnesium burns in steam?", o: ["A lilac flame and white solid", "A white glow and white MgO with H₂ produced", "A green gas", "A yellow precipitate"], c: 1, e: "Mg + H₂O(g) → MgO + H₂; the very hot metal glows bright white as MgO forms." },
+    { q: "Which compound is used to neutralise acidic soil?", o: ["BaSO₄", "Ca(OH)₂", "Mg(OH)₂", "CaCO₃ only in solution"], c: 1, e: "Slaked lime, Ca(OH)₂, is added to fields to raise soil pH." },
+  ],
+  9: [
+    { q: "Which halogen is the strongest oxidising agent?", o: ["I₂", "Br₂", "Cl₂", "F₂"], c: 3, e: "Reactivity decreases down group 7, so fluorine is the strongest oxidising agent." },
+    { q: "What is observed when chlorine water is added to sodium bromide solution?", o: ["Yellow solution", "Orange solution forms (bromine displaced)", "White precipitate", "No change"], c: 1, e: "Cl₂ oxidises Br⁻: Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂, giving an orange colour." },
+    { q: "Why do halogens become less reactive down the group?", o: ["Bond strength in X₂ increases", "The incoming electron experiences more shielding and a weaker nuclear attraction", "They have fewer electrons", "Their boiling points rise"], c: 1, e: "A larger atom with more shielding attracts the extra electron less strongly, so oxidising power falls." },
+    { q: "Which observation confirms iodide ions in solution after adding silver nitrate?", o: ["White ppt soluble in dilute ammonia", "Cream ppt soluble in concentrated ammonia", "Yellow ppt insoluble in ammonia", "No precipitate"], c: 2, e: "AgI is a yellow precipitate that does not dissolve in ammonia." },
+  ],
+  10: [
+    { q: "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?", o: ["2-methylbutane", "butane-2-methyl", "3-methylbutane", "pentane"], c: 0, e: "The longest chain is four carbons with a methyl group on carbon 2 — 2-methylbutane." },
+    { q: "Which pair are structural isomers with different functional groups?", o: ["Butane and 2-methylpropane", "Propanal and propanone", "But-1-ene and but-2-ene", "Z- and E-but-2-ene"], c: 1, e: "Propanal (aldehyde) and propanone (ketone) share C₃H₆O but have different functional groups." },
+    { q: "When does E/Z isomerism occur around a C=C?", o: ["Always", "When each carbon of the C=C carries two different groups", "Only with fluorine present", "Only in cyclic molecules"], c: 1, e: "Restricted rotation plus two different substituents on each double-bond carbon gives E/Z stereoisomerism." },
+    { q: "What does heterolytic fission of C–Br produce?", o: ["Two radicals", "A carbocation and a bromide ion", "Two ions of opposite metals", "A neutral atom pair"], c: 1, e: "In heterolytic fission both bonding electrons go to the more electronegative atom, giving C⁺ and Br⁻." },
+  ],
+  11: [
+    { q: "In the chlorination of methane, what happens during the propagation steps?", o: ["Two radicals combine", "A radical reacts and another radical is regenerated", "UV light breaks Cl₂", "Methane is converted directly to CH₂Cl₂ only"], c: 1, e: "Propagation: Cl• + CH₄ → CH₃• + HCl and CH₃• + Cl₂ → CH₃Cl + Cl• — the radical is regenerated, sustaining the chain." },
+    { q: "Why is excess methane used in radical chlorination?", o: ["To produce poly-substituted products", "To maximise monochloromethane formation", "To speed up termination", "To reduce UV absorption"], c: 1, e: "Excess methane lowers the chance of further substitution, favouring CH₃Cl over CH₂Cl₂/CHCl₃." },
+    { q: "Which pollutant from car engines is removed by a catalytic converter reacting with CO?", o: ["SO₂", "NO", "CO₂", "H₂O"], c: 1, e: "Converters reduce NOₓ to N₂ while oxidising CO and unburnt hydrocarbons: 2NO + 2CO → N₂ + 2CO₂." },
+  ],
+  12: [
+    { q: "Which halogenoalkane reacts fastest with aqueous hydroxide ions?", o: ["1-chlorobutane", "1-bromobutane", "1-iodobutane", "1-fluorobutane"], c: 2, e: "The C–I bond is weakest and most polarisable, so iodoalkanes hydrolyse fastest." },
+    { q: "What conditions favour elimination over substitution for a halogenoalkane with KOH?", o: ["Aqueous, cold", "Hot, concentrated, ethanolic", "Dilute aqueous, warm", "Any aqueous conditions"], c: 1, e: "Hot ethanolic KOH removes HBr to form an alkene; aqueous KOH gives substitution to the alcohol." },
+    { q: "How do CFCs destroy ozone?", o: ["By absorbing UV directly", "By releasing Cl• radicals that catalyse O₃ breakdown", "By reacting with O₂", "By forming hydrogen bonds with ozone"], c: 1, e: "UV homolyses C–Cl; Cl• + O₃ → ClO• + O₂ and ClO• + O → Cl• + O₂ regenerate the radical, so it acts as a catalyst." },
+  ],
+  13: [
+    { q: "Why are alkenes more reactive than alkanes?", o: ["The C=C has high electron density and the π bond is weaker than the σ bond", "They have stronger σ bonds", "They have polar bonds", "They contain metals"], c: 0, e: "The π electron cloud attracts electrophiles and the π bond breaks more easily than σ, giving electrophilic addition." },
+    { q: "What is the major product when HBr adds to propene?", o: ["1-bromopropane", "2-bromopropane", "1,2-dibromopropane", "propan-1-ol"], c: 1, e: "Markovnikov's rule: H adds to the CH₂ end, forming the more stable secondary carbocation, giving 2-bromopropane." },
+    { q: "What reagent identifies an alkene in the lab?", o: ["Tollens' reagent", "Bromine water", "Fehling's solution", "2,4-DNPH"], c: 1, e: "Alkenes decolourise orange bromine water by electrophilic addition." },
+    { q: "Why are addition polymers hard to dispose of?", o: ["They dissolve in water", "They are chemically inert and non-biodegradable", "They are too reactive", "They burn explosively"], c: 1, e: "Poly(alkenes) have strong non-polar C–C and C–H bonds, so microorganisms cannot break them down." },
+  ],
+  14: [
+    { q: "What is the product of oxidising butan-2-ol with acidified dichromate under reflux?", o: ["Butanal", "Butanone", "Butanoic acid", "No reaction"], c: 1, e: "Secondary alcohols oxidise to ketones; butan-2-ol gives butanone." },
+    { q: "How is an aldehyde obtained from a primary alcohol?", o: ["Reflux with dichromate", "Distil as it forms with dichromate", "Heat with H₂SO₄", "React with NaBH₄"], c: 1, e: "Distilling the aldehyde as it forms prevents further oxidation to the carboxylic acid." },
+    { q: "Which alcohol does not react with acidified dichromate?", o: ["Ethanol", "Propan-1-ol", "2-methylpropan-2-ol", "Propan-2-ol"], c: 2, e: "Tertiary alcohols resist oxidation, so the dichromate stays orange." },
+    { q: "What are the conditions for fermenting glucose to ethanol?", o: ["Yeast, anaerobic, ~35 °C", "Phosphoric acid catalyst, 300 °C", "Concentrated H₂SO₄, 170 °C", "Ni catalyst, high pressure"], c: 0, e: "Fermentation uses yeast in anaerobic conditions at about 35 °C; too much heat or oxygen denatures the enzymes." },
+  ],
+  15: [
+    { q: "Which reagent distinguishes propanal from propanone?", o: ["Bromine water", "Tollens' reagent", "NaHCO₃", "Litmus"], c: 1, e: "Propanal (aldehyde) gives a silver mirror with Tollens'; propanone (ketone) gives no change." },
+    { q: "A mass spectrum shows an M+2 peak roughly half the height of M+. What does this indicate?", o: ["Chlorine present", "Bromine present", "13 carbons", "A nitrogen rule violation"], c: 1, e: "Br⁷⁹/Br⁸¹ is roughly 1:1... while Cl³⁵/Cl³⁷ is 3:1; an M+2 about half of M suggests bromine." },
+    { q: "Which absorption in IR at about 1700 cm⁻¹ suggests a carbonyl group?", o: ["O–H stretch", "C=O stretch", "C–H stretch", "N–H stretch"], c: 1, e: "The C=O stretch is a strong sharp band near 1630–1750 cm⁻¹." },
+    { q: "A broad absorption from 2500–3300 cm⁻¹ plus a peak at 1700 cm⁻¹ suggests which functional group?", o: ["Alcohol", "Carboxylic acid", "Aldehyde", "Ester"], c: 1, e: "Very broad O–H (dimer H-bonding) plus C=O is characteristic of carboxylic acids." },
+  ],
+};
