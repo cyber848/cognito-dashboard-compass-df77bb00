@@ -3,13 +3,31 @@ import { useEffect, useRef, useState } from "react";
 
 export type TabKey = "notes" | "quiz" | "flashcards" | "exam-practice" | "past-papers";
 
-const TABS: { key: TabKey; label: string; href: string }[] = [
-  { key: "notes", label: "Notes", href: "/courses/alevel/physics/aqa/notes" },
-  { key: "quiz", label: "Quiz", href: "/courses/alevel/physics/aqa/quiz" },
-  { key: "flashcards", label: "Flashcards", href: "/courses/alevel/physics/aqa/flashcards" },
-  { key: "exam-practice", label: "Exam Practice", href: "/courses/alevel/physics/aqa/exam-practice/structured" },
-  { key: "past-papers", label: "Past Papers", href: "/courses/alevel/physics/aqa/past-papers/by-year" },
-];
+export type CourseSubject = "physics" | "chemistry";
+
+const SUBJECT_META: Record<CourseSubject, { title: string; image: string }> = {
+  physics: {
+    title: "Physics",
+    image: "/site-assets/81e335f217f06df1-1510771883c1f8dd00f8a4704f36c554.png",
+  },
+  chemistry: {
+    title: "Chemistry",
+    image: "/site-assets/8657ec7a00a8dbed.png",
+  },
+};
+
+function tabsFor(subject: CourseSubject): { key: TabKey; label: string; href: string }[] {
+  const base = `/courses/alevel/${subject}/aqa`;
+  return [
+    { key: "notes", label: "Notes", href: `${base}/notes` },
+    { key: "quiz", label: "Quiz", href: `${base}/quiz` },
+    { key: "flashcards", label: "Flashcards", href: `${base}/flashcards` },
+    { key: "exam-practice", label: "Exam Practice", href: `${base}/exam-practice/structured` },
+    { key: "past-papers", label: "Past Papers", href: `${base}/past-papers/by-year` },
+  ];
+}
+
+const TABS = tabsFor("physics");
 
 const GEAR_ICON = (
   <svg className="h-8 w-8" width="34" height="34" viewBox="0 0 485 472" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -37,12 +55,16 @@ export function CoursePageChrome({
   activeTab,
   children,
   css,
+  subject = "physics",
 }: {
   activeTab: TabKey;
   children: ReactNode;
   css: string;
+  subject?: CourseSubject;
 }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const tabs = subject === "physics" ? TABS : tabsFor(subject);
+  const meta = SUBJECT_META[subject];
 
   return (
     <>
@@ -122,11 +144,11 @@ export function CoursePageChrome({
                 <div className="course-hero-card course-hero-grid rounded-md border-2 shadow-paper">
                   <div className="flex items-center gap-2 py-4 pr-2 pl-5 md:py-6 md:pr-10 md:pl-6">
                     <div className="border-2 flex size-[90px] shrink-0 items-center justify-center md:border-none md:size-[120px]">
-                      <img className="size-26 max-w-none object-contain md:size-30 [&]:max-w-none" style={{ color: "transparent" }} alt="Physics" width="120" height="120" decoding="async" src="/site-assets/81e335f217f06df1-1510771883c1f8dd00f8a4704f36c554.png" />
+                      <img className="size-26 max-w-none object-contain md:size-30 [&]:max-w-none" style={{ color: "transparent" }} alt={meta.title} width="120" height="120" decoding="async" src={meta.image} />
                     </div>
                     <div className="flex min-w-0 flex-1 items-start gap-4">
                       <div className="flex min-w-0 flex-1 flex-col gap-3 md:gap-4">
-                        <h1 className="truncate font-[family-name:var(--font-heading)] text-[26px] font-medium leading-[1.15] tracking-[-0.24px] text-text-brand-bold tablet:text-7 md:tracking-[-0.28px]">Physics</h1>
+                        <h1 className="truncate font-[family-name:var(--font-heading)] text-[26px] font-medium leading-[1.15] tracking-[-0.24px] text-text-brand-bold tablet:text-7 md:tracking-[-0.28px]">{meta.title}</h1>
                         <div className="flex min-w-0 items-start gap-2">
                           <p className="flex max-w-full items-center justify-start gap-1.5 rounded-round bg-overlay-black-default px-2 py-1.5 md:px-3 md:py-2.5 text-left text-[12px] font-semibold leading-none text-text-brand-bold md:text-[13px] md:hidden">
                             <span className="truncate md:hidden">A-Level · AQA</span>
@@ -142,7 +164,7 @@ export function CoursePageChrome({
             <div className="sticky top-[var(--course-tabs-top)] z-20 -mb-3 mt-5 bg-surface-paper-canvas py-3 md:static md:mt-10 md:mb-0 md:py-0">
               <div className="relative flex overflow-x-auto scrollbar-hide snap-x snap-mandatory md:overflow-x-visible pl-6 pr-6 scroll-pl-6 scroll-pr-6 md:pl-0 md:pr-0 md:scroll-pl-0 md:scroll-pr-0">
                 <div className="contents" role="tablist" aria-label="Course activities">
-                  {TABS.map(tab => (
+                  {tabs.map(tab => (
                     <a
                       key={tab.key}
                       className={`group relative z-10 flex min-h-11 snap-start items-center justify-center whitespace-nowrap rounded-sm px-4 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-state-focus-ring ${activeTab === tab.key ? "font-bold text-text-brand-bold capitalize" : "font-semibold text-text-brand-bold capitalize"}`}

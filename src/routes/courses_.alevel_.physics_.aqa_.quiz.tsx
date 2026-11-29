@@ -11,8 +11,8 @@ export const Route = createFileRoute("/courses_/alevel_/physics_/aqa_/quiz")({
 
 function QuizPage() {
   return (
-    <CoursePageChrome activeTab="quiz" css={capturedCSS}>
-      <QuizRunner />
+    <CoursePageChrome activeTab="quiz" css={capturedCSS} subject="physics">
+      <QuizRunner subject="physics" />
     </CoursePageChrome>
   );
 }

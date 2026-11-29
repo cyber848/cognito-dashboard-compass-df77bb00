@@ -10,7 +10,7 @@ export const Route = createFileRoute("/courses_/alevel_/physics_/aqa_/exam-pract
 
 function ExamPracticePage() {
   return (
-    <CoursePageChrome activeTab="exam-practice" css={capturedCSS}>
+    <CoursePageChrome activeTab="exam-practice" css={capturedCSS} subject="physics">
       <div className="px-6 pb-6 md:px-0 md:pt-5 pt-4">
         <div className="mx-auto max-w-3xl rounded-xl border-2 border-border-paper-default bg-surface-paper-raised p-8 shadow-paper text-center">
           <h2 className="text-2xl font-bold text-text-brand-bold">Structured Exam Practice</h2>

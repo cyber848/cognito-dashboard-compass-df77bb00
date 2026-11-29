@@ -11,8 +11,8 @@ export const Route = createFileRoute("/courses_/alevel_/physics_/aqa_/flashcards
 
 function FlashcardsPage() {
   return (
-    <CoursePageChrome activeTab="flashcards" css={capturedCSS}>
-      <FlashcardDeck />
+    <CoursePageChrome activeTab="flashcards" css={capturedCSS} subject="physics">
+      <FlashcardDeck subject="physics" />
     </CoursePageChrome>
   );
 }

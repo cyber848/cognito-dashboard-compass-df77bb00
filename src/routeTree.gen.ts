@@ -31,6 +31,14 @@ import { Route as CoursesAlevelPhysicsAqaQuizRouteImport } from './routes/course
 import { Route as CoursesAlevelPhysicsAqaExamPracticeStructuredRouteImport } from './routes/courses_.alevel_.physics_.aqa_.exam-practice_.structured'
 import { Route as CoursesAlevelPhysicsAqaPastPapersByYearRouteImport } from './routes/courses_.alevel_.physics_.aqa_.past-papers_.by-year'
 import { Route as CoursesAlevelPhysicsAqaNotesNoteIdSlugRouteImport } from './routes/courses_.alevel_.physics_.aqa_.notes_.$noteId.$slug'
+import { Route as CoursesAlevelChemistryRouteImport } from './routes/courses_.alevel_.chemistry'
+import { Route as CoursesAlevelChemistryAqaRouteImport } from './routes/courses_.alevel_.chemistry_.aqa'
+import { Route as CoursesAlevelChemistryAqaFlashcardsRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.flashcards'
+import { Route as CoursesAlevelChemistryAqaNotesRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.notes'
+import { Route as CoursesAlevelChemistryAqaQuizRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.quiz'
+import { Route as CoursesAlevelChemistryAqaExamPracticeStructuredRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.exam-practice_.structured'
+import { Route as CoursesAlevelChemistryAqaPastPapersByYearRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.past-papers_.by-year'
+import { Route as CoursesAlevelChemistryAqaNotesNoteIdSlugRouteImport } from './routes/courses_.alevel_.chemistry_.aqa_.notes_.$noteId.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -148,6 +156,52 @@ const CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute =
     path: '/courses/alevel/physics/aqa/notes/$noteId/$slug',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CoursesAlevelChemistryRoute = CoursesAlevelChemistryRouteImport.update({
+  id: '/courses_/alevel_/chemistry',
+  path: '/courses/alevel/chemistry',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelChemistryAqaRoute = CoursesAlevelChemistryAqaRouteImport.update({
+  id: '/courses_/alevel_/chemistry_/aqa',
+  path: '/courses/alevel/chemistry/aqa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoursesAlevelChemistryAqaFlashcardsRoute =
+  CoursesAlevelChemistryAqaFlashcardsRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/flashcards',
+    path: '/courses/alevel/chemistry/aqa/flashcards',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelChemistryAqaNotesRoute =
+  CoursesAlevelChemistryAqaNotesRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/notes',
+    path: '/courses/alevel/chemistry/aqa/notes',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelChemistryAqaQuizRoute =
+  CoursesAlevelChemistryAqaQuizRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/quiz',
+    path: '/courses/alevel/chemistry/aqa/quiz',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelChemistryAqaExamPracticeStructuredRoute =
+  CoursesAlevelChemistryAqaExamPracticeStructuredRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/exam-practice_/structured',
+    path: '/courses/alevel/chemistry/aqa/exam-practice/structured',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelChemistryAqaPastPapersByYearRoute =
+  CoursesAlevelChemistryAqaPastPapersByYearRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/past-papers_/by-year',
+    path: '/courses/alevel/chemistry/aqa/past-papers/by-year',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CoursesAlevelChemistryAqaNotesNoteIdSlugRoute =
+  CoursesAlevelChemistryAqaNotesNoteIdSlugRouteImport.update({
+    id: '/courses_/alevel_/chemistry_/aqa_/notes_/$noteId/$slug',
+    path: '/courses/alevel/chemistry/aqa/notes/$noteId/$slug',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -172,6 +226,14 @@ export interface FileRoutesByFullPath {
   '/courses/alevel/physics/aqa/exam-practice/structured': typeof CoursesAlevelPhysicsAqaExamPracticeStructuredRoute
   '/courses/alevel/physics/aqa/past-papers/by-year': typeof CoursesAlevelPhysicsAqaPastPapersByYearRoute
   '/courses/alevel/physics/aqa/notes/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
+  '/courses/alevel/chemistry': typeof CoursesAlevelChemistryRoute
+  '/courses/alevel/chemistry/aqa': typeof CoursesAlevelChemistryAqaRoute
+  '/courses/alevel/chemistry/aqa/flashcards': typeof CoursesAlevelChemistryAqaFlashcardsRoute
+  '/courses/alevel/chemistry/aqa/notes': typeof CoursesAlevelChemistryAqaNotesRoute
+  '/courses/alevel/chemistry/aqa/quiz': typeof CoursesAlevelChemistryAqaQuizRoute
+  '/courses/alevel/chemistry/aqa/exam-practice/structured': typeof CoursesAlevelChemistryAqaExamPracticeStructuredRoute
+  '/courses/alevel/chemistry/aqa/past-papers/by-year': typeof CoursesAlevelChemistryAqaPastPapersByYearRoute
+  '/courses/alevel/chemistry/aqa/notes/$noteId/$slug': typeof CoursesAlevelChemistryAqaNotesNoteIdSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -196,6 +258,14 @@ export interface FileRoutesByTo {
   '/courses/alevel/physics/aqa/exam-practice/structured': typeof CoursesAlevelPhysicsAqaExamPracticeStructuredRoute
   '/courses/alevel/physics/aqa/past-papers/by-year': typeof CoursesAlevelPhysicsAqaPastPapersByYearRoute
   '/courses/alevel/physics/aqa/notes/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
+  '/courses/alevel/chemistry': typeof CoursesAlevelChemistryRoute
+  '/courses/alevel/chemistry/aqa': typeof CoursesAlevelChemistryAqaRoute
+  '/courses/alevel/chemistry/aqa/flashcards': typeof CoursesAlevelChemistryAqaFlashcardsRoute
+  '/courses/alevel/chemistry/aqa/notes': typeof CoursesAlevelChemistryAqaNotesRoute
+  '/courses/alevel/chemistry/aqa/quiz': typeof CoursesAlevelChemistryAqaQuizRoute
+  '/courses/alevel/chemistry/aqa/exam-practice/structured': typeof CoursesAlevelChemistryAqaExamPracticeStructuredRoute
+  '/courses/alevel/chemistry/aqa/past-papers/by-year': typeof CoursesAlevelChemistryAqaPastPapersByYearRoute
+  '/courses/alevel/chemistry/aqa/notes/$noteId/$slug': typeof CoursesAlevelChemistryAqaNotesNoteIdSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -221,6 +291,14 @@ export interface FileRoutesById {
   '/courses_/alevel_/physics_/aqa_/exam-practice_/structured': typeof CoursesAlevelPhysicsAqaExamPracticeStructuredRoute
   '/courses_/alevel_/physics_/aqa_/past-papers_/by-year': typeof CoursesAlevelPhysicsAqaPastPapersByYearRoute
   '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug': typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
+  '/courses_/alevel_/chemistry': typeof CoursesAlevelChemistryRoute
+  '/courses_/alevel_/chemistry_/aqa': typeof CoursesAlevelChemistryAqaRoute
+  '/courses_/alevel_/chemistry_/aqa_/flashcards': typeof CoursesAlevelChemistryAqaFlashcardsRoute
+  '/courses_/alevel_/chemistry_/aqa_/notes': typeof CoursesAlevelChemistryAqaNotesRoute
+  '/courses_/alevel_/chemistry_/aqa_/quiz': typeof CoursesAlevelChemistryAqaQuizRoute
+  '/courses_/alevel_/chemistry_/aqa_/exam-practice_/structured': typeof CoursesAlevelChemistryAqaExamPracticeStructuredRoute
+  '/courses_/alevel_/chemistry_/aqa_/past-papers_/by-year': typeof CoursesAlevelChemistryAqaPastPapersByYearRoute
+  '/courses_/alevel_/chemistry_/aqa_/notes_/$noteId/$slug': typeof CoursesAlevelChemistryAqaNotesNoteIdSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -247,6 +325,14 @@ export interface FileRouteTypes {
     | '/courses/alevel/physics/aqa/exam-practice/structured'
     | '/courses/alevel/physics/aqa/past-papers/by-year'
     | '/courses/alevel/physics/aqa/notes/$noteId/$slug'
+    | '/courses/alevel/chemistry'
+    | '/courses/alevel/chemistry/aqa'
+    | '/courses/alevel/chemistry/aqa/flashcards'
+    | '/courses/alevel/chemistry/aqa/notes'
+    | '/courses/alevel/chemistry/aqa/quiz'
+    | '/courses/alevel/chemistry/aqa/exam-practice/structured'
+    | '/courses/alevel/chemistry/aqa/past-papers/by-year'
+    | '/courses/alevel/chemistry/aqa/notes/$noteId/$slug'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -271,6 +357,14 @@ export interface FileRouteTypes {
     | '/courses/alevel/physics/aqa/exam-practice/structured'
     | '/courses/alevel/physics/aqa/past-papers/by-year'
     | '/courses/alevel/physics/aqa/notes/$noteId/$slug'
+    | '/courses/alevel/chemistry'
+    | '/courses/alevel/chemistry/aqa'
+    | '/courses/alevel/chemistry/aqa/flashcards'
+    | '/courses/alevel/chemistry/aqa/notes'
+    | '/courses/alevel/chemistry/aqa/quiz'
+    | '/courses/alevel/chemistry/aqa/exam-practice/structured'
+    | '/courses/alevel/chemistry/aqa/past-papers/by-year'
+    | '/courses/alevel/chemistry/aqa/notes/$noteId/$slug'
   id:
     | '__root__'
     | '/'
@@ -295,6 +389,14 @@ export interface FileRouteTypes {
     | '/courses_/alevel_/physics_/aqa_/exam-practice_/structured'
     | '/courses_/alevel_/physics_/aqa_/past-papers_/by-year'
     | '/courses_/alevel_/physics_/aqa_/notes_/$noteId/$slug'
+    | '/courses_/alevel_/chemistry'
+    | '/courses_/alevel_/chemistry_/aqa'
+    | '/courses_/alevel_/chemistry_/aqa_/flashcards'
+    | '/courses_/alevel_/chemistry_/aqa_/notes'
+    | '/courses_/alevel_/chemistry_/aqa_/quiz'
+    | '/courses_/alevel_/chemistry_/aqa_/exam-practice_/structured'
+    | '/courses_/alevel_/chemistry_/aqa_/past-papers_/by-year'
+    | '/courses_/alevel_/chemistry_/aqa_/notes_/$noteId/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -320,6 +422,14 @@ export interface RootRouteChildren {
   CoursesAlevelPhysicsAqaExamPracticeStructuredRoute: typeof CoursesAlevelPhysicsAqaExamPracticeStructuredRoute
   CoursesAlevelPhysicsAqaPastPapersByYearRoute: typeof CoursesAlevelPhysicsAqaPastPapersByYearRoute
   CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute: typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute
+  CoursesAlevelChemistryRoute: typeof CoursesAlevelChemistryRoute
+  CoursesAlevelChemistryAqaRoute: typeof CoursesAlevelChemistryAqaRoute
+  CoursesAlevelChemistryAqaFlashcardsRoute: typeof CoursesAlevelChemistryAqaFlashcardsRoute
+  CoursesAlevelChemistryAqaNotesRoute: typeof CoursesAlevelChemistryAqaNotesRoute
+  CoursesAlevelChemistryAqaQuizRoute: typeof CoursesAlevelChemistryAqaQuizRoute
+  CoursesAlevelChemistryAqaExamPracticeStructuredRoute: typeof CoursesAlevelChemistryAqaExamPracticeStructuredRoute
+  CoursesAlevelChemistryAqaPastPapersByYearRoute: typeof CoursesAlevelChemistryAqaPastPapersByYearRoute
+  CoursesAlevelChemistryAqaNotesNoteIdSlugRoute: typeof CoursesAlevelChemistryAqaNotesNoteIdSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -478,6 +588,62 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CoursesAlevelPhysicsAqaNotesNoteIdSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/courses_/alevel_/chemistry': {
+      id: '/courses_/alevel_/chemistry'
+      path: '/courses/alevel/chemistry'
+      fullPath: '/courses/alevel/chemistry'
+      preLoaderRoute: typeof CoursesAlevelChemistryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa': {
+      id: '/courses_/alevel_/chemistry_/aqa'
+      path: '/courses/alevel/chemistry/aqa'
+      fullPath: '/courses/alevel/chemistry/aqa'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/flashcards': {
+      id: '/courses_/alevel_/chemistry_/aqa_/flashcards'
+      path: '/courses/alevel/chemistry/aqa/flashcards'
+      fullPath: '/courses/alevel/chemistry/aqa/flashcards'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaFlashcardsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/notes': {
+      id: '/courses_/alevel_/chemistry_/aqa_/notes'
+      path: '/courses/alevel/chemistry/aqa/notes'
+      fullPath: '/courses/alevel/chemistry/aqa/notes'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaNotesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/quiz': {
+      id: '/courses_/alevel_/chemistry_/aqa_/quiz'
+      path: '/courses/alevel/chemistry/aqa/quiz'
+      fullPath: '/courses/alevel/chemistry/aqa/quiz'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaQuizRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/exam-practice_/structured': {
+      id: '/courses_/alevel_/chemistry_/aqa_/exam-practice_/structured'
+      path: '/courses/alevel/chemistry/aqa/exam-practice/structured'
+      fullPath: '/courses/alevel/chemistry/aqa/exam-practice/structured'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaExamPracticeStructuredRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/past-papers_/by-year': {
+      id: '/courses_/alevel_/chemistry_/aqa_/past-papers_/by-year'
+      path: '/courses/alevel/chemistry/aqa/past-papers/by-year'
+      fullPath: '/courses/alevel/chemistry/aqa/past-papers/by-year'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaPastPapersByYearRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/courses_/alevel_/chemistry_/aqa_/notes_/$noteId/$slug': {
+      id: '/courses_/alevel_/chemistry_/aqa_/notes_/$noteId/$slug'
+      path: '/courses/alevel/chemistry/aqa/notes/$noteId/$slug'
+      fullPath: '/courses/alevel/chemistry/aqa/notes/$noteId/$slug'
+      preLoaderRoute: typeof CoursesAlevelChemistryAqaNotesNoteIdSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -508,6 +674,18 @@ const rootRouteChildren: RootRouteChildren = {
     CoursesAlevelPhysicsAqaPastPapersByYearRoute,
   CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute:
     CoursesAlevelPhysicsAqaNotesNoteIdSlugRoute,
+  CoursesAlevelChemistryRoute: CoursesAlevelChemistryRoute,
+  CoursesAlevelChemistryAqaRoute: CoursesAlevelChemistryAqaRoute,
+  CoursesAlevelChemistryAqaFlashcardsRoute:
+    CoursesAlevelChemistryAqaFlashcardsRoute,
+  CoursesAlevelChemistryAqaNotesRoute: CoursesAlevelChemistryAqaNotesRoute,
+  CoursesAlevelChemistryAqaQuizRoute: CoursesAlevelChemistryAqaQuizRoute,
+  CoursesAlevelChemistryAqaExamPracticeStructuredRoute:
+    CoursesAlevelChemistryAqaExamPracticeStructuredRoute,
+  CoursesAlevelChemistryAqaPastPapersByYearRoute:
+    CoursesAlevelChemistryAqaPastPapersByYearRoute,
+  CoursesAlevelChemistryAqaNotesNoteIdSlugRoute:
+    CoursesAlevelChemistryAqaNotesNoteIdSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
